@@ -248,7 +248,7 @@ def _words(text):
     return re.findall(r"[a-z0-9'’-]+", text.lower())
 
 
-def _icon(c):
+def _card_icon(c):
     """The card's icon. Calendar emoji have a real date drawn on them (July 17), so those are
     swapped for the weather on the card."""
     icon = c.get("icon", "")
@@ -270,7 +270,7 @@ def _cards(item):
         at = next((i for i in range(len(words)) if words[i:i + len(says)] == says), None)
         if at is None or not words or "right now" in str(c.get("label", "")).lower():
             continue                      # the live temperature is already at the top of the page
-        cards += (f'<div class="cue" data-at="{at / len(words):.4f}"><span>{esc(_icon(c))}</span>'
+        cards += (f'<div class="cue" data-at="{at / len(words):.4f}"><span>{esc(_card_icon(c))}</span>'
                   f'<div><small>{esc(c.get("label", ""))}</small><b>{esc(c["value"])}</b></div></div>')
     return cards
 
