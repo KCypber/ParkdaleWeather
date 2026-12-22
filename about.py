@@ -12,6 +12,7 @@ def page():
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About · {name}</title>
+<link rel="canonical" href="https://parkdaleweather.com/about.html">
 <meta name="description" content="About {name}: local forecasts, snow on Mount Hood and air quality for {town}, Oregon and the upper Hood River Valley.">
 <style>
  body{{font-family:system-ui,sans-serif;max-width:820px;margin:0 auto;padding:1rem 1rem 3rem;

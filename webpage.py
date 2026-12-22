@@ -49,7 +49,9 @@ def _page(title, body):
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title><style>{CSS}{terms.NOTICE_CSS}</style></head><body>
+<title>Parkdale, Oregon Weather Records</title>
+<meta name="description" content="Record highs, lows and snowfall for Parkdale, Oregon and the upper Hood River Valley, for every day of the year.">
+<link rel="canonical" href="https://parkdaleweather.com/records.html"><style>{CSS}{terms.NOTICE_CSS}</style></head><body>
 <header><h1>{config.TOWN} Weather</h1>
 <p>Your daily local forecast for {config.TOWN} and {config.REGION.split(",")[0]}.</p>
 <nav><a href="index.html">Today</a><a href="records.html">Weather records</a><a href="about.html">About</a></nav></header>

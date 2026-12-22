@@ -652,7 +652,7 @@ def render(data, day, items, video_file, all_time_html="", snotel_table=""):
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Local weather for Parkdale, Oregon and the upper Hood River Valley: today's forecast, the next 5 days, snow levels on Mount Hood, Sno-Park conditions, air quality, and a daily spoken forecast.">
+<meta name="description" content="Parkdale, Oregon weather (97041): today's forecast, the next 5 days, live temperature, frost and snow levels on Mount Hood, Sno-Parks and air quality for the upper Hood River Valley.">
 <link rel="canonical" href="{config.SITE_URL}/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{config.SITE_NAME}">
 <meta property="og:title" content="Parkdale, Oregon Weather Forecast">
@@ -660,11 +660,11 @@ def render(data, day, items, video_file, all_time_html="", snotel_table=""):
 <meta property="og:url" content="{config.SITE_URL}/">
 <meta property="og:image" content="{config.SITE_URL}/hood.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebSite","name":"{config.SITE_NAME}","url":"{config.SITE_URL}/","description":"Local weather forecast for Parkdale, Oregon, below Mount Hood."}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebSite","name":"{config.SITE_NAME}","alternateName":["Parkdale Oregon Weather","Mount Hood Parkdale Weather"],"url":"{config.SITE_URL}/","description":"Local weather forecast for Parkdale, Oregon, below Mount Hood.","about":{{"@type":"Place","name":"Parkdale, Oregon","address":{{"@type":"PostalAddress","addressLocality":"Mount Hood Parkdale","addressRegion":"OR","postalCode":"97041","addressCountry":"US"}}}}}}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <script>try{{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script><meta name="theme-color" content="#2c4a6b">
 <link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="Parkdale">
-<title>{esc(config.SITE_NAME)} · {esc(config.TOWN)} weather</title><style>{CSS}</style></head>
+<title>Parkdale, Oregon Weather Forecast · Mount Hood and Upper Hood River Valley</title><style>{CSS}</style></head>
 <body><div class="wrap collage">{body}</div><div id="getapp" hidden><img src="icon-192.png" alt=""><div><b>Get the Parkdale Weather app</b>
 <small id="getapp-how">Add it to your home screen.</small></div>
 <button id="getapp-go">Add</button><button id="getapp-x" aria-label="Close">✕</button></div>

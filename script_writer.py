@@ -27,6 +27,7 @@ def build_prompt(data, today=None, form="classic", ground=None, past=None):
     joke = ("No humor today: there is an active alert."
             if form == "storm" else
             "One light touch of humor in the whole script, two at the very most, and none at all if nothing fits.")
+    miss = showtime.miss_line(data, past)
     return f"""You write the daily spoken forecast for {config.TOWN}, {config.REGION}.
 Date: {today:%A, %B %-d, %Y}.
 {("Presenter's name: " + config.PRESENTER_NAME + ".") if config.PRESENTER_NAME else "The presenter has no name: never introduce them by name or say who is speaking."}
@@ -44,6 +45,13 @@ Write it the way a very seasoned local TV meteorologist would tell it:
 - Talk like a person: short sentences, contractions, varied rhythm. Smooth handoffs between
   parts, not a list of facts. No jargon, no hype, no cliches ("bundle up", "buckle up", "winter wonderland").
 
+Here is the kind of rhythm to aim for. It's a made-up spring day: borrow the ease, never the words or facts.
+  "Well, the frost got us. Twenty-nine at sunrise, and the grass crunched. It won't last. By lunch
+  we're in the mid fifties with hardly a cloud, and that's the best afternoon of the week, so if
+  something's been waiting on dry ground, today's your day. Tomorrow the clouds roll in, and by
+  supper it's raining. Not a lot. Enough to settle the dust."
+Notice: numbers are few and rounded, sentences connect, and every fact leads somewhere.
+
 HUMOR
 {joke}
 Dry, local and a little self-aware: owning a missed forecast, stubborn fog, a thermometer that
@@ -60,7 +68,7 @@ WHAT TO COVER
 - At most {words} words, about {seconds} seconds. Shorter is fine; never pad. Spoken aloud: no
   headings, stage directions or emoji. Put a blank line between parts.
 - ON THE GROUND comes first in importance: what it's like right here in town. Use "on_the_ground":
-  the temperature now, how cold it got this morning, the snow depth in town, what fell yesterday.
+  the temperature with its clock time, how cold it got this morning, the snow depth in town, what fell yesterday.
   If the depth is an estimate, say "about".
 - Today, tonight and tomorrow always get their high or low, sky, and any rain or snow. Then the
   next couple of days in a sentence or two (use "five_day").
@@ -71,11 +79,15 @@ WHAT TO COVER
 - Alerts: lead with them clearly and calmly, and tell people to follow the National Weather
   Service warnings. Never tell anyone a trip, climb, drive or burn is safe; describe the weather
   and leave the decision to them.
+- The current temperature ALWAYS comes with the time in "measured_at", because people listen later in the
+  day: "right now, at four thirty-one, it's seventeen degrees". Never say "right now" without the time.
 - Readings from the station here beat the regional forecast for what's happening right now.
 - Snow or rain coming: how much in town, and where the snow level sits, to the nearest 500 feet.
 - "models": if "agree" is false, say it's a tough call and give the range. If they agree, say so briefly
   or not at all. Never list models.
-- "yesterday_check": one quick line on how yesterday's forecast did, using its rows. Own the misses plainly.
+- "yesterday_check": one quick line on how yesterday's forecast did, using its rows. Say it the way a
+  person owns up ("I called for three inches. We got nearly nine. That one's on me."), in fresh words.
+{miss}
   Each row's "what" names the day; if it isn't yesterday, name the day. If there are no rows, skip it.
 
 EXTRAS: pick the one or two that matter most today and leave the rest for the website
@@ -92,13 +104,15 @@ EXTRAS: pick the one or two that matter most today and leave the rest for the we
 ACCURACY
 - Only use facts in the data below. Never invent readings, times, road conditions or events.
 - A number must keep its own day and place. Snow that already fell is not snow that's coming.
+- Round for the ear: 8.8 inches is "nearly nine", 3.3 is "about three". Never say "point".
+  Skip small wiggles, like an afternoon a few degrees below the high or a low that creeps up overnight.
 - Don't compare days unless both numbers are in the data.
 - American English spelling and phrasing. Spell numbers the way they're spoken ("twenty-eight degrees").
 
 DON'T REPEAT YOURSELF
 These are the last few scripts. Don't reuse their opening line, jokes or turns of phrase (the
 name of the show and the sign-off stay the same):
-{json.dumps(past or [], indent=1, ensure_ascii=False)}
+{json.dumps((past or [])[:4], indent=1, ensure_ascii=False)}
 
 ON THE GROUND:
 {json.dumps(ground or {}, indent=1)}
@@ -109,9 +123,9 @@ WEATHER DATA:
 Answer with only the script."""
 
 
-def _ask(prompt, tokens=4000):
+def _ask(prompt, tokens=4000, model=None):
     client = anthropic.Anthropic()                  # reads ANTHROPIC_API_KEY
-    msg = client.messages.create(model=config.CLAUDE_MODEL, max_tokens=tokens,
+    msg = client.messages.create(model=model or config.CLAUDE_MODEL, max_tokens=tokens,
                                  messages=[{"role": "user", "content": prompt}])
     return "".join(b.text for b in msg.content if b.type == "text").strip()
 
@@ -145,7 +159,8 @@ DATA:
 
 
 def write_script(data, today=None, form="classic", ground=None, past=None):
-    script = _ask(build_prompt(data, today, form, ground, past))
+    writer = getattr(config, "SCRIPT_MODEL", None)
+    script = _ask(build_prompt(data, today, form, ground, past), model=writer)
     problems = find_mistakes(script, data, ground) + [
         f'Never say "{x}".' for x in showtime.banned(script)]
     if problems:
@@ -158,7 +173,7 @@ You already wrote this draft:
 
 An editor found these problems. Fix each one that the data confirms, change as little else as you can,
 and answer with only the corrected script:
-""" + "\n".join("- " + p for p in problems))
+""" + "\n".join("- " + p for p in problems), model=writer)
             script = better or script
         except Exception as e:
             print("Rewrite skipped:", e)

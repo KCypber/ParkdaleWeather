@@ -45,16 +45,32 @@ def pick(data, today):
     return choice
 
 
-def recent_scripts(items, today, n=3):
+def recent_scripts(items, today, n=7):
     """The last few scripts, so today's doesn't lean on the same lines and jokes."""
     past = [i for i in items if i.get("script") and i["date"] < today.isoformat()]
     return [i["script"] for i in sorted(past, key=lambda i: i["date"], reverse=True)[:n]]
+
+
+LEARN = re.compile(r"\blearn", re.I)
+
+
+def miss_line(data, past):
+    """After a real miss, now and then say what we do with it: at most about once a week."""
+    rows = (data.get("yesterday_check") or {}).get("rows") or []
+    big = any(abs(r.get("miss") or 0) >= (3 if r.get("unit") == "in" else 6) for r in rows)
+    if big and not any(LEARN.search(p) for p in (past or [])[:7]):
+        return """  Yesterday was a real miss, so follow it with one warm, plain sentence saying that this is why we built
+  this forecast: to learn from the misses, ours and the big forecasts', and get people here a better one.
+  Use the word "learn". Put it in your own words. Never say machine learning, AI, algorithm or data, and
+  don't claim we're already better than anyone."""
+    return "  Don't explain today how we learn from misses; that gets said only once in a while."
 
 
 def on_the_ground(data, items, today, morning_low=None):
     """What it's really like in town: measured where we can, labeled when it's an estimate."""
     snow = data.get("snow") or {}
     out = {"temperature_now": (data.get("forecast") or {}).get("temp_now"),
+           "measured_at": _clock(data),
            "lowest_so_far_this_morning": morning_low}
     if snow.get("town_depth_in") is not None:
         out["snow_depth_in_town_inches"] = snow["town_depth_in"]
@@ -69,9 +85,14 @@ def on_the_ground(data, items, today, morning_low=None):
     return {k: v for k, v in out.items() if v not in (None, {})}
 
 
+def _clock(data):
+    m = re.search(r"at (\d{1,2}:\d\d [AP]M)", (data.get("forecast") or {}).get("temp_now_source") or "")
+    return m.group(1) if m else None
+
+
 # ---------- the check before recording ----------
 
-BANNED = re.compile(r"mother nature|old man winter|\bfavou?rite blanket\b|\bneighbour|\bcolour|"
+BANNED = re.compile(r"mother nature|old man winter|machine learning|\bfavou?rite blanket\b|\bneighbour|\bcolour|"
                     r"\b(?:it's|it is|is|are|be|perfectly) safe to\b|"
                     r"\bI(?:'ve| have) (?:lived|been (?:here|doing this|forecasting))\b", re.I)
 
