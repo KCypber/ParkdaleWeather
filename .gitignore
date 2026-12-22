@@ -1,0 +1,11 @@
+# Videos are published to the web page each day but kept out of git history.
+docs/*.mp4
+__pycache__/
+.env
+docs/sat-loop.webp
+docs/sat-latest.jpg
+docs/sat-calibrate.jpg
+docs/space-snow.jpg
+docs/space-snow.json
+docs/now.json
+docs/*.mp3

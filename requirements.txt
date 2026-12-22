@@ -1,0 +1,4 @@
+requests>=2.31
+anthropic>=0.40
+pillow>=10
+pypdf>=4

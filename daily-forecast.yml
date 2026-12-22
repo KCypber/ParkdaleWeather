@@ -1,0 +1,54 @@
+name: Daily Trout Lake forecast
+
+on:
+  schedule:
+    # 12:00 UTC = 4am Pacific in winter, 5am in summer. GitHub can start a few minutes late.
+    - cron: "0 12 * * *"
+  workflow_dispatch:        # adds a "Run workflow" button for testing by hand
+
+permissions:
+  contents: write           # save the forecast history back to the repo
+  pages: write              # publish the web page
+  id-token: write
+
+concurrency:
+  group: forecast
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Build today's forecast
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          HEYGEN_API_KEY: ${{ secrets.HEYGEN_API_KEY }}
+          WU_API_KEY: ${{ secrets.WU_API_KEY }}
+        # Set a repository variable NO_VIDEO=true to run script-only (free) while testing.
+        run: python main.py ${{ vars.NO_VIDEO == 'true' && '--no-video' || '' }}
+
+      - name: Save forecast history
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          git add docs   # videos are excluded by .gitignore
+          git commit -m "Forecast for $(TZ=America/Los_Angeles date +%F)" || echo "No changes"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4

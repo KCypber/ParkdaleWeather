@@ -1,0 +1,4 @@
+# Videos are published to the web page each day but kept out of git history.
+docs/*.mp4
+__pycache__/
+.env

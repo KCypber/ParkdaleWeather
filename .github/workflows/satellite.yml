@@ -1,0 +1,55 @@
+name: Satellite loop
+
+# Refreshes the zoomed satellite loop on the site every 20 minutes.
+# Nothing is saved to the repo; it just rebuilds the loop and republishes the site.
+on:
+  schedule:
+    - cron: "10,30,50 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  satellite:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow
+      - run: |
+          python satellite.py
+          python nasa.py
+          python now.py
+          [ -f docs/forecast.mp3 ] || curl -fsSL --retry 3 https://parkdaleweather.com/forecast.mp3 -o docs/forecast.mp3 || true
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      # GitHub sometimes can't find the upload right away ("Fetching artifact metadata failed").
+      # Try the publish up to three times before calling the run a failure.
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy2.outcome == 'failure'
+        run: sleep 150
+      - id: deploy3
+        if: steps.deploy2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
