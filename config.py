@@ -138,8 +138,9 @@ GOATCOUNTER_CODE = ""
 AGRIMET_STATION = "PARO"
 TOWN_STATION = "PARO"
 
-# Our own number for tonight's low (valley.py). Off until it's shown to help here.
-VALLEY_CORRECTION = False
+# Our own number for tonight's low (valley.py). It beat the weather service in all four test seasons.
+VALLEY_CORRECTION = True
+STATION_LATLON = (45.5444, -121.6167)     # the AgriMet station
 
 # Name and height shown on the picture.
 MOUNTAIN_NAME, SUMMIT_FT = "Mount Hood", 11239

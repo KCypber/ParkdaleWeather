@@ -1,0 +1,26 @@
+name: Dry run (nothing is published)
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "tools/ script to run: preview.py, frost_test.py or frost_vs_nws.py"
+        default: preview.py
+      season:
+        description: "winter or spring, for frost_vs_nws.py"
+        default: spring
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Los_Angeles
+      SEASON: ${{ inputs.season }}
+      SCRIPT: ${{ inputs.script }}
+      GOOGLE_WEATHER_API_KEY: ${{ secrets.GOOGLE_WEATHER_API_KEY }}
+      PURPLEAIR_API_KEY: ${{ secrets.PURPLEAIR_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python "tools/$(basename "$SCRIPT")"
