@@ -35,6 +35,7 @@ body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#eef2f5;
 .icon{font-size:72px;line-height:1}
 .temp{font-size:72px;font-weight:800;line-height:1}
 .temp small{font-size:28px;font-weight:600;opacity:.75}
+.plow{font-size:.95rem;margin:6px 0 2px} .plow b{font-size:1.3rem;margin-left:4px}
 .cond{font-size:1.25rem;font-weight:600;margin-top:6px}
 .vbox{position:relative;border-radius:14px;overflow:hidden;background:#000}
 .vbox video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
@@ -300,7 +301,7 @@ def _hero(data, day, video_file, script="", items=None):
     periods = data["forecast"]["periods"]
     p = periods[0]
     if p.get("is_daytime"):          # morning: today's high, then tonight's low
-        hi_lo_label = "Today's high / low"
+        hi_lo_label = "Today's high"
         low = next((q["temp"] for q in periods if q.get("is_daytime") is False), None)
     else:                            # built in the evening: today's high has passed
         hi_lo_label = "Tonight's low"
@@ -319,7 +320,7 @@ def _hero(data, day, video_file, script="", items=None):
              if vurl else
              (f'<div class="cast">Today\'s forecast</div><div class="castext">'
               f'{esc(script).replace(chr(10), "<br>")}</div>' if script else ""))
-    low_html = f" <small>/ {low}°</small>" if low is not None else ""
+    low_html = f'<div class="plow">Tonight\'s low <b>{low}°</b></div>' if low is not None else ""
     now_t = data["forecast"].get("temp_now")
     now_t = data["forecast"].get("temp_now")
     now_t = "–" if now_t is None else now_t
@@ -330,7 +331,7 @@ def _hero(data, day, video_file, script="", items=None):
  <div class="now">
   <div class="panel">
    <div class="plbl">{hi_lo_label}</div>
-   <div class="pbig">{p["temp"]}°{low_html}</div>
+   <div class="pbig">{p["temp"]}°</div>{low_html}
    <div class="prow"><span class="picon">{_icon(short + ' ' + p.get('detail', ''))}</span>{esc(short)}</div>
    <div class="nowx" id="snowsoon"></div>
   </div>
