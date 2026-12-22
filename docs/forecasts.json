@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-21",
-    "script": "Here's your Parkdale forecast for Tuesday, December 22nd. Today is mostly sunny with a high near thirty-six, and a slight chance of a snow shower mid-afternoon. The snow level is low, so any flakes would fall right in town, about a tenth of an inch. The mountain might even grow a lenticular cap cloud today, so look up.\n\nTonight brings patchy fog after ten, with a low of twenty-six.\n\nTomorrow, fog gives way to a slight chance of light snow. The high is thirty-five, the low is twenty-six, and we're looking at about half an inch. The models agree, so confidence is high. Wednesday night snow picks up, one to three inches, so keep an eye on Highway 35. Christmas Eve stays snowy, then Christmas Day turns to rain and snow.\n\nAir quality is good, around forty. Mixing is so-so today, and an inversion is likely Wednesday.\n\nUp high, the Mt Hood Test Site has fifty-eight inches, about sixty-seven percent of normal.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "script": "Here's your Parkdale forecast for Monday, December 21st. The station here in the valley is reading thirty-two right now.\n\nSnow showers are likely today, high near thirty-four, with about two inches in town, so expect Highway 35 to be wintry.\n\nTonight, a chance of snow showers early, low twenty-seven.\n\nTomorrow: mostly sunny, high thirty-six, low twenty-six, maybe a flurry late. Models agree, so confidence is high. Look up, too. The mountain could grow a lenticular cap cloud.\n\nAir is mixing so-so, with an inversion likely Wednesday. Air quality today is good, a two.\n\nRed Hill has forty-two inches of snow, eighty-four percent of normal.\n\nSnow returns Wednesday night, then rain and snow for Christmas.\n\nOn this day, the record high was sixty in 1933, and the record low was minus nine in 1990.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "This Afternoon: 34\u00b0F",
     "alerts": [],
     "predicted": {
@@ -13,40 +13,40 @@
     "audio": "forecast.mp3",
     "cues": [
       {
-        "says": "a high near thirty-six",
+        "says": "reading thirty-two right now",
         "icon": "\ud83c\udf21\ufe0f",
-        "label": "Today's high",
-        "value": "36\u00b0"
+        "label": "Right now",
+        "value": "32\u00b0"
       },
       {
-        "says": "about a tenth of an inch",
+        "says": "high near thirty-four",
+        "icon": "\ud83c\udf28\ufe0f",
+        "label": "Today",
+        "value": "34\u00b0 / 27\u00b0 \u00b7 Snow"
+      },
+      {
+        "says": "about two inches in town",
         "icon": "\u2744\ufe0f",
-        "label": "Snow today",
-        "value": "0.1\""
+        "label": "Town snow",
+        "value": "2.2\""
       },
       {
-        "says": "a low of twenty-six",
+        "says": "low twenty-seven",
         "icon": "\ud83c\udf19",
         "label": "Tonight's low",
-        "value": "26\u00b0"
+        "value": "27\u00b0"
       },
       {
-        "says": "The high is thirty-five",
-        "icon": "\ud83d\udcc5",
+        "says": "high thirty-six, low twenty-six",
+        "icon": "\ud83c\udf24\ufe0f",
         "label": "Tomorrow",
-        "value": "35\u00b0 / 26\u00b0 \u00b7 0.5\" snow"
+        "value": "36\u00b0 / 26\u00b0"
       },
       {
-        "says": "one to three inches",
-        "icon": "\ud83c\udf28\ufe0f",
-        "label": "Wednesday night",
-        "value": "1\u20133\" snow"
-      },
-      {
-        "says": "fifty-eight inches",
-        "icon": "\ud83c\udfd4\ufe0f",
-        "label": "Mt Hood Test Site",
-        "value": "58\" \u00b7 67% of normal"
+        "says": "record high was sixty",
+        "icon": "\ud83c\udfc6",
+        "label": "Record high",
+        "value": "60\u00b0 \u00b7 1933"
       }
     ]
   }
