@@ -69,8 +69,9 @@ a.alertbar .more{font-weight:600;font-size:.85rem;opacity:.9;text-decoration:und
 .ainfo{flex:1;min-width:0} .ainfo small{opacity:.8}
 .abar{height:6px;background:#ffffff33;border-radius:3px;margin:8px 0 4px;overflow:hidden;cursor:pointer}
 .abar div{height:100%;width:0;background:#f5b041}
-.acues{position:static;width:auto;margin-top:10px;flex-direction:row;flex-wrap:wrap;pointer-events:auto}
-.acues .cue{flex:1 1 150px}
+/* Audio cards share one fixed spot and fade from one to the next, so nothing on the page moves. */
+.acues{position:static;width:auto;margin-top:10px;display:grid}
+.acues .cue{grid-area:1/1;min-height:44px;max-height:none;padding-block:10px;transform:none;transition:opacity .4s}
 .aread{margin-top:10px} .aread summary{cursor:pointer;opacity:.85;font-weight:600}
 .aread p{line-height:1.55;opacity:.95}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
@@ -247,15 +248,29 @@ def _words(text):
     return re.findall(r"[a-z0-9'’-]+", text.lower())
 
 
+def _icon(c):
+    """The card's icon. Calendar emoji have a real date drawn on them (July 17), so those are
+    swapped for the weather on the card."""
+    icon = c.get("icon", "")
+    if not any(x in icon for x in "📅📆🗓"):
+        return icon
+    text = f'{c.get("label", "")} {c.get("value", "")}'.lower()
+    for word, pic in (("record", "🏆"), ("snow", "❄️"), ("rain", "🌧️"), ("shower", "🌧️"), ("fog", "🌫️"),
+                      ("partly", "⛅"), ("cloud", "☁️"), ("sun", "☀️"), ("clear", "☀️")):
+        if word in text:
+            return pic
+    return "🌡️"
+
+
 def _cards(item):
     words = _words(item.get("script", ""))
     cards = ""
     for c in item.get("cues") or []:
         says = _words(c["says"])
         at = next((i for i in range(len(words)) if words[i:i + len(says)] == says), None)
-        if at is None or not words:
-            continue
-        cards += (f'<div class="cue" data-at="{at / len(words):.4f}"><span>{esc(c.get("icon", ""))}</span>'
+        if at is None or not words or "right now" in str(c.get("label", "")).lower():
+            continue                      # the live temperature is already at the top of the page
+        cards += (f'<div class="cue" data-at="{at / len(words):.4f}"><span>{esc(_icon(c))}</span>'
                   f'<div><small>{esc(c.get("label", ""))}</small><b>{esc(c["value"])}</b></div></div>')
     return cards
 
@@ -277,17 +292,8 @@ def _audio_box(item):
 def _video_box(item):
     """The video, with data cards that pop up as the presenter mentions each number.
     Each card's time comes from where its phrase sits in the script."""
-    words = _words(item.get("script", ""))
-    cards = ""
-    for c in item.get("cues") or []:
-        says = _words(c["says"])
-        at = next((i for i in range(len(words)) if words[i:i + len(says)] == says), None)
-        if at is None or not words:
-            continue
-        cards += (f'<div class="cue" data-at="{at / len(words):.4f}"><span>{esc(c.get("icon", ""))}</span>'
-                  f'<div><small>{esc(c.get("label", ""))}</small><b>{esc(c["value"])}</b></div></div>')
     return (f'<div class="vbox"><video id="cast" controls playsinline preload="metadata" '
-            f'src="{esc(item["video_url"])}"></video><div class="cues">{cards}</div></div>')
+            f'src="{esc(item["video_url"])}"></video><div class="cues">{_cards(item)}</div></div>')
 
 
 def _hero(data, day, video_file, script="", items=None):
@@ -681,6 +687,10 @@ def render(data, day, items, video_file, all_time_html="", snotel_table=""):
  function tick(){{if(!v.duration)return;var f=v.currentTime/v.duration,shown=[];
   cs.forEach(function(c){{var a=+c.dataset.at;if(f>=a-0.01&&f<a+0.22)shown.push(c);}});
   shown=shown.slice(-2);cs.forEach(function(c){{c.classList.toggle("on",shown.indexOf(c)>=0);}});}}
+ // Audio: one card at a time, and it stays up until the next one is mentioned.
+ if(v.tagName==="AUDIO"){{tick=function(){{var f=v.duration?v.currentTime/v.duration:0,k=0;
+  cs.forEach(function(c,i){{if(f>=+c.dataset.at-0.01)k=i;}});
+  cs.forEach(function(c,i){{c.classList.toggle("on",i===k);}});}};tick();}}
  v.addEventListener("timeupdate",tick);v.addEventListener("seeked",tick);}})();
 </script><script>
 // Temperature: the Parkdale station, saved hourly (rank 3), then its weather service feed (rank 2), then the model (rank 1).

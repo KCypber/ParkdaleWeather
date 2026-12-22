@@ -100,7 +100,7 @@ Pick 4 to 7 moments where a small on-screen card would help viewers: today's hig
 snow amounts, snow level, tonight's low, tomorrow's numbers, alerts, a record.
 For each, give:
 - "says": 2 to 6 words copied EXACTLY from the script, where the card should appear
-- "icon": one emoji
+- "icon": one emoji that shows the weather or topic (never a calendar: it has a date drawn on it)
 - "label": 1 to 3 words (e.g. "Tonight's low", "Tomorrow")
 - "value": the number(s), short (e.g. "22°", "4–6\" snow", "34° / 22° · Snow")
 Use only numbers from the data. Keep cards in script order.
