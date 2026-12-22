@@ -331,8 +331,8 @@ def _hero(data, day, video_file, script="", items=None):
  <div class="now">
   <div class="panel">
    <div class="plbl">{hi_lo_label}</div>
-   <div class="pbig">{p["temp"]}°</div>{low_html}
-   <div class="prow"><span class="picon">{_icon(short + ' ' + p.get('detail', ''))}</span>{esc(short)}</div>
+   <div class="pbig">{p["temp"]}°</div>
+   <div class="prow"><span class="picon">{_icon(short + ' ' + p.get('detail', ''))}</span>{esc(short)}</div>{low_html}
    <div class="nowx" id="snowsoon"></div>
   </div>
   <div class="panel" id="nowbox">
