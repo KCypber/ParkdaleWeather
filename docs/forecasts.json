@@ -5,9 +5,9 @@
     "headline": "This Afternoon: 34\u00b0F",
     "alerts": [],
     "predicted": {
-      "high": 34,
+      "high": null,
       "low": 27,
-      "snow_in": 2.2
+      "snow_in": null
     },
     "video_url": null,
     "audio": "forecast.mp3",
