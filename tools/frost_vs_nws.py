@@ -33,14 +33,17 @@ def nws(day):
             return low_of(m[1]), bool(re.search(r"frost|freez(?!ing (?:rain|level|fog))", m[1], re.I)) or bool(re.search(r"(FREEZE|FROST)", head)), " ".join(m[1].split())
     return None
 mean = lambda x: sum(x) / len(x); T = []
-for yr in (2026, 2025):
-    a, b = date(yr, 2, 10), date(yr, 5, 31); obs = measured(a, b); F = {}
+SPRINGS = [("spring 2026", date(2026, 3, 15), date(2026, 5, 31)), ("spring 2025", date(2025, 3, 15), date(2025, 5, 31))]
+COLD = [("last winter", date(2025, 11, 15), date(2026, 2, 28)), ("this fall", date(2026, 10, 1), date(2026, 12, 20))]
+SEASONS = COLD if os.environ.get("SEASON") == "winter" else SPRINGS
+for name, first, b in SEASONS:
+    a = first - timedelta(days=34); obs = measured(a, b); F = {}
     for m in ("ecmwf_aifs025_single", "ncep_nbm_conus", "gfs_global"):
         x = past(m, a, b, 1); F[m] = x
         F[m + " fixed"] = {d: x[d] - h for d in x if d in obs and (h := valley.habit(x, obs, d)) is not None}
     bad = 0
     for d in sorted(obs):
-        if d < date(yr, 3, 15): continue
+        if d < first: continue
         try: n = nws(d - timedelta(days=1))
         except Exception as e: n = None
         time.sleep(.4)
@@ -48,13 +51,13 @@ for yr in (2026, 2025):
             bad += 1
             if bad <= 3: P("unread", d, n and n[2][:200])
             continue
-        T.append({"d": d, "obs": obs[d], "nws": n[0], "words": n[1], **{k: v.get(d) for k, v in F.items()}})
-    P(yr, "nights read", sum(t["d"].year == yr for t in T), "unread", bad)
+        T.append({"season": name, "d": d, "obs": obs[d], "nws": n[0], "words": n[1], **{k: v.get(d) for k, v in F.items()}})
+    P(name, "nights read", sum(t["season"] == name for t in T), "unread", bad, "no model", sum(t["season"] == name and t["ecmwf_aifs025_single fixed"] is None for t in T))
 KEYS = ["nws", "ecmwf_aifs025_single fixed", "ncep_nbm_conus", "ncep_nbm_conus fixed", "gfs_global fixed", "ecmwf_aifs025_single"]
 for t in T:
     t["both"] = None if t["ecmwf_aifs025_single fixed"] is None else (t["nws"] + t["ecmwf_aifs025_single fixed"]) / 2
 KEYS.append("both")
-for grp, sel in (("2026", lambda t: t["d"].year == 2026), ("2025", lambda t: t["d"].year == 2025), ("both years", lambda t: True), ("cold nights (<=36)", lambda t: t["obs"] <= 36)):
+for grp, sel in ([(n[0], lambda t, n=n: t["season"] == n[0]) for n in SEASONS] + [("both", lambda t: True), ("coldest quarter", lambda t: t["obs"] <= sorted(x["obs"] for x in T)[len(T) // 4])]):
     U = [t for t in T if sel(t) and all(t[k] is not None for k in KEYS)]
     P("-----", grp, "nights", len(U), "frosts", sum(t["obs"] <= 32 for t in U))
     if not U: continue
@@ -67,4 +70,4 @@ for grp, sel in (("2026", lambda t: t["d"].year == 2026), ("2025", lambda t: t["
     P(f"{'nws says frost/freeze':28s} caught {sum(t['words'] and t['obs'] <= 32 for t in U)} false {sum(t['words'] and t['obs'] > 32 for t in U)}")
     w = sum(abs(t["ecmwf_aifs025_single fixed"] - t["obs"]) < abs(t["nws"] - t["obs"]) for t in U); P("ours closer on", w, "of", len(U))
 for t in T:
-    if t["obs"] <= 32: P("frost", t["d"], "got", round(t["obs"], 1), "nws", t["nws"], "words", t["words"], "ours", t["ecmwf_aifs025_single fixed"] and round(t["ecmwf_aifs025_single fixed"], 1))
+    if SEASONS is SPRINGS and t["obs"] <= 32: P("frost", t["d"], "got", round(t["obs"], 1), "nws", t["nws"], "words", t["words"], "ours", t["ecmwf_aifs025_single fixed"] and round(t["ecmwf_aifs025_single fixed"], 1))

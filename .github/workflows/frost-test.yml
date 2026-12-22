@@ -6,6 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       TZ: America/Los_Angeles
+      SEASON: winter
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
