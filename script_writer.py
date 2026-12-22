@@ -127,6 +127,7 @@ def _ask(prompt, tokens=4000, model=None):
     client = anthropic.Anthropic()                  # reads ANTHROPIC_API_KEY
     msg = client.messages.create(model=model or config.CLAUDE_MODEL, max_tokens=tokens,
                                  messages=[{"role": "user", "content": prompt}])
+    print(f"Tokens: {msg.model} {msg.usage.input_tokens} in, {msg.usage.output_tokens} out")
     return "".join(b.text for b in msg.content if b.type == "text").strip()
 
 

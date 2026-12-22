@@ -22,3 +22,6 @@ data["cues"] = []
 webpage.add_forecast(today, "This is a preview. The first real spoken forecast is made after launch.", None, data, recs, items, scorecard.prediction(data, today))
 P("nights", [(p["name"], p["temp"], p.get("nws_temp"), p["detail"][:110]) for p in data["forecast"]["periods"] if not p["is_daytime"]][:2])
 import home; P("note on page", "low is our own" in home._five(data))
+P("sites", [(s["name"], s["elevation_ft"], s["snow_depth_in"], s["new_snow_24h_in"], s["depth_change_7d_in"], s["pct_of_normal"], s.get("depth_note")) for s in data["snow"]["snotel"]])
+import mountain
+print("SVG" + mountain.svg(data).replace("\n", " "))

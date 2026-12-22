@@ -190,13 +190,13 @@ def _snow(sn):
                  f'<td>{n(s["snow_depth_in"])}</td><td>{n(s["new_snow_24h_in"])}</td>'
                  f'<td>{chg}</td><td>{pct}</td><td>{n(s["temp_f"], "°")}</td></tr>')
     table = ("" if not rows else
-             "<h2 style='margin-top:1rem'>Mountain snow sites (SNOTEL)</h2><table>"
+             "<h2 style='margin-top:1rem'>Mountain snow sites</h2><table>"
              "<tr><th>Site</th><th>Elevation</th><th>Snow depth</th><th>New (24h)</th>"
              "<th>7-day change</th><th>Snowpack vs normal</th><th>Temp</th></tr>"
              f"{rows}</table>")
     return f"""<section><h2>Snow level</h2><div class="grid">{tiles}</div>{table}
 <p class="note">Snow level: where rain turns to snow. Forecast from the National Weather Service;
-mountain readings from USDA SNOTEL sites. Snowpack vs normal compares snow water with the
+mountain readings from USDA SNOTEL sites, and NOAA for Timberline Lodge. Snowpack vs normal compares snow water with the
 site's median for the date.</p></section>"""
 
 

@@ -31,7 +31,10 @@ HILLSIDE_STATION = ""
 
 # SNOTEL snow sites on the north and east sides of Mount Hood ("ID:STATE:SNTL"):
 # Greenpoint (3,320 ft), Red Hill (4,410 ft) and Mt Hood Test Site (5,380 ft).
-SNOTEL_STATIONS = ["504:OR:SNTL", "712:OR:SNTL", "651:OR:SNTL"]
+# Fifteenmile (5,970 ft, east side) only started in 2022, so it has no "percent of normal" yet.
+SNOTEL_STATIONS = ["504:OR:SNTL", "712:OR:SNTL", "651:OR:SNTL", "1314:OR:SNTL"]
+# Snow depth at Timberline Lodge, from NOAA's daily collection of snow reports.
+TIMBERLINE_ID = "TIM59_MADIS"
 
 # Snow-level picture: the illustration, its traced outline, and the elevations at its top
 # and bottom edges.

@@ -10,7 +10,7 @@ Two parts:
    freezing level is right now.
 """
 
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 import requests
 
@@ -131,6 +131,46 @@ def snotel(today):
     return sorted(sites, key=lambda s: s["elevation_ft"] or 0)
 
 
+def _noaa_depth(station, when):
+    """Newest snow depth from NOAA's 6-hourly snow reports at or before `when`: (inches, feet, time)."""
+    when = when.astimezone(timezone.utc)
+    t = when.replace(hour=when.hour // 6 * 6, minute=0, second=0, microsecond=0)
+    for _ in range(4):
+        r = requests.get("https://www.nohrsc.noaa.gov/nsa/discussions_text/Northwest/snowdepth/"
+                         f"{t:%Y%m}/snowdepth_{t:%Y%m%d%H}_e.txt",
+                         headers={"User-Agent": config.USER_AGENT}, timeout=60)
+        if r.ok:
+            for line in r.text.splitlines():
+                p = line.split("|")
+                if len(p) > 7 and p[0] == station and p[5] == "snowdepth" and p[8] == "in":
+                    at = datetime.strptime(p[6], "%Y-%m-%d %H").replace(tzinfo=timezone.utc)
+                    if when - at <= timedelta(hours=26) and 0 <= float(p[7]) <= 400:
+                        return float(p[7]), int(p[4].split()[0]), at
+        t -= timedelta(hours=6)
+    return None
+
+
+def timberline(now=None):
+    """Timberline Lodge as one more snow site. No percent of normal: NOAA's reports don't carry one."""
+    now = now or datetime.now(timezone.utc)
+    got = _noaa_depth(config.TIMBERLINE_ID, now)
+    if not got:
+        print("Timberline: no recent snow depth.")
+        return None
+    depth, feet, at = got
+
+    def change(days):
+        old = _noaa_depth(config.TIMBERLINE_ID, at - timedelta(days=days))
+        return None if not old or abs(depth - old[0]) > 40 * days else round(depth) - round(old[0])
+    day, week = change(1), change(7)
+    if day is None:                         # nothing to check it against, or an impossible jump
+        print(f"Timberline: {depth} inches can't be checked against yesterday; left out.")
+        return None
+    return {"name": "Timberline Lodge", "elevation_ft": feet, "snow_depth_in": round(depth),
+            "new_snow_24h_in": max(0, day), "depth_change_7d_in": week, "snow_water_in": None,
+            "pct_of_normal": None, "temp_f": None, "temp_time": None}
+
+
 def observed_snow_level(town_temp_f, sites):
     """Estimate the freezing level from the town temperature and the SNOTEL temperatures,
     then put the snow level about 1,000 ft below it."""
@@ -185,6 +225,13 @@ def gather(grid, today, town_temp_f):
         out["observed"] = observed_snow_level(town_temp_f, out["snotel"])
     except Exception as e:
         print(f"SNOTEL unavailable today ({e}).")
+    try:
+        t = timberline()
+        if t:
+            out["snotel"] = sorted(out["snotel"] + [t], key=lambda s: s["elevation_ft"] or 0)
+            print("Timberline Lodge:", t["snow_depth_in"], "inches,", t["new_snow_24h_in"], "new")
+    except Exception as e:
+        print(f"Timberline unavailable ({e}).")
     depth = None
     if depth is None:
         try:

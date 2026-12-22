@@ -91,7 +91,7 @@ every page. See the <a href="terms.html">terms of use</a> for the details.</p>
  <li>Forecasts and alerts: <a href="https://www.weather.gov/pqr/">National Weather Service</a></li>
  <li>Forecast models: <a href="https://open-meteo.com">Open-Meteo</a> (ECMWF, GFS, GEM, HRRR) and Google Weather</li>
  <li>Parkdale weather station: <a href="https://www.usbr.gov/pn/agrimet/">AgriMet</a>, Bureau of Reclamation</li>
- <li>Mountain snow sensors: <a href="https://www.nrcs.usda.gov/wps/portal/wcc/home/">USDA SNOTEL</a></li>
+ <li>Mountain snow sensors: <a href="https://www.nrcs.usda.gov/wps/portal/wcc/home/">USDA SNOTEL</a>, and <a href="https://www.nohrsc.noaa.gov/">NOAA</a> for Timberline Lodge</li>
  <li>Weather records: <a href="https://www.ncei.noaa.gov">NOAA NCEI</a> volunteer stations in Parkdale, 1912 to 2013, then AgriMet</li>
  <li>Air quality: <a href="https://www2.purpleair.com">PurpleAir</a> sensors (EPA-corrected) and Copernicus CAMS</li>
  <li>Satellite: <a href="https://www.star.nesdis.noaa.gov/GOES/">NOAA GOES-West</a> and <a href="https://worldview.earthdata.nasa.gov">NASA</a></li>

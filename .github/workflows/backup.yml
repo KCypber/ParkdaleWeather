@@ -1,0 +1,60 @@
+name: Backup morning run
+
+# About an hour or two after the morning forecast, makes sure today's went out. If it didn't
+# (or it has no audio), starts it again. Costs nothing when all is well.
+on:
+  schedule:
+    - cron: "17 14 * * *"
+    - cron: "47 15 * * *"
+  workflow_dispatch:
+    inputs:
+      pretend_failed:
+        description: "Test it: act as if this morning's forecast didn't go out"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: write            # lets it start the daily forecast
+
+env:
+  TZ: America/Los_Angeles
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PRETEND: ${{ inputs.pretend_failed }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check today's forecast and run it again if it's missing
+        run: |
+          daily=daily-forecast.yml
+          busy() { gh run list --workflow $daily --limit 5 --json status --jq '[.[]|select(.status!="completed")]|length'; }
+          for i in $(seq 40); do [ "$(busy)" = 0 ] && break; echo "The daily forecast is still running; waiting."; sleep 30; done
+          git pull -q || true
+          today=$(date +%F)
+          state=$(python3 - "$today" <<'PY'
+          import json, sys
+          try:
+              i = next(i for i in json.load(open("docs/forecasts.json")) if i["date"] == sys.argv[1])
+              print("ok" if i.get("audio") or i.get("video_url") else "no-audio")
+          except Exception:
+              print("missing")
+          PY
+          )
+          since=$(date -u -d "$today 00:00" +%FT%TZ)
+          good=$(gh run list --workflow $daily --limit 30 --json conclusion,createdAt --jq "[.[]|select(.conclusion==\"success\" and .createdAt>=\"$since\")]|length")
+          echo "Today's forecast: $state. Successful runs today: $good."
+          if [ "$state" = ok ] && [ "$good" != 0 ] && [ "$PRETEND" != true ]; then echo "All good. Nothing to do."; exit 0; fi
+          audio=true; [ "$PRETEND" = true ] && audio=false
+          echo "Starting the daily forecast again."
+          gh workflow run $daily -f make_video=false -f new_audio=$audio
+          sleep 30
+          for i in $(seq 60); do [ "$(busy)" = 0 ] && break; sleep 20; done
+          result=$(gh run list --workflow $daily --limit 1 --json conclusion --jq '.[0].conclusion')
+          echo "The rerun finished: $result"
+          [ "$result" = success ]

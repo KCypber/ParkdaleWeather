@@ -634,7 +634,7 @@ def _detail(data, items, all_time_html, snotel_table):
 <div class="card"><h2>Forecast</h2><table>{periods}</table></div>
 {(data.get("models") or {}).get("_table", "")}{snotel_table}{all_time_html}
 {'<div class="card"><h2>Recent days</h2><table>' + past + '</table></div>' if past else ''}
-<p class="note">Forecasts: National Weather Service and neighborhood stations. Snow: USDA SNOTEL. Satellite: NOAA GOES-West.
+<p class="note">Forecasts: National Weather Service and neighborhood stations. Snow: USDA SNOTEL and NOAA. Satellite: NOAA GOES-West.
 Records: NOAA, {esc(config.RECORDS_STATION_NAME)}. The presenter is AI-generated.</p>
 </details>"""
 
