@@ -16,6 +16,9 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+env:
+  TZ: America/Los_Angeles      # so "today" means today here, not in London
+
 jobs:
   satellite:
     runs-on: ubuntu-latest

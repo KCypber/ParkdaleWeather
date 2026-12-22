@@ -24,6 +24,9 @@ concurrency:
   group: pages              # shared with the satellite job so they never publish at once
   cancel-in-progress: false
 
+env:
+  TZ: America/Los_Angeles      # so "today" means today here, not in London
+
 jobs:
   forecast:
     runs-on: ubuntu-latest
