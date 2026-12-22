@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weather warnings · Parkdale Weather</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#2c4a6b">
+<style>
+ body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:1rem 1rem 3rem;
+      color:#1c2833;line-height:1.6;background:#eef2f5}
+ a{color:#2e86c1} h1{margin:.3rem 0 1rem}
+ .al{background:#fff;border-radius:18px;padding:1.1rem 1.3rem;box-shadow:0 2px 6px #0001;
+     border-top:8px solid #c0392b;margin-bottom:1rem}
+ .al h2{margin:.1rem 0;color:#a93226} .al h3{font-size:1rem;margin:1rem 0 .2rem}
+ .hd{font-weight:700} .src{font-size:.85rem;color:#5d6d7e} .none{background:#fff;border-radius:18px;padding:1rem 1.3rem}
+ .upd{font-size:.85rem;color:#5d6d7e}
+html[data-theme="dark"] body{background:#0f1720;color:#e5ecf2}
+html[data-theme="dark"] main,html[data-theme="dark"] .al,html[data-theme="dark"] .none{background:#18232f;box-shadow:none}
+html[data-theme="dark"] .tile{background:#223040}
+html[data-theme="dark"] .tile small,html[data-theme="dark"] small,html[data-theme="dark"] .src,html[data-theme="dark"] .upd,html[data-theme="dark"] .lead{color:#9fb3c4}
+html[data-theme="dark"] .short{background:#2b2418;border-color:#6b5532;color:#f0e2c8}
+html[data-theme="dark"] a{color:#7fb8e6}
+html[data-theme="dark"] .safety{background:#2b2418;border-color:#6b5532;color:#f0e2c8}
+html[data-theme="dark"] .safety a{color:#f5b041}
+html[data-theme="dark"] header{background:#0b1622}
+html[data-theme="dark"] table,html[data-theme="dark"] td,html[data-theme="dark"] th{border-color:#26333f}
+html[data-theme="dark"] th{background:#223040}
+html[data-theme="dark"] .card{background:#18232f}
+@media (prefers-color-scheme:dark){
+html:not([data-theme="light"]) body{background:#0f1720;color:#e5ecf2}
+html:not([data-theme="light"]) main,html:not([data-theme="light"]) .al,html:not([data-theme="light"]) .none{background:#18232f;box-shadow:none}
+html:not([data-theme="light"]) .tile{background:#223040}
+html:not([data-theme="light"]) .tile small,html:not([data-theme="light"]) small,html:not([data-theme="light"]) .src,html:not([data-theme="light"]) .upd,html:not([data-theme="light"]) .lead{color:#9fb3c4}
+html:not([data-theme="light"]) .short{background:#2b2418;border-color:#6b5532;color:#f0e2c8}
+html:not([data-theme="light"]) a{color:#7fb8e6}
+html:not([data-theme="light"]) .safety{background:#2b2418;border-color:#6b5532;color:#f0e2c8}
+html:not([data-theme="light"]) .safety a{color:#f5b041}
+html:not([data-theme="light"]) header{background:#0b1622}
+html:not([data-theme="light"]) table,html:not([data-theme="light"]) td,html:not([data-theme="light"]) th{border-color:#26333f}
+html:not([data-theme="light"]) th{background:#223040}
+html:not([data-theme="light"]) .card{background:#18232f}
+}
+
+.safety{background:#fef5e7;border:1px solid #f5cba7;border-radius:14px;padding:12px 14px;
+        margin:14px 0;font-size:.85rem;line-height:1.45;color:#6e2c00}
+.safety a{color:#a04000;font-weight:700}
+
+</style></head><body>
+<p><a href="index.html">← Back to today's forecast</a></p>
+<h1>Weather warnings</h1>
+<p class="upd" id="upd">Saved with this morning's forecast.</p>
+<div id="list"><p class="none">No active warnings for Parkdale right now.</p></div>
+<p class="upd">Straight from the National Weather Service. For the official page, see
+<a href="https://forecast.weather.gov/MapClick.php?lat=45.517&lon=-121.596">weather.gov</a>.</p>
+<div class="safety">
+<b>⚠️ Estimates only, not an official forecast.</b> Weather can change fast, especially on
+Mount Hood. Before heading out or making safety decisions, check the
+<a href="https://forecast.weather.gov/MapClick.php?lat=45.517&lon=-121.596">National Weather Service</a> and its warnings.
+In an emergency, call 911. <a href="terms.html">Terms of use</a></div><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>
+function esc(t){return (t||"").replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function paras(t){return (t||"").split(/\n\s*\n/).map(function(x){x=x.replace(/\n/g," ").trim();return x?"<p>"+esc(x)+"</p>":"";}).join("");}
+fetch("https://api.weather.gov/alerts/active?point=45.517,-121.596").then(r=>r.json()).then(function(j){
+ var f=j.features||[];
+ document.getElementById("list").innerHTML=f.length?f.map(function(a){var p=a.properties;
+  return '<article class="al"><h2>⚠ '+esc(p.event)+'</h2><p class="hd">'+esc(p.headline)+'</p>'+paras(p.description)+
+   (p.instruction?'<h3>What to do</h3>'+paras(p.instruction):"")+
+   '<p class="src">Issued by '+esc(p.senderName)+'. Areas: '+esc(p.areaDesc)+'</p></article>';}).join("")
+  :'<p class="none">No active warnings for Parkdale right now.</p>';
+ document.getElementById("upd").textContent="Up to date as of "+new Date().toLocaleTimeString([],{hour:"numeric",minute:"2-digit"})+".";
+}).catch(function(){});
+</script>
+</body></html>

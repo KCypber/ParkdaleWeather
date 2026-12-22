@@ -1,0 +1,9599 @@
+{
+ "station": "Parkdale volunteer stations to 2013, then the AgriMet station",
+ "station_id": "USC00356464,USC00356468,USC00356466",
+ "since": "1912-01-01",
+ "through": "2026-12-20",
+ "updated": "2026-12-22",
+ "all_time": {
+  "hottest": {
+   "value": 110.0,
+   "dates": [
+    "1994-07-22"
+   ]
+  },
+  "coldest": {
+   "value": -27.0,
+   "dates": [
+    "1950-02-03"
+   ]
+  },
+  "wettest_day": {
+   "value": 5.2,
+   "dates": [
+    "1972-01-11"
+   ]
+  },
+  "snowiest_day": {
+   "value": 40.0,
+   "dates": [
+    "1919-12-10"
+   ]
+  }
+ },
+ "days": {
+  "01-01": {
+   "record_high": {
+    "value": 60.0,
+    "years": [
+     1918
+    ]
+   },
+   "record_low": {
+    "value": -9.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 1.9,
+    "years": [
+     1933
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     2004
+    ]
+   },
+   "typical_high": 39,
+   "typical_low": 27
+  },
+  "01-02": {
+   "record_high": {
+    "value": 56.0,
+    "years": [
+     1918
+    ]
+   },
+   "record_low": {
+    "value": -3.0,
+    "years": [
+     1942
+    ]
+   },
+   "wettest": {
+    "value": 2.46,
+    "years": [
+     1921
+    ]
+   },
+   "snowiest": {
+    "value": 5.8,
+    "years": [
+     1977
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 26
+  },
+  "01-03": {
+   "record_high": {
+    "value": 60.0,
+    "years": [
+     1996
+    ]
+   },
+   "record_low": {
+    "value": -6.0,
+    "years": [
+     1959
+    ]
+   },
+   "wettest": {
+    "value": 2.8,
+    "years": [
+     2007
+    ]
+   },
+   "snowiest": {
+    "value": 11.0,
+    "years": [
+     1966
+    ]
+   },
+   "typical_high": 38,
+   "typical_low": 27
+  },
+  "01-04": {
+   "record_high": {
+    "value": 61.0,
+    "years": [
+     1989
+    ]
+   },
+   "record_low": {
+    "value": -7.0,
+    "years": [
+     1959
+    ]
+   },
+   "wettest": {
+    "value": 3.06,
+    "years": [
+     1936
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     2004
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 24
+  },
+  "01-05": {
+   "record_high": {
+    "value": 61.0,
+    "years": [
+     1999
+    ]
+   },
+   "record_low": {
+    "value": -3.0,
+    "years": [
+     2004
+    ]
+   },
+   "wettest": {
+    "value": 2.5,
+    "years": [
+     2009
+    ]
+   },
+   "snowiest": {
+    "value": 10.5,
+    "years": [
+     1941
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 26
+  },
+  "01-06": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1945
+    ]
+   },
+   "record_low": {
+    "value": -5.0,
+    "years": [
+     1942
+    ]
+   },
+   "wettest": {
+    "value": 3.8,
+    "years": [
+     1923
+    ]
+   },
+   "snowiest": {
+    "value": 29.0,
+    "years": [
+     1912
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 25
+  },
+  "01-07": {
+   "record_high": {
+    "value": 58.0,
+    "years": [
+     1983
+    ]
+   },
+   "record_low": {
+    "value": -10.0,
+    "years": [
+     1937
+    ]
+   },
+   "wettest": {
+    "value": 2.3,
+    "years": [
+     1948
+    ]
+   },
+   "snowiest": {
+    "value": 23.0,
+    "years": [
+     1912
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 28
+  },
+  "01-08": {
+   "record_high": {
+    "value": 58.0,
+    "years": [
+     1983,
+     1999
+    ]
+   },
+   "record_low": {
+    "value": -14.0,
+    "years": [
+     1937
+    ]
+   },
+   "wettest": {
+    "value": 1.76,
+    "years": [
+     1990
+    ]
+   },
+   "snowiest": {
+    "value": 12.4,
+    "years": [
+     1960
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 29
+  },
+  "01-09": {
+   "record_high": {
+    "value": 59.0,
+    "years": [
+     1999
+    ]
+   },
+   "record_low": {
+    "value": -7.0,
+    "years": [
+     1974
+    ]
+   },
+   "wettest": {
+    "value": 2.5,
+    "years": [
+     1953
+    ]
+   },
+   "snowiest": {
+    "value": 37.0,
+    "years": [
+     1980
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 29
+  },
+  "01-10": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1999
+    ]
+   },
+   "record_low": {
+    "value": -9.0,
+    "years": [
+     1949
+    ]
+   },
+   "wettest": {
+    "value": 2.1,
+    "years": [
+     1989
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1980
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 29
+  },
+  "01-11": {
+   "record_high": {
+    "value": 58.0,
+    "years": [
+     1953
+    ]
+   },
+   "record_low": {
+    "value": -9.0,
+    "years": [
+     1949
+    ]
+   },
+   "wettest": {
+    "value": 5.2,
+    "years": [
+     1972
+    ]
+   },
+   "snowiest": {
+    "value": 24.0,
+    "years": [
+     1998
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 29
+  },
+  "01-12": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     2009
+    ]
+   },
+   "record_low": {
+    "value": -6.0,
+    "years": [
+     1937,
+     1949
+    ]
+   },
+   "wettest": {
+    "value": 2.76,
+    "years": [
+     2021
+    ]
+   },
+   "snowiest": {
+    "value": 9.2,
+    "years": [
+     1974
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 27
+  },
+  "01-13": {
+   "record_high": {
+    "value": 62.29,
+    "years": [
+     2026
+    ]
+   },
+   "record_low": {
+    "value": -7.0,
+    "years": [
+     1949
+    ]
+   },
+   "wettest": {
+    "value": 2.22,
+    "years": [
+     1980
+    ]
+   },
+   "snowiest": {
+    "value": 16.5,
+    "years": [
+     1950
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 27
+  },
+  "01-14": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1994
+    ]
+   },
+   "record_low": {
+    "value": -5.0,
+    "years": [
+     1950
+    ]
+   },
+   "wettest": {
+    "value": 1.8,
+    "years": [
+     1951
+    ]
+   },
+   "snowiest": {
+    "value": 8.5,
+    "years": [
+     1951
+    ]
+   },
+   "typical_high": 42,
+   "typical_low": 27
+  },
+  "01-15": {
+   "record_high": {
+    "value": 63.24,
+    "years": [
+     2014
+    ]
+   },
+   "record_low": {
+    "value": -2.93,
+    "years": [
+     2024
+    ]
+   },
+   "wettest": {
+    "value": 3.31,
+    "years": [
+     1974
+    ]
+   },
+   "snowiest": {
+    "value": 12.0,
+    "years": [
+     1937
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 25
+  },
+  "01-16": {
+   "record_high": {
+    "value": 57.0,
+    "years": [
+     1940
+    ]
+   },
+   "record_low": {
+    "value": -5.47,
+    "years": [
+     2024
+    ]
+   },
+   "wettest": {
+    "value": 1.77,
+    "years": [
+     2011
+    ]
+   },
+   "snowiest": {
+    "value": 12.5,
+    "years": [
+     1951
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 25
+  },
+  "01-17": {
+   "record_high": {
+    "value": 58.0,
+    "years": [
+     1953
+    ]
+   },
+   "record_low": {
+    "value": -13.0,
+    "years": [
+     1950
+    ]
+   },
+   "wettest": {
+    "value": 2.38,
+    "years": [
+     2015
+    ]
+   },
+   "snowiest": {
+    "value": 19.0,
+    "years": [
+     1913
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 27
+  },
+  "01-18": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1991
+    ]
+   },
+   "record_low": {
+    "value": -16.0,
+    "years": [
+     1943
+    ]
+   },
+   "wettest": {
+    "value": 1.53,
+    "years": [
+     1953
+    ]
+   },
+   "snowiest": {
+    "value": 13.0,
+    "years": [
+     1950,
+     2012
+    ]
+   },
+   "typical_high": 42,
+   "typical_low": 28
+  },
+  "01-19": {
+   "record_high": {
+    "value": 61.0,
+    "years": [
+     1994
+    ]
+   },
+   "record_low": {
+    "value": -10.0,
+    "years": [
+     1922
+    ]
+   },
+   "wettest": {
+    "value": 1.27,
+    "years": [
+     1970
+    ]
+   },
+   "snowiest": {
+    "value": 17.0,
+    "years": [
+     1930
+    ]
+   },
+   "typical_high": 42,
+   "typical_low": 28
+  },
+  "01-20": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     2005
+    ]
+   },
+   "record_low": {
+    "value": -12.0,
+    "years": [
+     1930,
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 2.98,
+    "years": [
+     1972
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1943
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 29
+  },
+  "01-21": {
+   "record_high": {
+    "value": 58.5,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": -20.0,
+    "years": [
+     1930
+    ]
+   },
+   "wettest": {
+    "value": 1.95,
+    "years": [
+     1914
+    ]
+   },
+   "snowiest": {
+    "value": 15.0,
+    "years": [
+     1943
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 29
+  },
+  "01-22": {
+   "record_high": {
+    "value": 59.0,
+    "years": [
+     1919
+    ]
+   },
+   "record_low": {
+    "value": -17.0,
+    "years": [
+     1930
+    ]
+   },
+   "wettest": {
+    "value": 2.12,
+    "years": [
+     1954
+    ]
+   },
+   "snowiest": {
+    "value": 15.0,
+    "years": [
+     1954,
+     1957
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 28
+  },
+  "01-23": {
+   "record_high": {
+    "value": 59.0,
+    "years": [
+     1953
+    ]
+   },
+   "record_low": {
+    "value": -5.0,
+    "years": [
+     1927
+    ]
+   },
+   "wettest": {
+    "value": 1.73,
+    "years": [
+     1982
+    ]
+   },
+   "snowiest": {
+    "value": 12.0,
+    "years": [
+     1957
+    ]
+   },
+   "typical_high": 43,
+   "typical_low": 29
+  },
+  "01-24": {
+   "record_high": {
+    "value": 64.15,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": -8.0,
+    "years": [
+     1949
+    ]
+   },
+   "wettest": {
+    "value": 2.0,
+    "years": [
+     1946
+    ]
+   },
+   "snowiest": {
+    "value": 6.4,
+    "years": [
+     1965
+    ]
+   },
+   "typical_high": 43,
+   "typical_low": 29
+  },
+  "01-25": {
+   "record_high": {
+    "value": 61.24,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": -11.0,
+    "years": [
+     1957
+    ]
+   },
+   "wettest": {
+    "value": 2.53,
+    "years": [
+     1920
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1916
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 28
+  },
+  "01-26": {
+   "record_high": {
+    "value": 62.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": -23.0,
+    "years": [
+     1957
+    ]
+   },
+   "wettest": {
+    "value": 1.43,
+    "years": [
+     1920
+    ]
+   },
+   "snowiest": {
+    "value": 12.5,
+    "years": [
+     1950
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 28
+  },
+  "01-27": {
+   "record_high": {
+    "value": 69.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": -20.0,
+    "years": [
+     1957
+    ]
+   },
+   "wettest": {
+    "value": 2.49,
+    "years": [
+     1954
+    ]
+   },
+   "snowiest": {
+    "value": 26.4,
+    "years": [
+     1954
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 27
+  },
+  "01-28": {
+   "record_high": {
+    "value": 57.0,
+    "years": [
+     1962,
+     1971
+    ]
+   },
+   "record_low": {
+    "value": -21.0,
+    "years": [
+     1957
+    ]
+   },
+   "wettest": {
+    "value": 1.41,
+    "years": [
+     1965
+    ]
+   },
+   "snowiest": {
+    "value": 14.0,
+    "years": [
+     1929
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 29
+  },
+  "01-29": {
+   "record_high": {
+    "value": 62.0,
+    "years": [
+     1971
+    ]
+   },
+   "record_low": {
+    "value": -16.0,
+    "years": [
+     1957
+    ]
+   },
+   "wettest": {
+    "value": 1.27,
+    "years": [
+     2004
+    ]
+   },
+   "snowiest": {
+    "value": 12.0,
+    "years": [
+     1929
+    ]
+   },
+   "typical_high": 45,
+   "typical_low": 30
+  },
+  "01-30": {
+   "record_high": {
+    "value": 62.0,
+    "years": [
+     1971
+    ]
+   },
+   "record_low": {
+    "value": -11.0,
+    "years": [
+     1957
+    ]
+   },
+   "wettest": {
+    "value": 1.54,
+    "years": [
+     2003
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1947
+    ]
+   },
+   "typical_high": 45,
+   "typical_low": 29
+  },
+  "01-31": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1971
+    ]
+   },
+   "record_low": {
+    "value": -23.0,
+    "years": [
+     1950
+    ]
+   },
+   "wettest": {
+    "value": 1.32,
+    "years": [
+     2008
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     1916,
+     1937
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 30
+  },
+  "02-01": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": -13.0,
+    "years": [
+     1996
+    ]
+   },
+   "wettest": {
+    "value": 2.6,
+    "years": [
+     1916
+    ]
+   },
+   "snowiest": {
+    "value": 29.0,
+    "years": [
+     1916
+    ]
+   },
+   "typical_high": 43,
+   "typical_low": 28
+  },
+  "02-02": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     2005
+    ]
+   },
+   "record_low": {
+    "value": -17.0,
+    "years": [
+     1950
+    ]
+   },
+   "wettest": {
+    "value": 2.35,
+    "years": [
+     1916
+    ]
+   },
+   "snowiest": {
+    "value": 29.5,
+    "years": [
+     1916
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 28
+  },
+  "02-03": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     2005
+    ]
+   },
+   "record_low": {
+    "value": -27.0,
+    "years": [
+     1950
+    ]
+   },
+   "wettest": {
+    "value": 1.12,
+    "years": [
+     1952
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1916,
+     1937
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 29
+  },
+  "02-04": {
+   "record_high": {
+    "value": 59.19,
+    "years": [
+     2018
+    ]
+   },
+   "record_low": {
+    "value": -5.0,
+    "years": [
+     1950
+    ]
+   },
+   "wettest": {
+    "value": 1.25,
+    "years": [
+     1926,
+     1942
+    ]
+   },
+   "snowiest": {
+    "value": 14.0,
+    "years": [
+     1949
+    ]
+   },
+   "typical_high": 45,
+   "typical_low": 29
+  },
+  "02-05": {
+   "record_high": {
+    "value": 62.0,
+    "years": [
+     1917
+    ]
+   },
+   "record_low": {
+    "value": -1.0,
+    "years": [
+     1989
+    ]
+   },
+   "wettest": {
+    "value": 1.73,
+    "years": [
+     1946
+    ]
+   },
+   "snowiest": {
+    "value": 15.0,
+    "years": [
+     1946
+    ]
+   },
+   "typical_high": 42,
+   "typical_low": 29
+  },
+  "02-06": {
+   "record_high": {
+    "value": 58.41,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": -8.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 2.98,
+    "years": [
+     1943
+    ]
+   },
+   "snowiest": {
+    "value": 22.0,
+    "years": [
+     1916
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 30
+  },
+  "02-07": {
+   "record_high": {
+    "value": 66.27,
+    "years": [
+     2018
+    ]
+   },
+   "record_low": {
+    "value": -12.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 2.95,
+    "years": [
+     1996
+    ]
+   },
+   "snowiest": {
+    "value": 6.1,
+    "years": [
+     1985
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 30
+  },
+  "02-08": {
+   "record_high": {
+    "value": 60.32,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": -15.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 2.0,
+    "years": [
+     1996
+    ]
+   },
+   "snowiest": {
+    "value": 10.3,
+    "years": [
+     1985
+    ]
+   },
+   "typical_high": 43,
+   "typical_low": 27
+  },
+  "02-09": {
+   "record_high": {
+    "value": 65.3,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": -15.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 3.81,
+    "years": [
+     2020
+    ]
+   },
+   "snowiest": {
+    "value": 9.0,
+    "years": [
+     1918
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 28
+  },
+  "02-10": {
+   "record_high": {
+    "value": 70.42,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": -14.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 3.0,
+    "years": [
+     1949
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1959,
+     1973
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 28
+  },
+  "02-11": {
+   "record_high": {
+    "value": 60.0,
+    "years": [
+     1924
+    ]
+   },
+   "record_low": {
+    "value": -8.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 0.78,
+    "years": [
+     1943
+    ]
+   },
+   "snowiest": {
+    "value": 9.0,
+    "years": [
+     1923
+    ]
+   },
+   "typical_high": 45,
+   "typical_low": 29
+  },
+  "02-12": {
+   "record_high": {
+    "value": 62.52,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": -5.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 1.74,
+    "years": [
+     1936
+    ]
+   },
+   "snowiest": {
+    "value": 8.2,
+    "years": [
+     1986
+    ]
+   },
+   "typical_high": 47,
+   "typical_low": 29
+  },
+  "02-13": {
+   "record_high": {
+    "value": 59.0,
+    "years": [
+     1988
+    ]
+   },
+   "record_low": {
+    "value": -12.0,
+    "years": [
+     1933
+    ]
+   },
+   "wettest": {
+    "value": 2.0,
+    "years": [
+     1918
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1923,
+     1932
+    ]
+   },
+   "typical_high": 47,
+   "typical_low": 29
+  },
+  "02-14": {
+   "record_high": {
+    "value": 59.07,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": -2.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 1.47,
+    "years": [
+     2014
+    ]
+   },
+   "snowiest": {
+    "value": 12.0,
+    "years": [
+     1959
+    ]
+   },
+   "typical_high": 47,
+   "typical_low": 29
+  },
+  "02-15": {
+   "record_high": {
+    "value": 64.0,
+    "years": [
+     1982
+    ]
+   },
+   "record_low": {
+    "value": -8.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 1.57,
+    "years": [
+     1948
+    ]
+   },
+   "snowiest": {
+    "value": 19.5,
+    "years": [
+     1990
+    ]
+   },
+   "typical_high": 48,
+   "typical_low": 29
+  },
+  "02-16": {
+   "record_high": {
+    "value": 58.0,
+    "years": [
+     1930,
+     1934,
+     1977,
+     1982,
+     2010
+    ]
+   },
+   "record_low": {
+    "value": -11.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 1.69,
+    "years": [
+     1982
+    ]
+   },
+   "snowiest": {
+    "value": 4.5,
+    "years": [
+     1989
+    ]
+   },
+   "typical_high": 47,
+   "typical_low": 31
+  },
+  "02-17": {
+   "record_high": {
+    "value": 61.0,
+    "years": [
+     1920
+    ]
+   },
+   "record_low": {
+    "value": -10.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 3.25,
+    "years": [
+     1949
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     1937
+    ]
+   },
+   "typical_high": 47,
+   "typical_low": 30
+  },
+  "02-18": {
+   "record_high": {
+    "value": 65.49,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": 4.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 1.48,
+    "years": [
+     1974
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1937
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 29
+  },
+  "02-19": {
+   "record_high": {
+    "value": 62.0,
+    "years": [
+     1965,
+     1982
+    ]
+   },
+   "record_low": {
+    "value": 7.0,
+    "years": [
+     2006
+    ]
+   },
+   "wettest": {
+    "value": 1.45,
+    "years": [
+     1981
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1949,
+     1952
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 30
+  },
+  "02-20": {
+   "record_high": {
+    "value": 66.0,
+    "years": [
+     1988
+    ]
+   },
+   "record_low": {
+    "value": 12.0,
+    "years": [
+     1937
+    ]
+   },
+   "wettest": {
+    "value": 2.7,
+    "years": [
+     1927
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1917
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 29
+  },
+  "02-21": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1995
+    ]
+   },
+   "record_low": {
+    "value": 4.0,
+    "years": [
+     1957
+    ]
+   },
+   "wettest": {
+    "value": 1.49,
+    "years": [
+     1961
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1936,
+     1949
+    ]
+   },
+   "typical_high": 48,
+   "typical_low": 30
+  },
+  "02-22": {
+   "record_high": {
+    "value": 66.0,
+    "years": [
+     1988,
+     2002
+    ]
+   },
+   "record_low": {
+    "value": 11.0,
+    "years": [
+     1913
+    ]
+   },
+   "wettest": {
+    "value": 1.64,
+    "years": [
+     1948
+    ]
+   },
+   "snowiest": {
+    "value": 17.0,
+    "years": [
+     1957
+    ]
+   },
+   "typical_high": 48,
+   "typical_low": 30
+  },
+  "02-23": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1947
+    ]
+   },
+   "record_low": {
+    "value": 7.8,
+    "years": [
+     2018
+    ]
+   },
+   "wettest": {
+    "value": 2.19,
+    "years": [
+     2025
+    ]
+   },
+   "snowiest": {
+    "value": 4.5,
+    "years": [
+     1982
+    ]
+   },
+   "typical_high": 47,
+   "typical_low": 29
+  },
+  "02-24": {
+   "record_high": {
+    "value": 68.0,
+    "years": [
+     1947
+    ]
+   },
+   "record_low": {
+    "value": 3.0,
+    "years": [
+     1962
+    ]
+   },
+   "wettest": {
+    "value": 2.75,
+    "years": [
+     1994
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     1917
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 29
+  },
+  "02-25": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1986,
+     1995
+    ]
+   },
+   "record_low": {
+    "value": 4.23,
+    "years": [
+     2023
+    ]
+   },
+   "wettest": {
+    "value": 1.34,
+    "years": [
+     2024
+    ]
+   },
+   "snowiest": {
+    "value": 11.5,
+    "years": [
+     1994
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 27
+  },
+  "02-26": {
+   "record_high": {
+    "value": 69.0,
+    "years": [
+     1932
+    ]
+   },
+   "record_low": {
+    "value": -1.0,
+    "years": [
+     2011
+    ]
+   },
+   "wettest": {
+    "value": 1.11,
+    "years": [
+     1957
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1931
+    ]
+   },
+   "typical_high": 45,
+   "typical_low": 26
+  },
+  "02-27": {
+   "record_high": {
+    "value": 69.59,
+    "years": [
+     2026
+    ]
+   },
+   "record_low": {
+    "value": 4.0,
+    "years": [
+     1962
+    ]
+   },
+   "wettest": {
+    "value": 1.88,
+    "years": [
+     1972
+    ]
+   },
+   "snowiest": {
+    "value": 4.7,
+    "years": [
+     1971
+    ]
+   },
+   "typical_high": 48,
+   "typical_low": 26
+  },
+  "02-28": {
+   "record_high": {
+    "value": 67.0,
+    "years": [
+     1923
+    ]
+   },
+   "record_low": {
+    "value": -1.0,
+    "years": [
+     1922
+    ]
+   },
+   "wettest": {
+    "value": 1.27,
+    "years": [
+     2022
+    ]
+   },
+   "snowiest": {
+    "value": 12.0,
+    "years": [
+     1962
+    ]
+   },
+   "typical_high": 47,
+   "typical_low": 28
+  },
+  "02-29": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1988
+    ]
+   },
+   "record_low": {
+    "value": 9.0,
+    "years": [
+     1960
+    ]
+   },
+   "wettest": {
+    "value": 0.41,
+    "years": [
+     2024
+    ]
+   },
+   "snowiest": {
+    "value": 4.6,
+    "years": [
+     1976
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 30
+  },
+  "03-01": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": -1.0,
+    "years": [
+     1922
+    ]
+   },
+   "wettest": {
+    "value": 1.6,
+    "years": [
+     1961
+    ]
+   },
+   "snowiest": {
+    "value": 12.0,
+    "years": [
+     1962
+    ]
+   },
+   "typical_high": 47,
+   "typical_low": 29
+  },
+  "03-02": {
+   "record_high": {
+    "value": 70.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1966
+    ]
+   },
+   "wettest": {
+    "value": 2.8,
+    "years": [
+     2023
+    ]
+   },
+   "snowiest": {
+    "value": 18.0,
+    "years": [
+     1962
+    ]
+   },
+   "typical_high": 47,
+   "typical_low": 30
+  },
+  "03-03": {
+   "record_high": {
+    "value": 62.0,
+    "years": [
+     1986
+    ]
+   },
+   "record_low": {
+    "value": 10.67,
+    "years": [
+     2019
+    ]
+   },
+   "wettest": {
+    "value": 1.29,
+    "years": [
+     1916
+    ]
+   },
+   "snowiest": {
+    "value": 10.8,
+    "years": [
+     1960
+    ]
+   },
+   "typical_high": 49,
+   "typical_low": 29
+  },
+  "03-04": {
+   "record_high": {
+    "value": 62.0,
+    "years": [
+     1929
+    ]
+   },
+   "record_low": {
+    "value": 7.91,
+    "years": [
+     2019
+    ]
+   },
+   "wettest": {
+    "value": 1.1,
+    "years": [
+     1979
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1951,
+     1960,
+     1971
+    ]
+   },
+   "typical_high": 50,
+   "typical_low": 30
+  },
+  "03-05": {
+   "record_high": {
+    "value": 67.0,
+    "years": [
+     1986
+    ]
+   },
+   "record_low": {
+    "value": -7.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 1.42,
+    "years": [
+     1974
+    ]
+   },
+   "snowiest": {
+    "value": 9.0,
+    "years": [
+     1961
+    ]
+   },
+   "typical_high": 49,
+   "typical_low": 30
+  },
+  "03-06": {
+   "record_high": {
+    "value": 70.0,
+    "years": [
+     2005
+    ]
+   },
+   "record_low": {
+    "value": 4.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 1.5,
+    "years": [
+     1916
+    ]
+   },
+   "snowiest": {
+    "value": 4.5,
+    "years": [
+     1980
+    ]
+   },
+   "typical_high": 51,
+   "typical_low": 30
+  },
+  "03-07": {
+   "record_high": {
+    "value": 69.0,
+    "years": [
+     2005
+    ]
+   },
+   "record_low": {
+    "value": 19.0,
+    "years": [
+     1974
+    ]
+   },
+   "wettest": {
+    "value": 3.1,
+    "years": [
+     2003
+    ]
+   },
+   "snowiest": {
+    "value": 4.0,
+    "years": [
+     1956
+    ]
+   },
+   "typical_high": 52,
+   "typical_low": 29
+  },
+  "03-08": {
+   "record_high": {
+    "value": 73.0,
+    "years": [
+     2005
+    ]
+   },
+   "record_low": {
+    "value": 17.0,
+    "years": [
+     1933
+    ]
+   },
+   "wettest": {
+    "value": 1.2,
+    "years": [
+     2017
+    ]
+   },
+   "snowiest": {
+    "value": 9.0,
+    "years": [
+     1951
+    ]
+   },
+   "typical_high": 50,
+   "typical_low": 30
+  },
+  "03-09": {
+   "record_high": {
+    "value": 72.0,
+    "years": [
+     2005
+    ]
+   },
+   "record_low": {
+    "value": 17.0,
+    "years": [
+     1933
+    ]
+   },
+   "wettest": {
+    "value": 1.39,
+    "years": [
+     1928
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1951
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 31
+  },
+  "03-10": {
+   "record_high": {
+    "value": 72.0,
+    "years": [
+     2005
+    ]
+   },
+   "record_low": {
+    "value": 17.0,
+    "years": [
+     1948,
+     1956
+    ]
+   },
+   "wettest": {
+    "value": 2.18,
+    "years": [
+     1928
+    ]
+   },
+   "snowiest": {
+    "value": 4.0,
+    "years": [
+     1933,
+     1955,
+     1960,
+     1997
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 31
+  },
+  "03-11": {
+   "record_high": {
+    "value": 75.0,
+    "years": [
+     2005
+    ]
+   },
+   "record_low": {
+    "value": 9.0,
+    "years": [
+     1956
+    ]
+   },
+   "wettest": {
+    "value": 2.23,
+    "years": [
+     2026
+    ]
+   },
+   "snowiest": {
+    "value": 4.0,
+    "years": [
+     1917
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 32
+  },
+  "03-12": {
+   "record_high": {
+    "value": 74.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": 11.0,
+    "years": [
+     1956
+    ]
+   },
+   "wettest": {
+    "value": 2.58,
+    "years": [
+     2026
+    ]
+   },
+   "snowiest": {
+    "value": 7.2,
+    "years": [
+     1991
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 32
+  },
+  "03-13": {
+   "record_high": {
+    "value": 70.0,
+    "years": [
+     1926
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1944
+    ]
+   },
+   "wettest": {
+    "value": 0.96,
+    "years": [
+     2016
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1955
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 32
+  },
+  "03-14": {
+   "record_high": {
+    "value": 74.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1944
+    ]
+   },
+   "wettest": {
+    "value": 0.72,
+    "years": [
+     2026
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1957
+    ]
+   },
+   "typical_high": 52,
+   "typical_low": 34
+  },
+  "03-15": {
+   "record_high": {
+    "value": 72.0,
+    "years": [
+     1941
+    ]
+   },
+   "record_low": {
+    "value": 19.0,
+    "years": [
+     1944
+    ]
+   },
+   "wettest": {
+    "value": 1.51,
+    "years": [
+     1951
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1946
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 33
+  },
+  "03-16": {
+   "record_high": {
+    "value": 72.0,
+    "years": [
+     1941
+    ]
+   },
+   "record_low": {
+    "value": 18.0,
+    "years": [
+     1917
+    ]
+   },
+   "wettest": {
+    "value": 0.98,
+    "years": [
+     1950
+    ]
+   },
+   "snowiest": {
+    "value": 2.0,
+    "years": [
+     1927,
+     1949
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 33
+  },
+  "03-17": {
+   "record_high": {
+    "value": 75.0,
+    "years": [
+     1947
+    ]
+   },
+   "record_low": {
+    "value": 18.0,
+    "years": [
+     1922
+    ]
+   },
+   "wettest": {
+    "value": 1.38,
+    "years": [
+     1975
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1975
+    ]
+   },
+   "typical_high": 52,
+   "typical_low": 32
+  },
+  "03-18": {
+   "record_high": {
+    "value": 74.92,
+    "years": [
+     2026
+    ]
+   },
+   "record_low": {
+    "value": 11.0,
+    "years": [
+     1965
+    ]
+   },
+   "wettest": {
+    "value": 2.52,
+    "years": [
+     1938
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     1938
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 32
+  },
+  "03-19": {
+   "record_high": {
+    "value": 75.78,
+    "years": [
+     2026
+    ]
+   },
+   "record_low": {
+    "value": 16.0,
+    "years": [
+     1965
+    ]
+   },
+   "wettest": {
+    "value": 0.67,
+    "years": [
+     1931
+    ]
+   },
+   "snowiest": {
+    "value": 5.5,
+    "years": [
+     1938
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 31
+  },
+  "03-20": {
+   "record_high": {
+    "value": 79.0,
+    "years": [
+     1940
+    ]
+   },
+   "record_low": {
+    "value": 20.0,
+    "years": [
+     1943,
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 1.08,
+    "years": [
+     2013
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1924
+    ]
+   },
+   "typical_high": 55,
+   "typical_low": 31
+  },
+  "03-21": {
+   "record_high": {
+    "value": 76.0,
+    "years": [
+     1940
+    ]
+   },
+   "record_low": {
+    "value": 20.0,
+    "years": [
+     1912,
+     1913,
+     1943
+    ]
+   },
+   "wettest": {
+    "value": 1.36,
+    "years": [
+     1930
+    ]
+   },
+   "snowiest": {
+    "value": 5.0,
+    "years": [
+     1916,
+     1957
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 32
+  },
+  "03-22": {
+   "record_high": {
+    "value": 77.0,
+    "years": [
+     2001
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1913
+    ]
+   },
+   "wettest": {
+    "value": 1.4,
+    "years": [
+     2012
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     1938
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 31
+  },
+  "03-23": {
+   "record_high": {
+    "value": 74.0,
+    "years": [
+     1939,
+     1960
+    ]
+   },
+   "record_low": {
+    "value": 21.0,
+    "years": [
+     2012
+    ]
+   },
+   "wettest": {
+    "value": 0.74,
+    "years": [
+     1944
+    ]
+   },
+   "snowiest": {
+    "value": 4.0,
+    "years": [
+     1950
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 32
+  },
+  "03-24": {
+   "record_high": {
+    "value": 73.0,
+    "years": [
+     1939
+    ]
+   },
+   "record_low": {
+    "value": 19.0,
+    "years": [
+     1965
+    ]
+   },
+   "wettest": {
+    "value": 1.42,
+    "years": [
+     1932
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1913
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 33
+  },
+  "03-25": {
+   "record_high": {
+    "value": 72.0,
+    "years": [
+     1960
+    ]
+   },
+   "record_low": {
+    "value": 11.0,
+    "years": [
+     1913
+    ]
+   },
+   "wettest": {
+    "value": 2.33,
+    "years": [
+     1935
+    ]
+   },
+   "snowiest": {
+    "value": 10.4,
+    "years": [
+     1955
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 33
+  },
+  "03-26": {
+   "record_high": {
+    "value": 74.97,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 1.63,
+    "years": [
+     1965
+    ]
+   },
+   "snowiest": {
+    "value": 18.4,
+    "years": [
+     1965
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 31
+  },
+  "03-27": {
+   "record_high": {
+    "value": 72.77,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": 20.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 2.1,
+    "years": [
+     1936
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1931
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 33
+  },
+  "03-28": {
+   "record_high": {
+    "value": 78.0,
+    "years": [
+     1930
+    ]
+   },
+   "record_low": {
+    "value": 20.0,
+    "years": [
+     1962
+    ]
+   },
+   "wettest": {
+    "value": 1.63,
+    "years": [
+     1934
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1936
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 33
+  },
+  "03-29": {
+   "record_high": {
+    "value": 74.0,
+    "years": [
+     1923,
+     1994
+    ]
+   },
+   "record_low": {
+    "value": 17.0,
+    "years": [
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 1.65,
+    "years": [
+     1913
+    ]
+   },
+   "snowiest": {
+    "value": 5.0,
+    "years": [
+     1924
+    ]
+   },
+   "typical_high": 57,
+   "typical_low": 33
+  },
+  "03-30": {
+   "record_high": {
+    "value": 77.0,
+    "years": [
+     2003
+    ]
+   },
+   "record_low": {
+    "value": 12.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 2.05,
+    "years": [
+     2012
+    ]
+   },
+   "snowiest": {
+    "value": 4.0,
+    "years": [
+     1959
+    ]
+   },
+   "typical_high": 58,
+   "typical_low": 33
+  },
+  "03-31": {
+   "record_high": {
+    "value": 74.29,
+    "years": [
+     2016
+    ]
+   },
+   "record_low": {
+    "value": 21.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 4.55,
+    "years": [
+     1931
+    ]
+   },
+   "snowiest": {
+    "value": 4.0,
+    "years": [
+     1920
+    ]
+   },
+   "typical_high": 57,
+   "typical_low": 34
+  },
+  "04-01": {
+   "record_high": {
+    "value": 74.2,
+    "years": [
+     2016
+    ]
+   },
+   "record_low": {
+    "value": 18.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 1.13,
+    "years": [
+     1931
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1936
+    ]
+   },
+   "typical_high": 57,
+   "typical_low": 34
+  },
+  "04-02": {
+   "record_high": {
+    "value": 76.23,
+    "years": [
+     2024
+    ]
+   },
+   "record_low": {
+    "value": 16.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 0.73,
+    "years": [
+     1917
+    ]
+   },
+   "snowiest": {
+    "value": 5.5,
+    "years": [
+     2010
+    ]
+   },
+   "typical_high": 56,
+   "typical_low": 33
+  },
+  "04-03": {
+   "record_high": {
+    "value": 78.0,
+    "years": [
+     1992
+    ]
+   },
+   "record_low": {
+    "value": 19.0,
+    "years": [
+     1918
+    ]
+   },
+   "wettest": {
+    "value": 0.9,
+    "years": [
+     1988
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1936
+    ]
+   },
+   "typical_high": 56,
+   "typical_low": 32
+  },
+  "04-04": {
+   "record_high": {
+    "value": 75.0,
+    "years": [
+     1960
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1961
+    ]
+   },
+   "wettest": {
+    "value": 1.79,
+    "years": [
+     2022
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     1935
+    ]
+   },
+   "typical_high": 55,
+   "typical_low": 34
+  },
+  "04-05": {
+   "record_high": {
+    "value": 74.0,
+    "years": [
+     1952,
+     1960
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1975
+    ]
+   },
+   "wettest": {
+    "value": 1.05,
+    "years": [
+     2011
+    ]
+   },
+   "snowiest": {
+    "value": 0.3,
+    "years": [
+     1956
+    ]
+   },
+   "typical_high": 55,
+   "typical_low": 34
+  },
+  "04-06": {
+   "record_high": {
+    "value": 77.59,
+    "years": [
+     2026
+    ]
+   },
+   "record_low": {
+    "value": 23.0,
+    "years": [
+     1956,
+     1997,
+     1999
+    ]
+   },
+   "wettest": {
+    "value": 0.8,
+    "years": [
+     1962
+    ]
+   },
+   "snowiest": {
+    "value": 0.4,
+    "years": [
+     1970
+    ]
+   },
+   "typical_high": 57,
+   "typical_low": 35
+  },
+  "04-07": {
+   "record_high": {
+    "value": 77.89,
+    "years": [
+     2016
+    ]
+   },
+   "record_low": {
+    "value": 23.0,
+    "years": [
+     2012
+    ]
+   },
+   "wettest": {
+    "value": 1.96,
+    "years": [
+     2019
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1933
+    ]
+   },
+   "typical_high": 57,
+   "typical_low": 35
+  },
+  "04-08": {
+   "record_high": {
+    "value": 81.9,
+    "years": [
+     2016
+    ]
+   },
+   "record_low": {
+    "value": 23.0,
+    "years": [
+     1929,
+     1952
+    ]
+   },
+   "wettest": {
+    "value": 1.59,
+    "years": [
+     2019
+    ]
+   },
+   "snowiest": {
+    "value": 1.0,
+    "years": [
+     1927,
+     1929,
+     1945,
+     1972
+    ]
+   },
+   "typical_high": 58,
+   "typical_low": 35
+  },
+  "04-09": {
+   "record_high": {
+    "value": 80.0,
+    "years": [
+     1925
+    ]
+   },
+   "record_low": {
+    "value": 23.0,
+    "years": [
+     1927
+    ]
+   },
+   "wettest": {
+    "value": 0.92,
+    "years": [
+     1991
+    ]
+   },
+   "snowiest": {
+    "value": 3.5,
+    "years": [
+     1991
+    ]
+   },
+   "typical_high": 57,
+   "typical_low": 35
+  },
+  "04-10": {
+   "record_high": {
+    "value": 80.0,
+    "years": [
+     1925
+    ]
+   },
+   "record_low": {
+    "value": 20.0,
+    "years": [
+     1933
+    ]
+   },
+   "wettest": {
+    "value": 0.64,
+    "years": [
+     1984,
+     2007
+    ]
+   },
+   "snowiest": {
+    "value": 1.5,
+    "years": [
+     1991
+    ]
+   },
+   "typical_high": 58,
+   "typical_low": 36
+  },
+  "04-11": {
+   "record_high": {
+    "value": 79.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1997
+    ]
+   },
+   "wettest": {
+    "value": 0.71,
+    "years": [
+     1982
+    ]
+   },
+   "snowiest": {
+    "value": 5.3,
+    "years": [
+     1971
+    ]
+   },
+   "typical_high": 57,
+   "typical_low": 34
+  },
+  "04-12": {
+   "record_high": {
+    "value": 81.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": 21.0,
+    "years": [
+     1997
+    ]
+   },
+   "wettest": {
+    "value": 1.02,
+    "years": [
+     1955
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1981
+    ]
+   },
+   "typical_high": 58,
+   "typical_low": 35
+  },
+  "04-13": {
+   "record_high": {
+    "value": 86.0,
+    "years": [
+     1947
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1968
+    ]
+   },
+   "wettest": {
+    "value": 1.55,
+    "years": [
+     1937
+    ]
+   },
+   "snowiest": {
+    "value": 1.5,
+    "years": [
+     1922
+    ]
+   },
+   "typical_high": 56,
+   "typical_low": 36
+  },
+  "04-14": {
+   "record_high": {
+    "value": 86.0,
+    "years": [
+     1947
+    ]
+   },
+   "record_low": {
+    "value": 23.0,
+    "years": [
+     1912
+    ]
+   },
+   "wettest": {
+    "value": 1.36,
+    "years": [
+     1929
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1922,
+     1924
+    ]
+   },
+   "typical_high": 55,
+   "typical_low": 34
+  },
+  "04-15": {
+   "record_high": {
+    "value": 81.0,
+    "years": [
+     1926
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1983
+    ]
+   },
+   "wettest": {
+    "value": 1.06,
+    "years": [
+     2026
+    ]
+   },
+   "snowiest": {
+    "value": 1.0,
+    "years": [
+     1924
+    ]
+   },
+   "typical_high": 56,
+   "typical_low": 35
+  },
+  "04-16": {
+   "record_high": {
+    "value": 82.0,
+    "years": [
+     1943
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1967
+    ]
+   },
+   "wettest": {
+    "value": 0.83,
+    "years": [
+     2011
+    ]
+   },
+   "snowiest": {
+    "value": 1.3,
+    "years": [
+     1955
+    ]
+   },
+   "typical_high": 59,
+   "typical_low": 35
+  },
+  "04-17": {
+   "record_high": {
+    "value": 79.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1933,
+     1972
+    ]
+   },
+   "wettest": {
+    "value": 0.89,
+    "years": [
+     1958
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1972
+    ]
+   },
+   "typical_high": 60,
+   "typical_low": 35
+  },
+  "04-18": {
+   "record_high": {
+    "value": 81.4,
+    "years": [
+     2016
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1931
+    ]
+   },
+   "wettest": {
+    "value": 0.98,
+    "years": [
+     1982
+    ]
+   },
+   "snowiest": {
+    "value": 1.0,
+    "years": [
+     1927
+    ]
+   },
+   "typical_high": 59,
+   "typical_low": 36
+  },
+  "04-19": {
+   "record_high": {
+    "value": 85.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1966
+    ]
+   },
+   "wettest": {
+    "value": 1.11,
+    "years": [
+     1965
+    ]
+   },
+   "snowiest": {
+    "value": 0.8,
+    "years": [
+     1985
+    ]
+   },
+   "typical_high": 61,
+   "typical_low": 34
+  },
+  "04-20": {
+   "record_high": {
+    "value": 84.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": 21.0,
+    "years": [
+     1927
+    ]
+   },
+   "wettest": {
+    "value": 2.9,
+    "years": [
+     1958
+    ]
+   },
+   "snowiest": {
+    "value": 5.0,
+    "years": [
+     1961
+    ]
+   },
+   "typical_high": 63,
+   "typical_low": 36
+  },
+  "04-21": {
+   "record_high": {
+    "value": 85.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": 20.0,
+    "years": [
+     1951
+    ]
+   },
+   "wettest": {
+    "value": 1.22,
+    "years": [
+     1988
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1937,
+     2008
+    ]
+   },
+   "typical_high": 61,
+   "typical_low": 36
+  },
+  "04-22": {
+   "record_high": {
+    "value": 80.0,
+    "years": [
+     1986
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1995
+    ]
+   },
+   "wettest": {
+    "value": 0.48,
+    "years": [
+     1942
+    ]
+   },
+   "snowiest": {
+    "value": 0.5,
+    "years": [
+     1913
+    ]
+   },
+   "typical_high": 60,
+   "typical_low": 35
+  },
+  "04-23": {
+   "record_high": {
+    "value": 78.0,
+    "years": [
+     1946,
+     1977,
+     2012
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 0.98,
+    "years": [
+     1996
+    ]
+   },
+   "snowiest": {
+    "value": 2.0,
+    "years": [
+     1950
+    ]
+   },
+   "typical_high": 60,
+   "typical_low": 36
+  },
+  "04-24": {
+   "record_high": {
+    "value": 82.0,
+    "years": [
+     1966
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1986
+    ]
+   },
+   "wettest": {
+    "value": 1.3,
+    "years": [
+     1996
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 61,
+   "typical_low": 36
+  },
+  "04-25": {
+   "record_high": {
+    "value": 80.0,
+    "years": [
+     2001
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 0.8,
+    "years": [
+     1940
+    ]
+   },
+   "snowiest": {
+    "value": 0.5,
+    "years": [
+     1970
+    ]
+   },
+   "typical_high": 61,
+   "typical_low": 36
+  },
+  "04-26": {
+   "record_high": {
+    "value": 83.0,
+    "years": [
+     1926
+    ]
+   },
+   "record_low": {
+    "value": 26.0,
+    "years": [
+     1912,
+     1984
+    ]
+   },
+   "wettest": {
+    "value": 0.64,
+    "years": [
+     1955
+    ]
+   },
+   "snowiest": {
+    "value": 0.1,
+    "years": [
+     1955
+    ]
+   },
+   "typical_high": 63,
+   "typical_low": 36
+  },
+  "04-27": {
+   "record_high": {
+    "value": 86.0,
+    "years": [
+     1926
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1948,
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 2.09,
+    "years": [
+     1962
+    ]
+   },
+   "snowiest": {
+    "value": 0.4,
+    "years": [
+     1955
+    ]
+   },
+   "typical_high": 61,
+   "typical_low": 38
+  },
+  "04-28": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     1926
+    ]
+   },
+   "record_low": {
+    "value": 26.0,
+    "years": [
+     1913,
+     1973
+    ]
+   },
+   "wettest": {
+    "value": 1.36,
+    "years": [
+     1990
+    ]
+   },
+   "snowiest": {
+    "value": 1.0,
+    "years": [
+     1962
+    ]
+   },
+   "typical_high": 61,
+   "typical_low": 38
+  },
+  "04-29": {
+   "record_high": {
+    "value": 83.7,
+    "years": [
+     2023
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1952
+    ]
+   },
+   "wettest": {
+    "value": 0.32,
+    "years": [
+     2024
+    ]
+   },
+   "snowiest": {
+    "value": 0.5,
+    "years": [
+     1969
+    ]
+   },
+   "typical_high": 61,
+   "typical_low": 38
+  },
+  "04-30": {
+   "record_high": {
+    "value": 79.0,
+    "years": [
+     1914,
+     1931
+    ]
+   },
+   "record_low": {
+    "value": 26.0,
+    "years": [
+     1939,
+     1986
+    ]
+   },
+   "wettest": {
+    "value": 1.21,
+    "years": [
+     1940
+    ]
+   },
+   "snowiest": {
+    "value": 1.5,
+    "years": [
+     1988
+    ]
+   },
+   "typical_high": 62,
+   "typical_low": 37
+  },
+  "05-01": {
+   "record_high": {
+    "value": 83.0,
+    "years": [
+     1914
+    ]
+   },
+   "record_low": {
+    "value": 20.0,
+    "years": [
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 1.7,
+    "years": [
+     1949
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 63,
+   "typical_low": 36
+  },
+  "05-02": {
+   "record_high": {
+    "value": 85.0,
+    "years": [
+     1945
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1952
+    ]
+   },
+   "wettest": {
+    "value": 0.7,
+    "years": [
+     1949
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 64,
+   "typical_low": 39
+  },
+  "05-03": {
+   "record_high": {
+    "value": 85.3,
+    "years": [
+     2026
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1919
+    ]
+   },
+   "wettest": {
+    "value": 1.13,
+    "years": [
+     1948
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 63,
+   "typical_low": 39
+  },
+  "05-04": {
+   "record_high": {
+    "value": 84.6,
+    "years": [
+     2017
+    ]
+   },
+   "record_low": {
+    "value": 26.0,
+    "years": [
+     1930
+    ]
+   },
+   "wettest": {
+    "value": 0.83,
+    "years": [
+     1941
+    ]
+   },
+   "snowiest": {
+    "value": 0.4,
+    "years": [
+     1978
+    ]
+   },
+   "typical_high": 63,
+   "typical_low": 38
+  },
+  "05-05": {
+   "record_high": {
+    "value": 89.0,
+    "years": [
+     1966
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1937
+    ]
+   },
+   "wettest": {
+    "value": 1.19,
+    "years": [
+     1941
+    ]
+   },
+   "snowiest": {
+    "value": 2.5,
+    "years": [
+     1965
+    ]
+   },
+   "typical_high": 62,
+   "typical_low": 39
+  },
+  "05-06": {
+   "record_high": {
+    "value": 86.0,
+    "years": [
+     1992
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1933,
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 0.8,
+    "years": [
+     2022
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 64,
+   "typical_low": 39
+  },
+  "05-07": {
+   "record_high": {
+    "value": 89.0,
+    "years": [
+     1992
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 0.81,
+    "years": [
+     2022
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 66,
+   "typical_low": 38
+  },
+  "05-08": {
+   "record_high": {
+    "value": 88.0,
+    "years": [
+     1987
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     2002
+    ]
+   },
+   "wettest": {
+    "value": 0.69,
+    "years": [
+     1962
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 66,
+   "typical_low": 38
+  },
+  "05-09": {
+   "record_high": {
+    "value": 92.0,
+    "years": [
+     1987
+    ]
+   },
+   "record_low": {
+    "value": 26.0,
+    "years": [
+     1922
+    ]
+   },
+   "wettest": {
+    "value": 1.12,
+    "years": [
+     1918
+    ]
+   },
+   "snowiest": {
+    "value": 1.5,
+    "years": [
+     1916
+    ]
+   },
+   "typical_high": 65,
+   "typical_low": 38
+  },
+  "05-10": {
+   "record_high": {
+    "value": 89.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": 26.0,
+    "years": [
+     1920,
+     1999
+    ]
+   },
+   "wettest": {
+    "value": 0.72,
+    "years": [
+     1937
+    ]
+   },
+   "snowiest": {
+    "value": 1.0,
+    "years": [
+     1916
+    ]
+   },
+   "typical_high": 67,
+   "typical_low": 39
+  },
+  "05-11": {
+   "record_high": {
+    "value": 94.0,
+    "years": [
+     1924
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1920,
+     1942
+    ]
+   },
+   "wettest": {
+    "value": 0.64,
+    "years": [
+     2015
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 66,
+   "typical_low": 40
+  },
+  "05-12": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1924
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 0.82,
+    "years": [
+     1945
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 67,
+   "typical_low": 39
+  },
+  "05-13": {
+   "record_high": {
+    "value": 94.0,
+    "years": [
+     1949
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1958
+    ]
+   },
+   "wettest": {
+    "value": 0.65,
+    "years": [
+     1945
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 67,
+   "typical_low": 41
+  },
+  "05-14": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1939
+    ]
+   },
+   "record_low": {
+    "value": 28.0,
+    "years": [
+     1964,
+     2007
+    ]
+   },
+   "wettest": {
+    "value": 1.03,
+    "years": [
+     2022
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 69,
+   "typical_low": 41
+  },
+  "05-15": {
+   "record_high": {
+    "value": 86.0,
+    "years": [
+     1967
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1932
+    ]
+   },
+   "wettest": {
+    "value": 0.85,
+    "years": [
+     2011
+    ]
+   },
+   "snowiest": {
+    "value": 0.7,
+    "years": [
+     1974
+    ]
+   },
+   "typical_high": 68,
+   "typical_low": 41
+  },
+  "05-16": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1967
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1974,
+     1986,
+     2002
+    ]
+   },
+   "wettest": {
+    "value": 0.72,
+    "years": [
+     1945
+    ]
+   },
+   "snowiest": {
+    "value": 0.5,
+    "years": [
+     1917
+    ]
+   },
+   "typical_high": 67,
+   "typical_low": 43
+  },
+  "05-17": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     2008
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1943
+    ]
+   },
+   "wettest": {
+    "value": 0.69,
+    "years": [
+     1931
+    ]
+   },
+   "snowiest": {
+    "value": 0.5,
+    "years": [
+     1960
+    ]
+   },
+   "typical_high": 67,
+   "typical_low": 41
+  },
+  "05-18": {
+   "record_high": {
+    "value": 89.0,
+    "years": [
+     1956
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 0.65,
+    "years": [
+     1939
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 68,
+   "typical_low": 42
+  },
+  "05-19": {
+   "record_high": {
+    "value": 88.9,
+    "years": [
+     2023
+    ]
+   },
+   "record_low": {
+    "value": 28.0,
+    "years": [
+     1922,
+     2003
+    ]
+   },
+   "wettest": {
+    "value": 0.68,
+    "years": [
+     1968
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 67,
+   "typical_low": 42
+  },
+  "05-20": {
+   "record_high": {
+    "value": 87.0,
+    "years": [
+     1928
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1920,
+     1976,
+     1987,
+     1989
+    ]
+   },
+   "wettest": {
+    "value": 1.53,
+    "years": [
+     1925
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 66,
+   "typical_low": 41
+  },
+  "05-21": {
+   "record_high": {
+    "value": 88.0,
+    "years": [
+     1958
+    ]
+   },
+   "record_low": {
+    "value": 28.0,
+    "years": [
+     1918
+    ]
+   },
+   "wettest": {
+    "value": 0.71,
+    "years": [
+     2015
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 65,
+   "typical_low": 41
+  },
+  "05-22": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1958,
+     1983
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1960
+    ]
+   },
+   "wettest": {
+    "value": 0.42,
+    "years": [
+     1945
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 67,
+   "typical_low": 41
+  },
+  "05-23": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     1983
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 0.42,
+    "years": [
+     2008
+    ]
+   },
+   "snowiest": {
+    "value": 0.1,
+    "years": [
+     1960
+    ]
+   },
+   "typical_high": 69,
+   "typical_low": 42
+  },
+  "05-24": {
+   "record_high": {
+    "value": 88.0,
+    "years": [
+     1928,
+     1938
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 0.78,
+    "years": [
+     1929,
+     1946
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 70,
+   "typical_low": 42
+  },
+  "05-25": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1918,
+     1964
+    ]
+   },
+   "wettest": {
+    "value": 0.54,
+    "years": [
+     1942
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 70,
+   "typical_low": 44
+  },
+  "05-26": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1940
+    ]
+   },
+   "wettest": {
+    "value": 0.9,
+    "years": [
+     1954
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 71,
+   "typical_low": 43
+  },
+  "05-27": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": 28.0,
+    "years": [
+     1940
+    ]
+   },
+   "wettest": {
+    "value": 0.8,
+    "years": [
+     1945
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 69,
+   "typical_low": 43
+  },
+  "05-28": {
+   "record_high": {
+    "value": 94.0,
+    "years": [
+     1983
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 1.04,
+    "years": [
+     2026
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 69,
+   "typical_low": 44
+  },
+  "05-29": {
+   "record_high": {
+    "value": 93.0,
+    "years": [
+     1983
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1951
+    ]
+   },
+   "wettest": {
+    "value": 1.05,
+    "years": [
+     1932
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 69,
+   "typical_low": 44
+  },
+  "05-30": {
+   "record_high": {
+    "value": 92.0,
+    "years": [
+     1931
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1937,
+     1950
+    ]
+   },
+   "wettest": {
+    "value": 0.54,
+    "years": [
+     1998
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 71,
+   "typical_low": 43
+  },
+  "05-31": {
+   "record_high": {
+    "value": 97.0,
+    "years": [
+     1986
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1928,
+     1937,
+     1953
+    ]
+   },
+   "wettest": {
+    "value": 0.77,
+    "years": [
+     1993
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 44
+  },
+  "06-01": {
+   "record_high": {
+    "value": 93.0,
+    "years": [
+     1924,
+     1986
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1933
+    ]
+   },
+   "wettest": {
+    "value": 0.55,
+    "years": [
+     1944
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 71,
+   "typical_low": 44
+  },
+  "06-02": {
+   "record_high": {
+    "value": 94.0,
+    "years": [
+     1924,
+     1937
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1999
+    ]
+   },
+   "wettest": {
+    "value": 0.72,
+    "years": [
+     2010
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 44
+  },
+  "06-03": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1924
+    ]
+   },
+   "record_low": {
+    "value": 31.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 0.74,
+    "years": [
+     2024
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 44
+  },
+  "06-04": {
+   "record_high": {
+    "value": 93.2,
+    "years": [
+     2016
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1991
+    ]
+   },
+   "wettest": {
+    "value": 1.19,
+    "years": [
+     2010
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 44
+  },
+  "06-05": {
+   "record_high": {
+    "value": 98.0,
+    "years": [
+     2016
+    ]
+   },
+   "record_low": {
+    "value": 31.0,
+    "years": [
+     1991
+    ]
+   },
+   "wettest": {
+    "value": 1.08,
+    "years": [
+     1993
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 71,
+   "typical_low": 45
+  },
+  "06-06": {
+   "record_high": {
+    "value": 95.4,
+    "years": [
+     2016
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1916,
+     1962
+    ]
+   },
+   "wettest": {
+    "value": 1.57,
+    "years": [
+     1958
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 70,
+   "typical_low": 45
+  },
+  "06-07": {
+   "record_high": {
+    "value": 94.2,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": 31.0,
+    "years": [
+     1919,
+     1960
+    ]
+   },
+   "wettest": {
+    "value": 1.28,
+    "years": [
+     1985
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 70,
+   "typical_low": 45
+  },
+  "06-08": {
+   "record_high": {
+    "value": 99.2,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     2008
+    ]
+   },
+   "wettest": {
+    "value": 1.8,
+    "years": [
+     1933
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 70,
+   "typical_low": 44
+  },
+  "06-09": {
+   "record_high": {
+    "value": 94.0,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": 28.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 0.98,
+    "years": [
+     1981
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 69,
+   "typical_low": 44
+  },
+  "06-10": {
+   "record_high": {
+    "value": 94.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1933
+    ]
+   },
+   "wettest": {
+    "value": 1.02,
+    "years": [
+     1948
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 69,
+   "typical_low": 44
+  },
+  "06-11": {
+   "record_high": {
+    "value": 92.0,
+    "years": [
+     1934
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1962
+    ]
+   },
+   "wettest": {
+    "value": 0.4,
+    "years": [
+     1990
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 44
+  },
+  "06-12": {
+   "record_high": {
+    "value": 92.3,
+    "years": [
+     2019
+    ]
+   },
+   "record_low": {
+    "value": 31.0,
+    "years": [
+     1917,
+     2008
+    ]
+   },
+   "wettest": {
+    "value": 0.85,
+    "years": [
+     2000
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 44
+  },
+  "06-13": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     1940
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1923
+    ]
+   },
+   "wettest": {
+    "value": 0.62,
+    "years": [
+     2006
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 70,
+   "typical_low": 47
+  },
+  "06-14": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     1961
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1930,
+     2011
+    ]
+   },
+   "wettest": {
+    "value": 0.48,
+    "years": [
+     1931
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 70,
+   "typical_low": 43
+  },
+  "06-15": {
+   "record_high": {
+    "value": 97.0,
+    "years": [
+     1961
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1945
+    ]
+   },
+   "wettest": {
+    "value": 0.55,
+    "years": [
+     1954
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 71,
+   "typical_low": 44
+  },
+  "06-16": {
+   "record_high": {
+    "value": 98.0,
+    "years": [
+     1961
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1919
+    ]
+   },
+   "wettest": {
+    "value": 0.72,
+    "years": [
+     1944
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 71,
+   "typical_low": 44
+  },
+  "06-17": {
+   "record_high": {
+    "value": 95.0,
+    "years": [
+     1961
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1932,
+     1991
+    ]
+   },
+   "wettest": {
+    "value": 0.44,
+    "years": [
+     1981,
+     2005
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 46
+  },
+  "06-18": {
+   "record_high": {
+    "value": 93.0,
+    "years": [
+     1982
+    ]
+   },
+   "record_low": {
+    "value": 31.0,
+    "years": [
+     1930
+    ]
+   },
+   "wettest": {
+    "value": 0.52,
+    "years": [
+     1983
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 45
+  },
+  "06-19": {
+   "record_high": {
+    "value": 92.0,
+    "years": [
+     1967
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1996
+    ]
+   },
+   "wettest": {
+    "value": 0.88,
+    "years": [
+     1937
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 73,
+   "typical_low": 45
+  },
+  "06-20": {
+   "record_high": {
+    "value": 93.0,
+    "years": [
+     1982
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 0.7,
+    "years": [
+     1937
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 75,
+   "typical_low": 45
+  },
+  "06-21": {
+   "record_high": {
+    "value": 94.6,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1942,
+     1960
+    ]
+   },
+   "wettest": {
+    "value": 0.32,
+    "years": [
+     1943
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 76,
+   "typical_low": 47
+  },
+  "06-22": {
+   "record_high": {
+    "value": 94.0,
+    "years": [
+     1958,
+     1992
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1984
+    ]
+   },
+   "wettest": {
+    "value": 0.48,
+    "years": [
+     1913
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 75,
+   "typical_low": 45
+  },
+  "06-23": {
+   "record_high": {
+    "value": 98.0,
+    "years": [
+     1992
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 0.88,
+    "years": [
+     1975
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 74,
+   "typical_low": 47
+  },
+  "06-24": {
+   "record_high": {
+    "value": 99.0,
+    "years": [
+     1992
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1931
+    ]
+   },
+   "wettest": {
+    "value": 0.51,
+    "years": [
+     1914
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 75,
+   "typical_low": 46
+  },
+  "06-25": {
+   "record_high": {
+    "value": 96.0,
+    "years": [
+     1925
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1917
+    ]
+   },
+   "wettest": {
+    "value": 0.47,
+    "years": [
+     1980
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 76,
+   "typical_low": 46
+  },
+  "06-26": {
+   "record_high": {
+    "value": 101.5,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1920
+    ]
+   },
+   "wettest": {
+    "value": 0.5,
+    "years": [
+     1923
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 77,
+   "typical_low": 48
+  },
+  "06-27": {
+   "record_high": {
+    "value": 104.1,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     2009
+    ]
+   },
+   "wettest": {
+    "value": 1.05,
+    "years": [
+     2001
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 48
+  },
+  "06-28": {
+   "record_high": {
+    "value": 105.8,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1918
+    ]
+   },
+   "wettest": {
+    "value": 0.52,
+    "years": [
+     1946
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 49
+  },
+  "06-29": {
+   "record_high": {
+    "value": 105.1,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1919,
+     1945
+    ]
+   },
+   "wettest": {
+    "value": 1.01,
+    "years": [
+     1952
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 48
+  },
+  "06-30": {
+   "record_high": {
+    "value": 99.0,
+    "years": [
+     1942
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1931
+    ]
+   },
+   "wettest": {
+    "value": 0.45,
+    "years": [
+     1937
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 48
+  },
+  "07-01": {
+   "record_high": {
+    "value": 105.0,
+    "years": [
+     1942
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1930,
+     1948,
+     1956,
+     1973
+    ]
+   },
+   "wettest": {
+    "value": 0.37,
+    "years": [
+     1979
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 49
+  },
+  "07-02": {
+   "record_high": {
+    "value": 99.3,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1948,
+     1954,
+     1962
+    ]
+   },
+   "wettest": {
+    "value": 0.32,
+    "years": [
+     1983
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 79,
+   "typical_low": 49
+  },
+  "07-03": {
+   "record_high": {
+    "value": 98.0,
+    "years": [
+     1942
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1962
+    ]
+   },
+   "wettest": {
+    "value": 0.19,
+    "years": [
+     1932
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 77,
+   "typical_low": 48
+  },
+  "07-04": {
+   "record_high": {
+    "value": 95.0,
+    "years": [
+     1968,
+     1981
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     2012
+    ]
+   },
+   "wettest": {
+    "value": 0.54,
+    "years": [
+     1992
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 48
+  },
+  "07-05": {
+   "record_high": {
+    "value": 99.6,
+    "years": [
+     2024
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1932
+    ]
+   },
+   "wettest": {
+    "value": 0.19,
+    "years": [
+     1992
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 79,
+   "typical_low": 47
+  },
+  "07-06": {
+   "record_high": {
+    "value": 96.2,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1932
+    ]
+   },
+   "wettest": {
+    "value": 0.96,
+    "years": [
+     1923
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 79,
+   "typical_low": 48
+  },
+  "07-07": {
+   "record_high": {
+    "value": 97.8,
+    "years": [
+     2024
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 0.32,
+    "years": [
+     1923
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 79,
+   "typical_low": 47
+  },
+  "07-08": {
+   "record_high": {
+    "value": 102.7,
+    "years": [
+     2024
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1981
+    ]
+   },
+   "wettest": {
+    "value": 0.64,
+    "years": [
+     1946
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 81,
+   "typical_low": 49
+  },
+  "07-09": {
+   "record_high": {
+    "value": 102.6,
+    "years": [
+     2024
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1935,
+     2011
+    ]
+   },
+   "wettest": {
+    "value": 0.85,
+    "years": [
+     1995
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 83,
+   "typical_low": 48
+  },
+  "07-10": {
+   "record_high": {
+    "value": 99.0,
+    "years": [
+     1926
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1932
+    ]
+   },
+   "wettest": {
+    "value": 0.29,
+    "years": [
+     1947
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 80,
+   "typical_low": 50
+  },
+  "07-11": {
+   "record_high": {
+    "value": 96.0,
+    "years": [
+     2002
+    ]
+   },
+   "record_low": {
+    "value": 37.0,
+    "years": [
+     1934
+    ]
+   },
+   "wettest": {
+    "value": 0.1,
+    "years": [
+     1936
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 48
+  },
+  "07-12": {
+   "record_high": {
+    "value": 99.0,
+    "years": [
+     2014
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1942
+    ]
+   },
+   "wettest": {
+    "value": 0.53,
+    "years": [
+     1914
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 81,
+   "typical_low": 50
+  },
+  "07-13": {
+   "record_high": {
+    "value": 100.0,
+    "years": [
+     1935
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1928
+    ]
+   },
+   "wettest": {
+    "value": 0.1,
+    "years": [
+     1920,
+     1983
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 80,
+   "typical_low": 50
+  },
+  "07-14": {
+   "record_high": {
+    "value": 99.0,
+    "years": [
+     1935
+    ]
+   },
+   "record_low": {
+    "value": 37.0,
+    "years": [
+     1959
+    ]
+   },
+   "wettest": {
+    "value": 0.34,
+    "years": [
+     1966
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 83,
+   "typical_low": 47
+  },
+  "07-15": {
+   "record_high": {
+    "value": 99.0,
+    "years": [
+     1941,
+     2014
+    ]
+   },
+   "record_low": {
+    "value": 38.0,
+    "years": [
+     1927,
+     1928,
+     1930,
+     1953,
+     2000
+    ]
+   },
+   "wettest": {
+    "value": 0.34,
+    "years": [
+     1978
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 81,
+   "typical_low": 49
+  },
+  "07-16": {
+   "record_high": {
+    "value": 100.0,
+    "years": [
+     1941
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 0.5,
+    "years": [
+     1916
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 50
+  },
+  "07-17": {
+   "record_high": {
+    "value": 99.0,
+    "years": [
+     1941
+    ]
+   },
+   "record_low": {
+    "value": 37.0,
+    "years": [
+     1939
+    ]
+   },
+   "wettest": {
+    "value": 0.11,
+    "years": [
+     1991
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 50
+  },
+  "07-18": {
+   "record_high": {
+    "value": 98.0,
+    "years": [
+     1944
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1945
+    ]
+   },
+   "wettest": {
+    "value": 0.84,
+    "years": [
+     2007
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 81,
+   "typical_low": 49
+  },
+  "07-19": {
+   "record_high": {
+    "value": 100.0,
+    "years": [
+     1956
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 0.33,
+    "years": [
+     1987
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 81,
+   "typical_low": 49
+  },
+  "07-20": {
+   "record_high": {
+    "value": 98.0,
+    "years": [
+     1946
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 0.39,
+    "years": [
+     1993
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 48
+  },
+  "07-21": {
+   "record_high": {
+    "value": 100.0,
+    "years": [
+     2006
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 0.21,
+    "years": [
+     1999
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 84,
+   "typical_low": 50
+  },
+  "07-22": {
+   "record_high": {
+    "value": 110.0,
+    "years": [
+     1994
+    ]
+   },
+   "record_low": {
+    "value": 37.0,
+    "years": [
+     1934
+    ]
+   },
+   "wettest": {
+    "value": 0.48,
+    "years": [
+     1918
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 52
+  },
+  "07-23": {
+   "record_high": {
+    "value": 102.0,
+    "years": [
+     1994
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1917
+    ]
+   },
+   "wettest": {
+    "value": 0.57,
+    "years": [
+     2014
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 51
+  },
+  "07-24": {
+   "record_high": {
+    "value": 98.0,
+    "years": [
+     1928
+    ]
+   },
+   "record_low": {
+    "value": 37.0,
+    "years": [
+     1953,
+     1954,
+     1960
+    ]
+   },
+   "wettest": {
+    "value": 0.37,
+    "years": [
+     1987
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 84,
+   "typical_low": 50
+  },
+  "07-25": {
+   "record_high": {
+    "value": 101.0,
+    "years": [
+     1928
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1929,
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 0.09,
+    "years": [
+     1994
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 84,
+   "typical_low": 49
+  },
+  "07-26": {
+   "record_high": {
+    "value": 100.6,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1930
+    ]
+   },
+   "wettest": {
+    "value": 0.25,
+    "years": [
+     1913
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 85,
+   "typical_low": 49
+  },
+  "07-27": {
+   "record_high": {
+    "value": 100.0,
+    "years": [
+     1939
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 0.52,
+    "years": [
+     1947
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 85,
+   "typical_low": 50
+  },
+  "07-28": {
+   "record_high": {
+    "value": 102.3,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 0.66,
+    "years": [
+     1947
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 87,
+   "typical_low": 50
+  },
+  "07-29": {
+   "record_high": {
+    "value": 103.3,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1917
+    ]
+   },
+   "wettest": {
+    "value": 0.12,
+    "years": [
+     1964
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 86,
+   "typical_low": 50
+  },
+  "07-30": {
+   "record_high": {
+    "value": 103.3,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": 38.0,
+    "years": [
+     1928,
+     1954,
+     1995
+    ]
+   },
+   "wettest": {
+    "value": 0.32,
+    "years": [
+     2001
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 84,
+   "typical_low": 51
+  },
+  "07-31": {
+   "record_high": {
+    "value": 102.0,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1937
+    ]
+   },
+   "wettest": {
+    "value": 0.2,
+    "years": [
+     1990
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 85,
+   "typical_low": 49
+  },
+  "08-01": {
+   "record_high": {
+    "value": 101.0,
+    "years": [
+     2015
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 0.57,
+    "years": [
+     1985
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 86,
+   "typical_low": 49
+  },
+  "08-02": {
+   "record_high": {
+    "value": 97.7,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1935,
+     1937,
+     1957
+    ]
+   },
+   "wettest": {
+    "value": 0.3,
+    "years": [
+     1989
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 83,
+   "typical_low": 50
+  },
+  "08-03": {
+   "record_high": {
+    "value": 101.1,
+    "years": [
+     2017
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     2002
+    ]
+   },
+   "wettest": {
+    "value": 0.47,
+    "years": [
+     1956
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 84,
+   "typical_low": 50
+  },
+  "08-04": {
+   "record_high": {
+    "value": 100.0,
+    "years": [
+     1961
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 0.31,
+    "years": [
+     1957
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 86,
+   "typical_low": 50
+  },
+  "08-05": {
+   "record_high": {
+    "value": 97.0,
+    "years": [
+     1990,
+     1997
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 0.15,
+    "years": [
+     1962
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 84,
+   "typical_low": 51
+  },
+  "08-06": {
+   "record_high": {
+    "value": 97.0,
+    "years": [
+     1990
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1931
+    ]
+   },
+   "wettest": {
+    "value": 0.5,
+    "years": [
+     1962
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 51
+  },
+  "08-07": {
+   "record_high": {
+    "value": 98.0,
+    "years": [
+     1981
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1931,
+     1946
+    ]
+   },
+   "wettest": {
+    "value": 0.42,
+    "years": [
+     1976
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 50
+  },
+  "08-08": {
+   "record_high": {
+    "value": 101.0,
+    "years": [
+     1981
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1938
+    ]
+   },
+   "wettest": {
+    "value": 0.37,
+    "years": [
+     1985
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 80,
+   "typical_low": 50
+  },
+  "08-09": {
+   "record_high": {
+    "value": 99.6,
+    "years": [
+     2018
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 0.14,
+    "years": [
+     2019
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 50
+  },
+  "08-10": {
+   "record_high": {
+    "value": 101.0,
+    "years": [
+     1981
+    ]
+   },
+   "record_low": {
+    "value": 40.0,
+    "years": [
+     1942,
+     1954
+    ]
+   },
+   "wettest": {
+    "value": 0.16,
+    "years": [
+     2013
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 49
+  },
+  "08-11": {
+   "record_high": {
+    "value": 102.9,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     2007
+    ]
+   },
+   "wettest": {
+    "value": 0.41,
+    "years": [
+     1922
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 83,
+   "typical_low": 50
+  },
+  "08-12": {
+   "record_high": {
+    "value": 99.6,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1945
+    ]
+   },
+   "wettest": {
+    "value": 1.04,
+    "years": [
+     2014
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 83,
+   "typical_low": 48
+  },
+  "08-13": {
+   "record_high": {
+    "value": 97.9,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1927
+    ]
+   },
+   "wettest": {
+    "value": 0.05,
+    "years": [
+     1925
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 84,
+   "typical_low": 49
+  },
+  "08-14": {
+   "record_high": {
+    "value": 98.9,
+    "years": [
+     2023
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1931
+    ]
+   },
+   "wettest": {
+    "value": 0.27,
+    "years": [
+     1925
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 84,
+   "typical_low": 49
+  },
+  "08-15": {
+   "record_high": {
+    "value": 101.8,
+    "years": [
+     2023
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1937
+    ]
+   },
+   "wettest": {
+    "value": 0.49,
+    "years": [
+     1948
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 83,
+   "typical_low": 50
+  },
+  "08-16": {
+   "record_high": {
+    "value": 103.1,
+    "years": [
+     2023
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 0.55,
+    "years": [
+     1968
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 83,
+   "typical_low": 50
+  },
+  "08-17": {
+   "record_high": {
+    "value": 98.7,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": 37.0,
+    "years": [
+     1987
+    ]
+   },
+   "wettest": {
+    "value": 0.62,
+    "years": [
+     1912
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 49
+  },
+  "08-18": {
+   "record_high": {
+    "value": 99.0,
+    "years": [
+     1967
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1931,
+     1995
+    ]
+   },
+   "wettest": {
+    "value": 0.24,
+    "years": [
+     1926
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 48
+  },
+  "08-19": {
+   "record_high": {
+    "value": 96.0,
+    "years": [
+     1967
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1916,
+     1947
+    ]
+   },
+   "wettest": {
+    "value": 0.3,
+    "years": [
+     2007
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 82,
+   "typical_low": 49
+  },
+  "08-20": {
+   "record_high": {
+    "value": 97.0,
+    "years": [
+     2016
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1945
+    ]
+   },
+   "wettest": {
+    "value": 0.5,
+    "years": [
+     1978
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 83,
+   "typical_low": 49
+  },
+  "08-21": {
+   "record_high": {
+    "value": 96.0,
+    "years": [
+     1942
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1924,
+     1933
+    ]
+   },
+   "wettest": {
+    "value": 0.9,
+    "years": [
+     1923
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 80,
+   "typical_low": 48
+  },
+  "08-22": {
+   "record_high": {
+    "value": 95.0,
+    "years": [
+     1913,
+     1915,
+     1982
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1938
+    ]
+   },
+   "wettest": {
+    "value": 1.59,
+    "years": [
+     1989
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 48
+  },
+  "08-23": {
+   "record_high": {
+    "value": 95.6,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1951
+    ]
+   },
+   "wettest": {
+    "value": 0.7,
+    "years": [
+     1975
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 80,
+   "typical_low": 48
+  },
+  "08-24": {
+   "record_high": {
+    "value": 97.8,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 0.68,
+    "years": [
+     1978
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 79,
+   "typical_low": 46
+  },
+  "08-25": {
+   "record_high": {
+    "value": 95.0,
+    "years": [
+     1996,
+     2022
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 0.99,
+    "years": [
+     1977
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 79,
+   "typical_low": 46
+  },
+  "08-26": {
+   "record_high": {
+    "value": 96.0,
+    "years": [
+     1915
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1991
+    ]
+   },
+   "wettest": {
+    "value": 0.39,
+    "years": [
+     1968
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 80,
+   "typical_low": 46
+  },
+  "08-27": {
+   "record_high": {
+    "value": 92.1,
+    "years": [
+     2023
+    ]
+   },
+   "record_low": {
+    "value": 35.0,
+    "years": [
+     1918,
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 0.61,
+    "years": [
+     1968
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 81,
+   "typical_low": 47
+  },
+  "08-28": {
+   "record_high": {
+    "value": 95.5,
+    "years": [
+     2019
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1937,
+     2000
+    ]
+   },
+   "wettest": {
+    "value": 0.32,
+    "years": [
+     1983
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 80,
+   "typical_low": 48
+  },
+  "08-29": {
+   "record_high": {
+    "value": 95.4,
+    "years": [
+     2017
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1939
+    ]
+   },
+   "wettest": {
+    "value": 0.86,
+    "years": [
+     1920
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 49
+  },
+  "08-30": {
+   "record_high": {
+    "value": 95.0,
+    "years": [
+     1967
+    ]
+   },
+   "record_low": {
+    "value": 31.0,
+    "years": [
+     1920
+    ]
+   },
+   "wettest": {
+    "value": 0.59,
+    "years": [
+     1977
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 77,
+   "typical_low": 47
+  },
+  "08-31": {
+   "record_high": {
+    "value": 94.0,
+    "years": [
+     1998
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 1.02,
+    "years": [
+     1912
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 77,
+   "typical_low": 47
+  },
+  "09-01": {
+   "record_high": {
+    "value": 95.4,
+    "years": [
+     2017
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1919
+    ]
+   },
+   "wettest": {
+    "value": 1.84,
+    "years": [
+     1971
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 79,
+   "typical_low": 46
+  },
+  "09-02": {
+   "record_high": {
+    "value": 99.2,
+    "years": [
+     2017
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     2008
+    ]
+   },
+   "wettest": {
+    "value": 0.32,
+    "years": [
+     2026
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 79,
+   "typical_low": 44
+  },
+  "09-03": {
+   "record_high": {
+    "value": 97.4,
+    "years": [
+     2020
+    ]
+   },
+   "record_low": {
+    "value": 32.0,
+    "years": [
+     1932
+    ]
+   },
+   "wettest": {
+    "value": 0.35,
+    "years": [
+     1913
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 79,
+   "typical_low": 46
+  },
+  "09-04": {
+   "record_high": {
+    "value": 97.1,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1932
+    ]
+   },
+   "wettest": {
+    "value": 0.88,
+    "years": [
+     1945
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 45
+  },
+  "09-05": {
+   "record_high": {
+    "value": 95.0,
+    "years": [
+     1988
+    ]
+   },
+   "record_low": {
+    "value": 36.0,
+    "years": [
+     1950,
+     2002
+    ]
+   },
+   "wettest": {
+    "value": 0.9,
+    "years": [
+     1919
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 77,
+   "typical_low": 45
+  },
+  "09-06": {
+   "record_high": {
+    "value": 94.9,
+    "years": [
+     2020
+    ]
+   },
+   "record_low": {
+    "value": 34.0,
+    "years": [
+     1960,
+     1983
+    ]
+   },
+   "wettest": {
+    "value": 0.76,
+    "years": [
+     1984
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 77,
+   "typical_low": 44
+  },
+  "09-07": {
+   "record_high": {
+    "value": 94.0,
+    "years": [
+     1958
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 0.98,
+    "years": [
+     1995
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 46
+  },
+  "09-08": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     1993
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 0.39,
+    "years": [
+     1924
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 76,
+   "typical_low": 45
+  },
+  "09-09": {
+   "record_high": {
+    "value": 92.0,
+    "years": [
+     1981,
+     1993
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1962
+    ]
+   },
+   "wettest": {
+    "value": 0.4,
+    "years": [
+     1985
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 75,
+   "typical_low": 45
+  },
+  "09-10": {
+   "record_high": {
+    "value": 92.0,
+    "years": [
+     1948
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 1.29,
+    "years": [
+     1985
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 45
+  },
+  "09-11": {
+   "record_high": {
+    "value": 93.4,
+    "years": [
+     2013
+    ]
+   },
+   "record_low": {
+    "value": 30.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 0.4,
+    "years": [
+     1914
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 78,
+   "typical_low": 45
+  },
+  "09-12": {
+   "record_high": {
+    "value": 94.2,
+    "years": [
+     2013
+    ]
+   },
+   "record_low": {
+    "value": 33.0,
+    "years": [
+     1949,
+     2012
+    ]
+   },
+   "wettest": {
+    "value": 0.95,
+    "years": [
+     1920
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 80,
+   "typical_low": 44
+  },
+  "09-13": {
+   "record_high": {
+    "value": 89.5,
+    "years": [
+     2013
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1952
+    ]
+   },
+   "wettest": {
+    "value": 0.76,
+    "years": [
+     1920
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 77,
+   "typical_low": 43
+  },
+  "09-14": {
+   "record_high": {
+    "value": 92.3,
+    "years": [
+     2013
+    ]
+   },
+   "record_low": {
+    "value": 31.0,
+    "years": [
+     1992
+    ]
+   },
+   "wettest": {
+    "value": 1.01,
+    "years": [
+     1918
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 76,
+   "typical_low": 44
+  },
+  "09-15": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     1938,
+     1981
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 0.62,
+    "years": [
+     1986
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 73,
+   "typical_low": 46
+  },
+  "09-16": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1938
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 1.13,
+    "years": [
+     1949
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 71,
+   "typical_low": 45
+  },
+  "09-17": {
+   "record_high": {
+    "value": 93.0,
+    "years": [
+     1951
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1965
+    ]
+   },
+   "wettest": {
+    "value": 0.53,
+    "years": [
+     2015
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 45
+  },
+  "09-18": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1951,
+     1952
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1965
+    ]
+   },
+   "wettest": {
+    "value": 0.89,
+    "years": [
+     2017
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 43
+  },
+  "09-19": {
+   "record_high": {
+    "value": 88.0,
+    "years": [
+     1916,
+     1952,
+     1994
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1983
+    ]
+   },
+   "wettest": {
+    "value": 1.12,
+    "years": [
+     2017
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 73,
+   "typical_low": 44
+  },
+  "09-20": {
+   "record_high": {
+    "value": 89.0,
+    "years": [
+     1991
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1983
+    ]
+   },
+   "wettest": {
+    "value": 2.0,
+    "years": [
+     1982
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 73,
+   "typical_low": 42
+  },
+  "09-21": {
+   "record_high": {
+    "value": 89.5,
+    "years": [
+     2014
+    ]
+   },
+   "record_low": {
+    "value": 28.0,
+    "years": [
+     1955,
+     1983
+    ]
+   },
+   "wettest": {
+    "value": 1.06,
+    "years": [
+     1972
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 40
+  },
+  "09-22": {
+   "record_high": {
+    "value": 88.0,
+    "years": [
+     1952
+    ]
+   },
+   "record_low": {
+    "value": 29.0,
+    "years": [
+     1956
+    ]
+   },
+   "wettest": {
+    "value": 0.91,
+    "years": [
+     1933
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 71,
+   "typical_low": 41
+  },
+  "09-23": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1952
+    ]
+   },
+   "record_low": {
+    "value": 28.0,
+    "years": [
+     1993,
+     2008
+    ]
+   },
+   "wettest": {
+    "value": 1.6,
+    "years": [
+     1934
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 73,
+   "typical_low": 40
+  },
+  "09-24": {
+   "record_high": {
+    "value": 88.0,
+    "years": [
+     1987,
+     1994
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 1.43,
+    "years": [
+     1948
+    ]
+   },
+   "snowiest": {
+    "value": 1.5,
+    "years": [
+     1948
+    ]
+   },
+   "typical_high": 74,
+   "typical_low": 40
+  },
+  "09-25": {
+   "record_high": {
+    "value": 90.0,
+    "years": [
+     1952
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1926
+    ]
+   },
+   "wettest": {
+    "value": 0.43,
+    "years": [
+     2026
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 73,
+   "typical_low": 43
+  },
+  "09-26": {
+   "record_high": {
+    "value": 91.0,
+    "years": [
+     1994
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1926
+    ]
+   },
+   "wettest": {
+    "value": 1.21,
+    "years": [
+     1950
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 73,
+   "typical_low": 41
+  },
+  "09-27": {
+   "record_high": {
+    "value": 87.0,
+    "years": [
+     1994
+    ]
+   },
+   "record_low": {
+    "value": 26.0,
+    "years": [
+     1926
+    ]
+   },
+   "wettest": {
+    "value": 0.78,
+    "years": [
+     1981
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 74,
+   "typical_low": 40
+  },
+  "09-28": {
+   "record_high": {
+    "value": 88.0,
+    "years": [
+     2003
+    ]
+   },
+   "record_low": {
+    "value": 23.0,
+    "years": [
+     1983
+    ]
+   },
+   "wettest": {
+    "value": 2.29,
+    "years": [
+     2013
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 75,
+   "typical_low": 41
+  },
+  "09-29": {
+   "record_high": {
+    "value": 88.0,
+    "years": [
+     1996
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1983
+    ]
+   },
+   "wettest": {
+    "value": 1.77,
+    "years": [
+     2013
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 72,
+   "typical_low": 42
+  },
+  "09-30": {
+   "record_high": {
+    "value": 87.0,
+    "years": [
+     1993
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1983
+    ]
+   },
+   "wettest": {
+    "value": 0.82,
+    "years": [
+     1951
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 70,
+   "typical_low": 43
+  },
+  "10-01": {
+   "record_high": {
+    "value": 86.0,
+    "years": [
+     1991
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1950
+    ]
+   },
+   "wettest": {
+    "value": 1.34,
+    "years": [
+     2000
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 70,
+   "typical_low": 40
+  },
+  "10-02": {
+   "record_high": {
+    "value": 85.0,
+    "years": [
+     1932
+    ]
+   },
+   "record_low": {
+    "value": 26.0,
+    "years": [
+     1950
+    ]
+   },
+   "wettest": {
+    "value": 0.72,
+    "years": [
+     1914
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 67,
+   "typical_low": 40
+  },
+  "10-03": {
+   "record_high": {
+    "value": 95.0,
+    "years": [
+     2003
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1916
+    ]
+   },
+   "wettest": {
+    "value": 1.55,
+    "years": [
+     1927
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 67,
+   "typical_low": 39
+  },
+  "10-04": {
+   "record_high": {
+    "value": 86.4,
+    "years": [
+     2014
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1916
+    ]
+   },
+   "wettest": {
+    "value": 1.06,
+    "years": [
+     1939
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 67,
+   "typical_low": 39
+  },
+  "10-05": {
+   "record_high": {
+    "value": 87.5,
+    "years": [
+     2014
+    ]
+   },
+   "record_low": {
+    "value": 28.0,
+    "years": [
+     1956
+    ]
+   },
+   "wettest": {
+    "value": 0.95,
+    "years": [
+     1950
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 66,
+   "typical_low": 37
+  },
+  "10-06": {
+   "record_high": {
+    "value": 89.5,
+    "years": [
+     2014
+    ]
+   },
+   "record_low": {
+    "value": 27.0,
+    "years": [
+     1916,
+     1974
+    ]
+   },
+   "wettest": {
+    "value": 1.0,
+    "years": [
+     1913
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 68,
+   "typical_low": 38
+  },
+  "10-07": {
+   "record_high": {
+    "value": 83.8,
+    "years": [
+     2014
+    ]
+   },
+   "record_low": {
+    "value": 25.0,
+    "years": [
+     1990
+    ]
+   },
+   "wettest": {
+    "value": 1.74,
+    "years": [
+     1962
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 65,
+   "typical_low": 40
+  },
+  "10-08": {
+   "record_high": {
+    "value": 84.1,
+    "years": [
+     2026
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 0.83,
+    "years": [
+     1958
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 65,
+   "typical_low": 39
+  },
+  "10-09": {
+   "record_high": {
+    "value": 81.0,
+    "years": [
+     1917
+    ]
+   },
+   "record_low": {
+    "value": 19.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 2.36,
+    "years": [
+     1955
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 62,
+   "typical_low": 39
+  },
+  "10-10": {
+   "record_high": {
+    "value": 81.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 1.11,
+    "years": [
+     1955
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 64,
+   "typical_low": 38
+  },
+  "10-11": {
+   "record_high": {
+    "value": 81.0,
+    "years": [
+     1952
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     2009
+    ]
+   },
+   "wettest": {
+    "value": 1.4,
+    "years": [
+     1959
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 63,
+   "typical_low": 36
+  },
+  "10-12": {
+   "record_high": {
+    "value": 83.0,
+    "years": [
+     1991
+    ]
+   },
+   "record_low": {
+    "value": 24.45,
+    "years": [
+     2021
+    ]
+   },
+   "wettest": {
+    "value": 0.95,
+    "years": [
+     1947
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 63,
+   "typical_low": 36
+  },
+  "10-13": {
+   "record_high": {
+    "value": 79.0,
+    "years": [
+     1992
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1928
+    ]
+   },
+   "wettest": {
+    "value": 1.35,
+    "years": [
+     2016
+    ]
+   },
+   "snowiest": {
+    "value": 0.5,
+    "years": [
+     2009
+    ]
+   },
+   "typical_high": 64,
+   "typical_low": 38
+  },
+  "10-14": {
+   "record_high": {
+    "value": 82.0,
+    "years": [
+     2004
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1969
+    ]
+   },
+   "wettest": {
+    "value": 1.0,
+    "years": [
+     1951
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 63,
+   "typical_low": 37
+  },
+  "10-15": {
+   "record_high": {
+    "value": 80.0,
+    "years": [
+     1961
+    ]
+   },
+   "record_low": {
+    "value": 23.0,
+    "years": [
+     1992
+    ]
+   },
+   "wettest": {
+    "value": 1.2,
+    "years": [
+     1947
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 61,
+   "typical_low": 36
+  },
+  "10-16": {
+   "record_high": {
+    "value": 85.0,
+    "years": [
+     1916,
+     1963,
+     1991
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1946
+    ]
+   },
+   "wettest": {
+    "value": 1.83,
+    "years": [
+     1923
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 63,
+   "typical_low": 37
+  },
+  "10-17": {
+   "record_high": {
+    "value": 76.0,
+    "years": [
+     1952
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1917
+    ]
+   },
+   "wettest": {
+    "value": 2.75,
+    "years": [
+     1947
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 62,
+   "typical_low": 36
+  },
+  "10-18": {
+   "record_high": {
+    "value": 76.0,
+    "years": [
+     1936,
+     1963
+    ]
+   },
+   "record_low": {
+    "value": 21.0,
+    "years": [
+     1945
+    ]
+   },
+   "wettest": {
+    "value": 0.98,
+    "years": [
+     1950
+    ]
+   },
+   "snowiest": {
+    "value": 2.4,
+    "years": [
+     1949
+    ]
+   },
+   "typical_high": 62,
+   "typical_low": 37
+  },
+  "10-19": {
+   "record_high": {
+    "value": 79.3,
+    "years": [
+     2023
+    ]
+   },
+   "record_low": {
+    "value": 23.0,
+    "years": [
+     1949
+    ]
+   },
+   "wettest": {
+    "value": 1.47,
+    "years": [
+     1971
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 62,
+   "typical_low": 37
+  },
+  "10-20": {
+   "record_high": {
+    "value": 76.57,
+    "years": [
+     2022
+    ]
+   },
+   "record_low": {
+    "value": 23.0,
+    "years": [
+     1945
+    ]
+   },
+   "wettest": {
+    "value": 2.38,
+    "years": [
+     1946
+    ]
+   },
+   "snowiest": {
+    "value": 1.0,
+    "years": [
+     1943
+    ]
+   },
+   "typical_high": 62,
+   "typical_low": 38
+  },
+  "10-21": {
+   "record_high": {
+    "value": 82.0,
+    "years": [
+     1925
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     1928
+    ]
+   },
+   "wettest": {
+    "value": 2.77,
+    "years": [
+     2017
+    ]
+   },
+   "snowiest": {
+    "value": 1.5,
+    "years": [
+     1979
+    ]
+   },
+   "typical_high": 62,
+   "typical_low": 38
+  },
+  "10-22": {
+   "record_high": {
+    "value": 75.0,
+    "years": [
+     1942
+    ]
+   },
+   "record_low": {
+    "value": 24.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 1.91,
+    "years": [
+     1966
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 61,
+   "typical_low": 36
+  },
+  "10-23": {
+   "record_high": {
+    "value": 78.0,
+    "years": [
+     1942
+    ]
+   },
+   "record_low": {
+    "value": 21.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 1.4,
+    "years": [
+     1934
+    ]
+   },
+   "snowiest": {
+    "value": 2.0,
+    "years": [
+     1943
+    ]
+   },
+   "typical_high": 60,
+   "typical_low": 35
+  },
+  "10-24": {
+   "record_high": {
+    "value": 74.0,
+    "years": [
+     1988
+    ]
+   },
+   "record_low": {
+    "value": 22.0,
+    "years": [
+     2002
+    ]
+   },
+   "wettest": {
+    "value": 1.41,
+    "years": [
+     1934
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 58,
+   "typical_low": 34
+  },
+  "10-25": {
+   "record_high": {
+    "value": 73.0,
+    "years": [
+     1929,
+     1992
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1919
+    ]
+   },
+   "wettest": {
+    "value": 1.28,
+    "years": [
+     2025
+    ]
+   },
+   "snowiest": null,
+   "typical_high": 58,
+   "typical_low": 34
+  },
+  "10-26": {
+   "record_high": {
+    "value": 75.0,
+    "years": [
+     1988
+    ]
+   },
+   "record_low": {
+    "value": 19.09,
+    "years": [
+     2020
+    ]
+   },
+   "wettest": {
+    "value": 1.06,
+    "years": [
+     1966
+    ]
+   },
+   "snowiest": {
+    "value": 3.5,
+    "years": [
+     1919
+    ]
+   },
+   "typical_high": 56,
+   "typical_low": 35
+  },
+  "10-27": {
+   "record_high": {
+    "value": 74.0,
+    "years": [
+     2003
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1919
+    ]
+   },
+   "wettest": {
+    "value": 3.8,
+    "years": [
+     1994
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1946
+    ]
+   },
+   "typical_high": 57,
+   "typical_low": 34
+  },
+  "10-28": {
+   "record_high": {
+    "value": 71.15,
+    "years": [
+     2020
+    ]
+   },
+   "record_low": {
+    "value": 19.0,
+    "years": [
+     1917
+    ]
+   },
+   "wettest": {
+    "value": 1.65,
+    "years": [
+     1994
+    ]
+   },
+   "snowiest": {
+    "value": 0.5,
+    "years": [
+     1972
+    ]
+   },
+   "typical_high": 57,
+   "typical_low": 35
+  },
+  "10-29": {
+   "record_high": {
+    "value": 88.0,
+    "years": [
+     1925
+    ]
+   },
+   "record_low": {
+    "value": 17.0,
+    "years": [
+     1971
+    ]
+   },
+   "wettest": {
+    "value": 1.58,
+    "years": [
+     1982
+    ]
+   },
+   "snowiest": {
+    "value": 3.5,
+    "years": [
+     1991
+    ]
+   },
+   "typical_high": 55,
+   "typical_low": 35
+  },
+  "10-30": {
+   "record_high": {
+    "value": 69.0,
+    "years": [
+     1987
+    ]
+   },
+   "record_low": {
+    "value": 10.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 0.97,
+    "years": [
+     1977
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1971
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 34
+  },
+  "10-31": {
+   "record_high": {
+    "value": 70.6,
+    "years": [
+     2017
+    ]
+   },
+   "record_low": {
+    "value": 10.0,
+    "years": [
+     2002
+    ]
+   },
+   "wettest": {
+    "value": 1.63,
+    "years": [
+     1997
+    ]
+   },
+   "snowiest": {
+    "value": 0.8,
+    "years": [
+     1935
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 34
+  },
+  "11-01": {
+   "record_high": {
+    "value": 82.0,
+    "years": [
+     1996
+    ]
+   },
+   "record_low": {
+    "value": 12.0,
+    "years": [
+     1935,
+     2002
+    ]
+   },
+   "wettest": {
+    "value": 2.12,
+    "years": [
+     1994
+    ]
+   },
+   "snowiest": {
+    "value": 5.0,
+    "years": [
+     1948
+    ]
+   },
+   "typical_high": 54,
+   "typical_low": 33
+  },
+  "11-02": {
+   "record_high": {
+    "value": 72.0,
+    "years": [
+     1945
+    ]
+   },
+   "record_low": {
+    "value": 4.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 2.14,
+    "years": [
+     1942
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1948,
+     1955
+    ]
+   },
+   "typical_high": 52,
+   "typical_low": 33
+  },
+  "11-03": {
+   "record_high": {
+    "value": 70.0,
+    "years": [
+     1927
+    ]
+   },
+   "record_low": {
+    "value": 3.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 2.37,
+    "years": [
+     1919
+    ]
+   },
+   "snowiest": {
+    "value": 2.0,
+    "years": [
+     1973
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 32
+  },
+  "11-04": {
+   "record_high": {
+    "value": 84.0,
+    "years": [
+     1924
+    ]
+   },
+   "record_low": {
+    "value": 9.0,
+    "years": [
+     1935
+    ]
+   },
+   "wettest": {
+    "value": 3.61,
+    "years": [
+     2022
+    ]
+   },
+   "snowiest": {
+    "value": 15.5,
+    "years": [
+     1973
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 33
+  },
+  "11-05": {
+   "record_high": {
+    "value": 67.0,
+    "years": [
+     2012
+    ]
+   },
+   "record_low": {
+    "value": 17.0,
+    "years": [
+     1959,
+     2003
+    ]
+   },
+   "wettest": {
+    "value": 2.33,
+    "years": [
+     1932
+    ]
+   },
+   "snowiest": {
+    "value": 13.0,
+    "years": [
+     1973
+    ]
+   },
+   "typical_high": 52,
+   "typical_low": 34
+  },
+  "11-06": {
+   "record_high": {
+    "value": 69.0,
+    "years": [
+     2006
+    ]
+   },
+   "record_low": {
+    "value": 20.0,
+    "years": [
+     1971
+    ]
+   },
+   "wettest": {
+    "value": 1.45,
+    "years": [
+     2006
+    ]
+   },
+   "snowiest": {
+    "value": 4.0,
+    "years": [
+     1945
+    ]
+   },
+   "typical_high": 53,
+   "typical_low": 34
+  },
+  "11-07": {
+   "record_high": {
+    "value": 75.0,
+    "years": [
+     1935
+    ]
+   },
+   "record_low": {
+    "value": 17.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 2.38,
+    "years": [
+     2006
+    ]
+   },
+   "snowiest": {
+    "value": 1.9,
+    "years": [
+     1963
+    ]
+   },
+   "typical_high": 51,
+   "typical_low": 34
+  },
+  "11-08": {
+   "record_high": {
+    "value": 70.0,
+    "years": [
+     1935
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 1.72,
+    "years": [
+     1968
+    ]
+   },
+   "snowiest": {
+    "value": 2.0,
+    "years": [
+     1915,
+     1942
+    ]
+   },
+   "typical_high": 50,
+   "typical_low": 33
+  },
+  "11-09": {
+   "record_high": {
+    "value": 68.0,
+    "years": [
+     1955
+    ]
+   },
+   "record_low": {
+    "value": 17.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 2.8,
+    "years": [
+     1928
+    ]
+   },
+   "snowiest": {
+    "value": 16.0,
+    "years": [
+     1938
+    ]
+   },
+   "typical_high": 50,
+   "typical_low": 31
+  },
+  "11-10": {
+   "record_high": {
+    "value": 65.56,
+    "years": [
+     2019
+    ]
+   },
+   "record_low": {
+    "value": 15.0,
+    "years": [
+     1936
+    ]
+   },
+   "wettest": {
+    "value": 1.27,
+    "years": [
+     1968
+    ]
+   },
+   "snowiest": {
+    "value": 9.0,
+    "years": [
+     1975
+    ]
+   },
+   "typical_high": 50,
+   "typical_low": 32
+  },
+  "11-11": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1969,
+     1989
+    ]
+   },
+   "record_low": {
+    "value": 11.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 2.45,
+    "years": [
+     1995
+    ]
+   },
+   "snowiest": {
+    "value": 4.4,
+    "years": [
+     1955
+    ]
+   },
+   "typical_high": 50,
+   "typical_low": 32
+  },
+  "11-12": {
+   "record_high": {
+    "value": 68.0,
+    "years": [
+     1999
+    ]
+   },
+   "record_low": {
+    "value": 8.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 1.56,
+    "years": [
+     1951
+    ]
+   },
+   "snowiest": {
+    "value": 2.0,
+    "years": [
+     1920,
+     1945,
+     1950
+    ]
+   },
+   "typical_high": 50,
+   "typical_low": 33
+  },
+  "11-13": {
+   "record_high": {
+    "value": 64.0,
+    "years": [
+     1999
+    ]
+   },
+   "record_low": {
+    "value": 9.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 1.72,
+    "years": [
+     1941
+    ]
+   },
+   "snowiest": {
+    "value": 2.0,
+    "years": [
+     2009
+    ]
+   },
+   "typical_high": 49,
+   "typical_low": 34
+  },
+  "11-14": {
+   "record_high": {
+    "value": 64.74,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 3.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 1.6,
+    "years": [
+     1942
+    ]
+   },
+   "snowiest": {
+    "value": 2.0,
+    "years": [
+     1947
+    ]
+   },
+   "typical_high": 51,
+   "typical_low": 33
+  },
+  "11-15": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1995
+    ]
+   },
+   "record_low": {
+    "value": -6.0,
+    "years": [
+     1955
+    ]
+   },
+   "wettest": {
+    "value": 2.51,
+    "years": [
+     1926
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1930
+    ]
+   },
+   "typical_high": 50,
+   "typical_low": 33
+  },
+  "11-16": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1965
+    ]
+   },
+   "record_low": {
+    "value": 4.55,
+    "years": [
+     2014
+    ]
+   },
+   "wettest": {
+    "value": 1.55,
+    "years": [
+     1930
+    ]
+   },
+   "snowiest": {
+    "value": 3.0,
+    "years": [
+     1955
+    ]
+   },
+   "typical_high": 49,
+   "typical_low": 32
+  },
+  "11-17": {
+   "record_high": {
+    "value": 64.45,
+    "years": [
+     2019
+    ]
+   },
+   "record_low": {
+    "value": 2.3,
+    "years": [
+     2014
+    ]
+   },
+   "wettest": {
+    "value": 1.81,
+    "years": [
+     2015
+    ]
+   },
+   "snowiest": {
+    "value": 5.0,
+    "years": [
+     1950
+    ]
+   },
+   "typical_high": 49,
+   "typical_low": 33
+  },
+  "11-18": {
+   "record_high": {
+    "value": 62.0,
+    "years": [
+     1932,
+     2003
+    ]
+   },
+   "record_low": {
+    "value": 3.77,
+    "years": [
+     2014
+    ]
+   },
+   "wettest": {
+    "value": 2.24,
+    "years": [
+     1958
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1955
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 31
+  },
+  "11-19": {
+   "record_high": {
+    "value": 64.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": 16.97,
+    "years": [
+     2022
+    ]
+   },
+   "wettest": {
+    "value": 3.8,
+    "years": [
+     1996
+    ]
+   },
+   "snowiest": {
+    "value": 11.5,
+    "years": [
+     1996
+    ]
+   },
+   "typical_high": 45,
+   "typical_low": 32
+  },
+  "11-20": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1989
+    ]
+   },
+   "record_low": {
+    "value": 5.0,
+    "years": [
+     1977
+    ]
+   },
+   "wettest": {
+    "value": 3.1,
+    "years": [
+     1962
+    ]
+   },
+   "snowiest": {
+    "value": 8.3,
+    "years": [
+     1985
+    ]
+   },
+   "typical_high": 46,
+   "typical_low": 31
+  },
+  "11-21": {
+   "record_high": {
+    "value": 66.0,
+    "years": [
+     1917
+    ]
+   },
+   "record_low": {
+    "value": 12.0,
+    "years": [
+     1929
+    ]
+   },
+   "wettest": {
+    "value": 2.56,
+    "years": [
+     1924
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1946
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 30
+  },
+  "11-22": {
+   "record_high": {
+    "value": 69.0,
+    "years": [
+     1933
+    ]
+   },
+   "record_low": {
+    "value": 12.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 3.1,
+    "years": [
+     1953
+    ]
+   },
+   "snowiest": {
+    "value": 17.4,
+    "years": [
+     1977
+    ]
+   },
+   "typical_high": 43,
+   "typical_low": 29
+  },
+  "11-23": {
+   "record_high": {
+    "value": 67.0,
+    "years": [
+     1933
+    ]
+   },
+   "record_low": {
+    "value": 0.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 2.52,
+    "years": [
+     1942
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1980
+    ]
+   },
+   "typical_high": 45,
+   "typical_low": 30
+  },
+  "11-24": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1949
+    ]
+   },
+   "record_low": {
+    "value": -10.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 3.62,
+    "years": [
+     1927
+    ]
+   },
+   "snowiest": {
+    "value": 4.0,
+    "years": [
+     1988
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 30
+  },
+  "11-25": {
+   "record_high": {
+    "value": 66.0,
+    "years": [
+     1949
+    ]
+   },
+   "record_low": {
+    "value": 2.0,
+    "years": [
+     1985,
+     1993
+    ]
+   },
+   "wettest": {
+    "value": 2.75,
+    "years": [
+     1999
+    ]
+   },
+   "snowiest": {
+    "value": 7.2,
+    "years": [
+     1988
+    ]
+   },
+   "typical_high": 43,
+   "typical_low": 30
+  },
+  "11-26": {
+   "record_high": {
+    "value": 61.0,
+    "years": [
+     1947
+    ]
+   },
+   "record_low": {
+    "value": 1.0,
+    "years": [
+     1993
+    ]
+   },
+   "wettest": {
+    "value": 2.45,
+    "years": [
+     1999
+    ]
+   },
+   "snowiest": {
+    "value": 9.0,
+    "years": [
+     1970
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 30
+  },
+  "11-27": {
+   "record_high": {
+    "value": 64.0,
+    "years": [
+     1929
+    ]
+   },
+   "record_low": {
+    "value": 10.0,
+    "years": [
+     1958
+    ]
+   },
+   "wettest": {
+    "value": 2.1,
+    "years": [
+     1916
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1964
+    ]
+   },
+   "typical_high": 43,
+   "typical_low": 29
+  },
+  "11-28": {
+   "record_high": {
+    "value": 60.82,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 8.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 1.7,
+    "years": [
+     2001
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     2001
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 28
+  },
+  "11-29": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     2008
+    ]
+   },
+   "record_low": {
+    "value": 5.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 2.75,
+    "years": [
+     1926
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     2007
+    ]
+   },
+   "typical_high": 42,
+   "typical_low": 29
+  },
+  "11-30": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1939
+    ]
+   },
+   "record_low": {
+    "value": 6.95,
+    "years": [
+     2019
+    ]
+   },
+   "wettest": {
+    "value": 2.32,
+    "years": [
+     1975
+    ]
+   },
+   "snowiest": {
+    "value": 7.5,
+    "years": [
+     1975
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 29
+  },
+  "12-01": {
+   "record_high": {
+    "value": 67.05,
+    "years": [
+     2021
+    ]
+   },
+   "record_low": {
+    "value": 6.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 3.91,
+    "years": [
+     2013
+    ]
+   },
+   "snowiest": {
+    "value": 11.8,
+    "years": [
+     1985
+    ]
+   },
+   "typical_high": 44,
+   "typical_low": 30
+  },
+  "12-02": {
+   "record_high": {
+    "value": 60.0,
+    "years": [
+     1958
+    ]
+   },
+   "record_low": {
+    "value": 6.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 3.01,
+    "years": [
+     1941
+    ]
+   },
+   "snowiest": {
+    "value": 8.3,
+    "years": [
+     1985
+    ]
+   },
+   "typical_high": 42,
+   "typical_low": 30
+  },
+  "12-03": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1958
+    ]
+   },
+   "record_low": {
+    "value": 10.0,
+    "years": [
+     1985
+    ]
+   },
+   "wettest": {
+    "value": 2.6,
+    "years": [
+     2007
+    ]
+   },
+   "snowiest": {
+    "value": 11.5,
+    "years": [
+     1970
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 28
+  },
+  "12-04": {
+   "record_high": {
+    "value": 59.0,
+    "years": [
+     1927
+    ]
+   },
+   "record_low": {
+    "value": 3.0,
+    "years": [
+     1972
+    ]
+   },
+   "wettest": {
+    "value": 2.18,
+    "years": [
+     1975
+    ]
+   },
+   "snowiest": {
+    "value": 5.5,
+    "years": [
+     1922
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 27
+  },
+  "12-05": {
+   "record_high": {
+    "value": 62.8,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": 5.0,
+    "years": [
+     1972
+    ]
+   },
+   "wettest": {
+    "value": 1.87,
+    "years": [
+     1996
+    ]
+   },
+   "snowiest": {
+    "value": 15.0,
+    "years": [
+     1948
+    ]
+   },
+   "typical_high": 39,
+   "typical_low": 26
+  },
+  "12-06": {
+   "record_high": {
+    "value": 62.0,
+    "years": [
+     2008
+    ]
+   },
+   "record_low": {
+    "value": 6.0,
+    "years": [
+     1992
+    ]
+   },
+   "wettest": {
+    "value": 4.79,
+    "years": [
+     1923
+    ]
+   },
+   "snowiest": {
+    "value": 14.0,
+    "years": [
+     1942
+    ]
+   },
+   "typical_high": 39,
+   "typical_low": 26
+  },
+  "12-07": {
+   "record_high": {
+    "value": 64.0,
+    "years": [
+     1938
+    ]
+   },
+   "record_low": {
+    "value": 3.0,
+    "years": [
+     1972
+    ]
+   },
+   "wettest": {
+    "value": 4.23,
+    "years": [
+     2015
+    ]
+   },
+   "snowiest": {
+    "value": 12.0,
+    "years": [
+     1942
+    ]
+   },
+   "typical_high": 38,
+   "typical_low": 27
+  },
+  "12-08": {
+   "record_high": {
+    "value": 66.77,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": -7.0,
+    "years": [
+     1972
+    ]
+   },
+   "wettest": {
+    "value": 1.9,
+    "years": [
+     1929
+    ]
+   },
+   "snowiest": {
+    "value": 7.5,
+    "years": [
+     1922
+    ]
+   },
+   "typical_high": 39,
+   "typical_low": 27
+  },
+  "12-09": {
+   "record_high": {
+    "value": 61.0,
+    "years": [
+     1933
+    ]
+   },
+   "record_low": {
+    "value": -6.0,
+    "years": [
+     1972
+    ]
+   },
+   "wettest": {
+    "value": 1.9,
+    "years": [
+     2025
+    ]
+   },
+   "snowiest": {
+    "value": 23.0,
+    "years": [
+     1919
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 26
+  },
+  "12-10": {
+   "record_high": {
+    "value": 62.38,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": -7.0,
+    "years": [
+     1972
+    ]
+   },
+   "wettest": {
+    "value": 2.14,
+    "years": [
+     1919,
+     1987
+    ]
+   },
+   "snowiest": {
+    "value": 40.0,
+    "years": [
+     1919
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 28
+  },
+  "12-11": {
+   "record_high": {
+    "value": 61.34,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": -14.0,
+    "years": [
+     1919
+    ]
+   },
+   "wettest": {
+    "value": 3.2,
+    "years": [
+     1946
+    ]
+   },
+   "snowiest": {
+    "value": 12.0,
+    "years": [
+     1969
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 28
+  },
+  "12-12": {
+   "record_high": {
+    "value": 62.25,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": -15.0,
+    "years": [
+     1922
+    ]
+   },
+   "wettest": {
+    "value": 2.2,
+    "years": [
+     1946
+    ]
+   },
+   "snowiest": {
+    "value": 10.5,
+    "years": [
+     1926
+    ]
+   },
+   "typical_high": 42,
+   "typical_low": 29
+  },
+  "12-13": {
+   "record_high": {
+    "value": 63.0,
+    "years": [
+     1924
+    ]
+   },
+   "record_low": {
+    "value": -5.0,
+    "years": [
+     1922
+    ]
+   },
+   "wettest": {
+    "value": 4.48,
+    "years": [
+     1977
+    ]
+   },
+   "snowiest": {
+    "value": 5.8,
+    "years": [
+     1975
+    ]
+   },
+   "typical_high": 42,
+   "typical_low": 29
+  },
+  "12-14": {
+   "record_high": {
+    "value": 59.0,
+    "years": [
+     1924
+    ]
+   },
+   "record_low": {
+    "value": -17.0,
+    "years": [
+     1919
+    ]
+   },
+   "wettest": {
+    "value": 1.74,
+    "years": [
+     1946
+    ]
+   },
+   "snowiest": {
+    "value": 6.0,
+    "years": [
+     1970,
+     2000
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 28
+  },
+  "12-15": {
+   "record_high": {
+    "value": 64.38,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": -12.0,
+    "years": [
+     1919
+    ]
+   },
+   "wettest": {
+    "value": 1.83,
+    "years": [
+     1939
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     2009
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 27
+  },
+  "12-16": {
+   "record_high": {
+    "value": 63.04,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": 0.0,
+    "years": [
+     1919,
+     2008
+    ]
+   },
+   "wettest": {
+    "value": 1.24,
+    "years": [
+     1939
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1915
+    ]
+   },
+   "typical_high": 42,
+   "typical_low": 27
+  },
+  "12-17": {
+   "record_high": {
+    "value": 58.02,
+    "years": [
+     2025
+    ]
+   },
+   "record_low": {
+    "value": -11.0,
+    "years": [
+     1964
+    ]
+   },
+   "wettest": {
+    "value": 2.28,
+    "years": [
+     1933
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1949
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 28
+  },
+  "12-18": {
+   "record_high": {
+    "value": 58.0,
+    "years": [
+     1917
+    ]
+   },
+   "record_low": {
+    "value": -10.0,
+    "years": [
+     1964
+    ]
+   },
+   "wettest": {
+    "value": 4.37,
+    "years": [
+     2025
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     1932
+    ]
+   },
+   "typical_high": 39,
+   "typical_low": 28
+  },
+  "12-19": {
+   "record_high": {
+    "value": 55.02,
+    "years": [
+     2020
+    ]
+   },
+   "record_low": {
+    "value": -7.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 3.36,
+    "years": [
+     1957
+    ]
+   },
+   "snowiest": {
+    "value": 9.7,
+    "years": [
+     1990
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 27
+  },
+  "12-20": {
+   "record_high": {
+    "value": 59.37,
+    "years": [
+     2019
+    ]
+   },
+   "record_low": {
+    "value": 0.0,
+    "years": [
+     1984
+    ]
+   },
+   "wettest": {
+    "value": 2.5,
+    "years": [
+     2014
+    ]
+   },
+   "snowiest": {
+    "value": 8.2,
+    "years": [
+     1992
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 28
+  },
+  "12-21": {
+   "record_high": {
+    "value": 60.0,
+    "years": [
+     1933
+    ]
+   },
+   "record_low": {
+    "value": -9.0,
+    "years": [
+     1990
+    ]
+   },
+   "wettest": {
+    "value": 2.64,
+    "years": [
+     1955
+    ]
+   },
+   "snowiest": {
+    "value": 10.4,
+    "years": [
+     1964
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 28
+  },
+  "12-22": {
+   "record_high": {
+    "value": 57.0,
+    "years": [
+     1936
+    ]
+   },
+   "record_low": {
+    "value": -10.0,
+    "years": [
+     1990
+    ]
+   },
+   "wettest": {
+    "value": 4.34,
+    "years": [
+     1964
+    ]
+   },
+   "snowiest": {
+    "value": 6.5,
+    "years": [
+     2000
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 27
+  },
+  "12-23": {
+   "record_high": {
+    "value": 60.0,
+    "years": [
+     1950
+    ]
+   },
+   "record_low": {
+    "value": -13.0,
+    "years": [
+     1983
+    ]
+   },
+   "wettest": {
+    "value": 4.87,
+    "years": [
+     1964
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1931
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 27
+  },
+  "12-24": {
+   "record_high": {
+    "value": 58.0,
+    "years": [
+     1950
+    ]
+   },
+   "record_low": {
+    "value": -8.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 2.24,
+    "years": [
+     1964
+    ]
+   },
+   "snowiest": {
+    "value": 11.0,
+    "years": [
+     1965
+    ]
+   },
+   "typical_high": 38,
+   "typical_low": 26
+  },
+  "12-25": {
+   "record_high": {
+    "value": 59.0,
+    "years": [
+     1967
+    ]
+   },
+   "record_low": {
+    "value": -6.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 2.11,
+    "years": [
+     1980
+    ]
+   },
+   "snowiest": {
+    "value": 13.0,
+    "years": [
+     1928
+    ]
+   },
+   "typical_high": 37,
+   "typical_low": 26
+  },
+  "12-26": {
+   "record_high": {
+    "value": 59.27,
+    "years": [
+     2024
+    ]
+   },
+   "record_low": {
+    "value": -3.0,
+    "years": [
+     1924
+    ]
+   },
+   "wettest": {
+    "value": 2.52,
+    "years": [
+     1937
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     1928,
+     2012
+    ]
+   },
+   "typical_high": 38,
+   "typical_low": 27
+  },
+  "12-27": {
+   "record_high": {
+    "value": 58.0,
+    "years": [
+     1917
+    ]
+   },
+   "record_low": {
+    "value": 5.0,
+    "years": [
+     1948
+    ]
+   },
+   "wettest": {
+    "value": 2.42,
+    "years": [
+     1942
+    ]
+   },
+   "snowiest": {
+    "value": 16.0,
+    "years": [
+     1942
+    ]
+   },
+   "typical_high": 41,
+   "typical_low": 27
+  },
+  "12-28": {
+   "record_high": {
+    "value": 60.0,
+    "years": [
+     1917
+    ]
+   },
+   "record_low": {
+    "value": 10.0,
+    "years": [
+     1948
+    ]
+   },
+   "wettest": {
+    "value": 3.01,
+    "years": [
+     1945
+    ]
+   },
+   "snowiest": {
+    "value": 10.0,
+    "years": [
+     1928
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 28
+  },
+  "12-29": {
+   "record_high": {
+    "value": 65.0,
+    "years": [
+     1917
+    ]
+   },
+   "record_low": {
+    "value": -10.0,
+    "years": [
+     1990
+    ]
+   },
+   "wettest": {
+    "value": 2.7,
+    "years": [
+     1912
+    ]
+   },
+   "snowiest": {
+    "value": 18.0,
+    "years": [
+     1934
+    ]
+   },
+   "typical_high": 39,
+   "typical_low": 28
+  },
+  "12-30": {
+   "record_high": {
+    "value": 59.0,
+    "years": [
+     1958
+    ]
+   },
+   "record_low": {
+    "value": -6.0,
+    "years": [
+     1968,
+     1990
+    ]
+   },
+   "wettest": {
+    "value": 2.0,
+    "years": [
+     2011
+    ]
+   },
+   "snowiest": {
+    "value": 8.0,
+    "years": [
+     1942,
+     2002
+    ]
+   },
+   "typical_high": 38,
+   "typical_low": 26
+  },
+  "12-31": {
+   "record_high": {
+    "value": 59.0,
+    "years": [
+     1958
+    ]
+   },
+   "record_low": {
+    "value": -2.0,
+    "years": [
+     1978
+    ]
+   },
+   "wettest": {
+    "value": 3.05,
+    "years": [
+     1942
+    ]
+   },
+   "snowiest": {
+    "value": 7.0,
+    "years": [
+     1992
+    ]
+   },
+   "typical_high": 40,
+   "typical_low": 26
+  }
+ }
+}
