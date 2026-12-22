@@ -1,0 +1,26 @@
+name: Traffic report
+on:
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "GoatCounter code"
+        default: parkdaleweather
+      days:
+        default: "7"
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Los_Angeles
+      GOATCOUNTER_API_KEY: ${{ secrets.GOATCOUNTER_API_KEY }}
+      SITE_CODE: ${{ inputs.site }}
+      DAYS: ${{ inputs.days }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - run: python tools/traffic.py
