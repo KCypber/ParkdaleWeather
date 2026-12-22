@@ -3,8 +3,8 @@ lows measured at Parkdale's AgriMet station? Publishes nothing."""
 import sys, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, ROOT)
 from datetime import date, timedelta
-import net; net.install()
-import requests, config, agrimet, valley
+import net; net.WAITS = (20, 60, 120, 240); net.install()
+import time, requests, config, agrimet, valley
 P = lambda *a: print("FT", *a)
 UA = {"User-Agent": config.USER_AGENT}
 g = requests.get("https://api.weather.gov/stations/PARO", headers=UA, timeout=60).json()
@@ -14,7 +14,7 @@ def measured(a, b):
     base = f"{agrimet.BASE}instant.pl?station=PARO&format=csv"; rows = []; d = a
     while d <= b:
         e = min(d + timedelta(days=29), b)
-        rows += agrimet._csv(f"{base}&year={d.year}&month={d.month}&day={d.day}&year={e.year}&month={e.month}&day={e.day}&pcode=OB"); d = e + timedelta(days=1)
+        rows += agrimet._csv(f"{base}&year={d.year}&month={d.month}&day={d.day}&year={e.year}&month={e.month}&day={e.day}&pcode=OB"); d = e + timedelta(days=1); time.sleep(5)
     by = {}
     for r in rows:
         v = agrimet._num(r.get("ob"), -35, 118)
@@ -33,8 +33,13 @@ def score(name, f, obs, days, cut):
     e = [f[d] - obs[d] for d in days]
     hit = sum(f[d] <= cut and obs[d] <= cut for d in days); miss = sum(f[d] > cut and obs[d] <= cut for d in days); false = sum(f[d] <= cut and obs[d] > cut for d in days)
     return f"{name:28s} off {mean([abs(x) for x in e]):.2f} bias {mean(e):+.1f} | <= {cut}: caught {hit} missed {miss} false {false}"
+# is the weather service's own forecast archived?
+try:
+    r = requests.get("https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py", params={"pil": "ZFPPQR", "sdate": "2026-04-15T09:00Z", "edate": "2026-04-15T13:00Z", "limit": 3, "fmt": "text"}, headers=UA, timeout=90)
+    t = r.text; P("zfp", r.status_code, len(t)); i = t.find("Hood River Valley"); [P("Z|", l) for l in t[max(0, i - 400):i + 1500].splitlines()]
+except Exception as ex: P("zfp", ex)
 ALL = {}
-for yr in (2024, 2025, 2026):
+for yr in [int(y) for y in (sys.argv[1:] or ["2026", "2025", "2024"])]:
     a, b = date(yr, 2, 10), date(yr, 5, 31)
     obs = measured(a, b); season = [d for d in sorted(obs) if d >= date(yr, 3, 15)]
     P("=====", yr, "mornings", len(season), "at/below 32:", sum(obs[d] <= 32 for d in season), "at/below 28:", sum(obs[d] <= 28 for d in season), "coldest", min(obs[d] for d in season), "last frost", max((d for d in season if obs[d] <= 32), default=None))
@@ -60,8 +65,3 @@ for lead in (1, 2):
         if l == lead:
             c = lambda t: (sum(a <= t and b <= t for a, b in v), sum(a > t and b <= t for a, b in v), sum(a <= t and b > t for a, b in v))
             P(f"  {m:28s} n {len(v)} off {mean([abs(a-b) for a,b in v]):.2f} bias {mean([a-b for a,b in v]):+.1f} 32(caught,missed,false) {c(32)} 28 {c(28)}")
-# is the weather service's own forecast archived?
-try:
-    r = requests.get("https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py", params={"pil": "ZFPPQR", "sdate": "2026-04-15T09:00Z", "edate": "2026-04-15T13:00Z", "limit": 3, "fmt": "text"}, headers=UA, timeout=90)
-    t = r.text; P("zfp", r.status_code, len(t)); i = t.find("Hood River Valley"); [P("Z|", l) for l in t[max(0, i - 400):i + 1500].splitlines()]
-except Exception as ex: P("zfp", ex)

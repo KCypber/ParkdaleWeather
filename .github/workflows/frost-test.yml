@@ -12,4 +12,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
-      - run: python tools/frost_test.py
+      - run: python tools/frost_test.py 2026 2025
