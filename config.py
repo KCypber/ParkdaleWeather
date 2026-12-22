@@ -132,7 +132,7 @@ SHOW_RECENT = 7                         # past forecasts shown on the home page
 
 # Visitor counts: the name picked at goatcounter.com (e.g. "parkdaleweather").
 # Leave empty to switch counting off.
-GOATCOUNTER_CODE = ""
+GOATCOUNTER_CODE = "parkdaleweather"
 
 # Parkdale's own station: AgriMet PARO (agrimet.py). The weather service carries it hourly too.
 AGRIMET_STATION = "PARO"

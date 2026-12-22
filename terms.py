@@ -146,7 +146,8 @@ reliance on, the site or its content, including decisions made based on any fore
 outlook. You use the site at your own risk.</p>
 
 <h2>8. Privacy</h2>
-<p>The site has no accounts, and we don't collect personal data. Like most websites, the
+<p>The site has no accounts, and we don't collect personal data. We count visits
+with GoatCounter, which doesn't use cookies. Like most websites, the
 hosting provider may keep standard server logs, such as IP addresses.</p>
 
 <h2>9. Changes</h2>
