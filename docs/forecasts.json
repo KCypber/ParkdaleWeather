@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-22",
+    "script": "Here's your Parkdale forecast for Tuesday, December twenty-second. The station here reads twenty-eight now.\n\nToday: an early flurry, then mostly sunny, high thirty-six. Mount Hood might wear a lenticular cap cloud, so look up. Air quality is good, nine, though mixing is so-so.\n\nTonight: late fog, low twenty-eight.\n\nWednesday: fog, then a chance of light snow, high thirty-six, low twenty-eight, about a fifth of an inch in town. Models disagree, highs from thirty-one to forty. An inversion is likely that day, trapping smoke. Snow level is around five hundred to fifteen hundred feet, below town, so watch Highway 35.\n\nThursday and Christmas bring rain and snow, highs near forty. Light snow returns Saturday.\n\nRed Hill has fifty-four inches of snow, right at normal.\n\nOn this day in 1990, it hit ten below zero.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "Tuesday: 36\u00b0F",
+    "alerts": [],
+    "predicted": {
+      "high": 36,
+      "low": 28,
+      "snow_in": 0.0
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "reads twenty-eight now",
+        "icon": "\ud83c\udf21\ufe0f",
+        "label": "Right now",
+        "value": "28\u00b0"
+      },
+      {
+        "says": "mostly sunny, high thirty-six",
+        "icon": "\u2600\ufe0f",
+        "label": "Today",
+        "value": "36\u00b0 / 28\u00b0 \u00b7 Flurry, sun"
+      },
+      {
+        "says": "late fog, low twenty-eight",
+        "icon": "\ud83c\udf19",
+        "label": "Tonight's low",
+        "value": "28\u00b0"
+      },
+      {
+        "says": "about a fifth of an inch",
+        "icon": "\u2744\ufe0f",
+        "label": "Wednesday snow",
+        "value": "0.2\" in town"
+      },
+      {
+        "says": "five hundred to fifteen hundred",
+        "icon": "\ud83d\udccf",
+        "label": "Snow level",
+        "value": "500\u20131,400 ft"
+      },
+      {
+        "says": "fifty-four inches of snow",
+        "icon": "\ud83c\udfd4\ufe0f",
+        "label": "Red Hill",
+        "value": "54\" \u00b7 100% of normal"
+      },
+      {
+        "says": "it hit ten below zero",
+        "icon": "\ud83e\udd76",
+        "label": "Dec 22 record",
+        "value": "-10\u00b0 (1990)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "script": "Here's your Parkdale forecast for Monday, December 21st. The station here in the valley is reading thirty-two right now.\n\nSnow showers are likely today, high near thirty-four, with about two inches in town, so expect Highway 35 to be wintry.\n\nTonight, a chance of snow showers early, low twenty-seven.\n\nTomorrow: mostly sunny, high thirty-six, low twenty-six, maybe a flurry late. Models agree, so confidence is high. Look up, too. The mountain could grow a lenticular cap cloud.\n\nAir is mixing so-so, with an inversion likely Wednesday. Air quality today is good, a two.\n\nRed Hill has forty-two inches of snow, eighty-four percent of normal.\n\nSnow returns Wednesday night, then rain and snow for Christmas.\n\nOn this day, the record high was sixty in 1933, and the record low was minus nine in 1990.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "Tonight: 28\u00b0F",
@@ -48,6 +105,14 @@
         "label": "Record high",
         "value": "60\u00b0 \u00b7 1933"
       }
-    ]
+    ],
+    "actual": {
+      "high": 38,
+      "low": 32,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": []
   }
 ]
