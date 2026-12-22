@@ -2,6 +2,7 @@
 permission only. Prints totals, pages and referrers: nothing about individual visitors."""
 import os
 import sys
+import time
 from datetime import date, timedelta
 
 import requests
@@ -15,9 +16,13 @@ start, end = date.today() - timedelta(days=days - 1), date.today()
 
 
 def get(path, **params):
-    r = requests.get(f"https://{code}.goatcounter.com/api/v0/{path}", timeout=45,
-                     headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-                     params={"start": f"{start}T00:00:00Z", "end": f"{end + timedelta(days=1)}T23:59:59Z", **params})
+    for wait in (5, 20, 60, None):         # GoatCounter now and then answers 404 or 429, then works
+        r = requests.get(f"https://{code}.goatcounter.com/api/v0/{path}", timeout=45,
+                         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                         params={"start": f"{start}T00:00:00Z", "end": f"{end + timedelta(days=1)}T23:59:59Z", **params})
+        if r.status_code == 200 or wait is None:
+            break
+        time.sleep(wait)
     if r.status_code != 200:
         sys.exit(f"GoatCounter said {r.status_code}: {r.text[:200]}")
     return r.json()
