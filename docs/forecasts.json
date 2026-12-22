@@ -2,8 +2,10 @@
   {
     "date": "2026-12-22",
     "script": "Here's your Parkdale forecast for Tuesday, December twenty-second. The station here reads twenty-eight now.\n\nToday: an early flurry, then mostly sunny, high thirty-six. Mount Hood might wear a lenticular cap cloud, so look up. Air quality is good, nine, though mixing is so-so.\n\nTonight: late fog, low twenty-eight.\n\nWednesday: fog, then a chance of light snow, high thirty-six, low twenty-eight, about a fifth of an inch in town. Models disagree, highs from thirty-one to forty. An inversion is likely that day, trapping smoke. Snow level is around five hundred to fifteen hundred feet, below town, so watch Highway 35.\n\nThursday and Christmas bring rain and snow, highs near forty. Light snow returns Saturday.\n\nRed Hill has fifty-four inches of snow, right at normal.\n\nOn this day in 1990, it hit ten below zero.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
-    "headline": "Today: 36\u00b0F",
-    "alerts": [],
+    "headline": "This Afternoon: 36\u00b0F",
+    "alerts": [
+      "Winter Weather Advisory"
+    ],
     "predicted": {
       "high": 36,
       "low": 28,

@@ -14,6 +14,7 @@
  .al h2{margin:.1rem 0;color:#a93226} .al h3{font-size:1rem;margin:1rem 0 .2rem}
  .hd{font-weight:700} .src{font-size:.85rem;color:#5d6d7e} .none{background:#fff;border-radius:18px;padding:1rem 1.3rem}
  .upd{font-size:.85rem;color:#5d6d7e}
+.contact{margin:10px 0 0;font-weight:600;overflow-wrap:anywhere}
 html[data-theme="dark"] body{background:#0f1720;color:#e5ecf2}
 html[data-theme="dark"] main,html[data-theme="dark"] .al,html[data-theme="dark"] .none{background:#18232f;box-shadow:none}
 html[data-theme="dark"] .tile{background:#223040}
@@ -49,14 +50,15 @@ html:not([data-theme="light"]) .card{background:#18232f}
 <p><a href="index.html">← Back to today's forecast</a></p>
 <h1>Weather warnings</h1>
 <p class="upd" id="upd">Saved with this morning's forecast.</p>
-<div id="list"><p class="none">No active warnings for Parkdale right now.</p></div>
+<div id="list"><article class="al"><h2>⚠ Winter Weather Advisory</h2><p class="hd">Winter Weather Advisory issued December 22 at 11:09AM PST until December 24 at 1:00PM PST by NWS Portland OR</p><p>* WHAT...Mixed precipitation expected. Total snow accumulations up to one to two inches and ice accumulations around one tenth of an inch.</p><p>* WHERE...Upper Hood River Valley.</p><p>* WHEN...From 10 PM Wednesday to 1 PM PST Thursday.</p><p>* IMPACTS...Roads, and especially bridges and overpasses, will likely become slick and hazardous.</p><p>* ADDITIONAL DETAILS...Expect the greatest winter weather impacts near Parkdale.</p><h3>What to do</h3><p>Have a winter emergency driving kit readily available. Common items to include: flashlight, batteries, blankets, a shovel, water, non-perishable food items, tire chains, etc.</p><p>Be aware that walking surfaces may be slick. Walk with extra care.</p><p>For the latest road conditions and chain restrictions in Oregon, call 5 1 1, or visit: www.tripcheck.com.</p><p>For the latest road conditions and chain restrictions in Washington, visit: wsdot.com/travel/real-time/map</p><p class="src">Issued by NWS Portland OR. Areas: Upper Hood River Valley</p></article></div>
 <p class="upd">Straight from the National Weather Service. For the official page, see
 <a href="https://forecast.weather.gov/MapClick.php?lat=45.517&lon=-121.596">weather.gov</a>.</p>
 <div class="safety">
 <b>⚠️ Estimates only, not an official forecast.</b> Weather can change fast, especially on
 Mount Hood. Before heading out or making safety decisions, check the
 <a href="https://forecast.weather.gov/MapClick.php?lat=45.517&lon=-121.596">National Weather Service</a> and its warnings.
-In an emergency, call 911. <a href="terms.html">Terms of use</a></div><script data-goatcounter="https://parkdaleweather.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+In an emergency, call 911. <a href="terms.html">Terms of use</a>
+<p class="contact">Questions, corrections or a snow report? <a href="mailto:hello@parkdaleweather.com">hello@parkdaleweather.com</a></p></div><script data-goatcounter="https://parkdaleweather.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <script>
 function esc(t){return (t||"").replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
 function paras(t){return (t||"").split(/\n\s*\n/).map(function(x){x=x.replace(/\n/g," ").trim();return x?"<p>"+esc(x)+"</p>":"";}).join("");}
