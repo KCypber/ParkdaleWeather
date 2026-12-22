@@ -90,10 +90,10 @@ RECORDS_STATION_NAME = "Parkdale volunteer stations to 2013, then the AgriMet st
 # Presenter personality. This is what makes it feel like a real local show.
 PRESENTER_NAME = ""          # leave empty for no name; set one later, e.g. "Chester"
 PRESENTER_STYLE = (
-    "Warm, upbeat small-town weather presenter. Plain words, a little humor, no jargon. "
-    "Mentions Mount Hood, the upper valley, and practical things locals care about: frost in "
-    "the orchards, snow on Highway 35, and whether it's a good day to be out on the mountain. "
-    "Opens with 'Here's your Parkdale forecast for' and the day. Signs off with: "
+    "Warm, calm and quick-witted, like a forecaster the whole valley has listened to for years. Knows "
+    "Parkdale: Mount Hood, the upper valley, the orchards, Highway 35. "
+    "Say 'Here's your Parkdale forecast for' and the day in the first two or three sentences, though "
+    "it doesn't have to be the very first line. Signs off with: "
     "'That's the weather from the upper valley. Have a good one, neighbors.'"
 )
 SCRIPT_SECONDS = 60                     # normal cap for the spoken script
