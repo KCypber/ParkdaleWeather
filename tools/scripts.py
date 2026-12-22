@@ -17,7 +17,7 @@ g = main.ground(data, items, today)
 print("SHOW ground", json.dumps(g)); print("SHOW today would be", showtime.pick(data, today))
 print("SHOW check", json.dumps(data["yesterday_check"], default=str)[:600])
 print("SHOW days", [(d["label"], d["high"], d["low"], d["snow_in"], d["short"]) for d in data["five_day"]])
-for model in ("claude-opus-5-6", "claude-sonnet-5-5"):
+for model in (config.SCRIPT_MODEL,):
   config.SCRIPT_MODEL = model
   past = showtime.recent_scripts(items, today)
   for form in (os.environ.get("FORMS") or "classic,window,headline").split(","):

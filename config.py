@@ -103,6 +103,7 @@ SCRIPT_SECONDS_BIG_DAY = 90             # allowed when there's something worth t
 
 # Claude writes the script.
 CLAUDE_MODEL = "claude-sonnet-5-5"
+SCRIPT_MODEL = "claude-opus-5-6"       # writes the spoken forecast; CLAUDE_MODEL does the fact check and cards
 
 # HeyGen presenter. Pick a stock avatar and voice in HeyGen and paste their IDs.
 HEYGEN_AVATAR_ID = "f5a6876ca495497bb565aef133c8cb4f"   # Chester, porch look (group ff954e3f...)
