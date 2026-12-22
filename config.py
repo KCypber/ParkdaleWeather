@@ -56,8 +56,8 @@ PURPLEAIR_MAX_SENSORS = 3       # use the nearest few and take the middle readin
 SATELLITE_IMAGE = "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/pnw/GEOCOLOR/1200x1200.jpg"
 # Zoomed satellite loop (satellite.py). Box and town position are in pixels of
 # NOAA's 1200x1200 Pacific Northwest picture.
-SAT_CROP = (215, 156, 455, 396)        # x0, y0, x1, y1, centered on Parkdale
-SAT_TOWN_XY = (335, 276)
+SAT_CROP = (218, 171, 458, 411)        # x0, y0, x1, y1, centered on Parkdale
+SAT_TOWN_XY = (338, 291)               # checked against the Hood River County outline
 SAT_BAND = "13"                        # infrared band 13: clouds day and night ("GEOCOLOR" = true color)
 SAT_FRAMES = 18                        # frames in the loop
 SAT_FRAME_STEP = 2                     # take every 2nd frame (frames come every 5 min)
