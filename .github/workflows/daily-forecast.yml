@@ -63,7 +63,7 @@ jobs:
           python satellite.py
           python nasa.py
           python now.py
-          [ -f docs/forecast.mp3 ] || curl -fsSL --retry 3 https://parkdaleweather.com/forecast.mp3 -o docs/forecast.mp3 || true
+          [ -f docs/forecast.mp3 ] || curl -fsSL --retry 2 https://parkdaleweather.com/forecast.mp3 -o docs/forecast.mp3 || curl -fsSL --retry 2 https://kcypber.github.io/ParkdaleWeather/forecast.mp3 -o docs/forecast.mp3 || true
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
