@@ -31,10 +31,12 @@ def notice():
 <b>⚠️ Estimates only, not an official forecast.</b> Weather can change fast, especially on
 {esc(config.MOUNTAIN_NAME)}. Before heading out or making safety decisions, check the
 <a href="{NWS_LINK}">National Weather Service</a> and its warnings.
-In an emergency, call 911. <a href="terms.html">Terms of use</a></div>""" + counter()
+In an emergency, call 911. <a href="terms.html">Terms of use</a>
+<p class="contact">Questions, corrections or a snow report? <a href="mailto:{esc(config.CONTACT_EMAIL)}">{esc(config.CONTACT_EMAIL)}</a></p></div>""" + counter()
 
 
-NOTICE_CSS = """html[data-theme="dark"] body{background:#0f1720;color:#e5ecf2}
+NOTICE_CSS = """.contact{margin:10px 0 0;font-weight:600;overflow-wrap:anywhere}
+html[data-theme="dark"] body{background:#0f1720;color:#e5ecf2}
 html[data-theme="dark"] main,html[data-theme="dark"] .al,html[data-theme="dark"] .none{background:#18232f;box-shadow:none}
 html[data-theme="dark"] .tile{background:#223040}
 html[data-theme="dark"] .tile small,html[data-theme="dark"] small,html[data-theme="dark"] .src,html[data-theme="dark"] .upd,html[data-theme="dark"] .lead{color:#9fb3c4}
