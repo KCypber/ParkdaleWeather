@@ -518,9 +518,10 @@ def _five(data):
     days = data.get("five_day") or []
     if not days:
         return ""
-    own = ('<p class="note">Tonight\'s low is our own, adjusted with readings from the Parkdale '
-           'station. The rest comes from the National Weather Service.</p>'
-           if data["forecast"].get("lows_by") else "")
+    own = ('<p class="note">Highs and lows for today and tomorrow are our own: a blend of forecast '
+           'models, each weighted by how close it has been here. The rest comes from the National '
+           'Weather Service.</p>'
+           if data["forecast"].get("temps_by") else "")
     rows = ""
     for d in days:
         hi = "–" if d["high"] is None else f'{d["high"]}°'

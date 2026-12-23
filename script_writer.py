@@ -72,8 +72,9 @@ WHAT TO COVER
   If the depth is an estimate, say "about".
 - Today, tonight and tomorrow always get their high or low, sky, and any rain or snow. Then the
   next couple of days in a sentence or two (use "five_day").
-- Lows: use the ones in "periods" and "five_day". If a night has "nws_temp", that low is our own,
-  adjusted for the valley. Ignore "nws_temp" and don't quote another model's low for tonight.
+- Temperatures: use the ones in "periods" and "five_day". If a period has "nws_temp", its "temp" is
+  our own number, blended from many models and tuned to this valley. Ignore "nws_temp", and don't
+  quote another model's high or low for those days. "models" is only for how sure to sound.
 - From March through June, orchards are budding and blooming: if tonight's or tomorrow night's
   low is 36 or colder, say plainly that frost is possible. Never say an orchard is safe from frost.
 - Alerts: lead with them clearly and calmly, and tell people to follow the National Weather

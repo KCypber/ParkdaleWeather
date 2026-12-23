@@ -1,4 +1,6 @@
-"""Our own low for tonight at Parkdale.
+"""No longer used by the site (see blend.py); kept for tools/frost_*.py.
+
+Our first low for tonight at Parkdale.
 
 Takes one forecast model, the European center's AI model (ECMWF AIFS), and removes however far
 off it has been, on average, against the Parkdale station over the last month.

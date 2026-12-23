@@ -142,9 +142,14 @@ GOATCOUNTER_CODE = "parkdaleweather"
 AGRIMET_STATION = "PARO"
 TOWN_STATION = "PARO"
 
-# Our own number for tonight's low (valley.py). It beat the weather service in all four test seasons.
+# Use our own highs and lows (blend.py). False goes back to the weather service's everywhere.
 VALLEY_CORRECTION = True
 STATION_LATLON = (45.5444, -121.6167)     # the AgriMet station
 
 # Name and height shown on the picture.
 MOUNTAIN_NAME, SUMMIT_FT = "Mount Hood", 11239
+
+# Our own highs and lows (blend.py): where they're checked, and what they're called in the log.
+OUR_NAME = "Parkdale Weather (ours)"
+BLEND_LATLON = STATION_LATLON
+BLEND_STATION = "agrimet"

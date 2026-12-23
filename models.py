@@ -14,6 +14,7 @@ day-ahead forecast is scored. Over time this ranks which model handles the valle
 which is the groundwork for blending and correcting them ("the valley correction").
 """
 
+import functools
 import json
 import os
 from datetime import date, timedelta
@@ -21,7 +22,7 @@ from datetime import date, timedelta
 import requests
 
 import config
-import valley
+import blend
 
 URL = "https://api.open-meteo.com/v1/forecast"
 LOG = os.path.join(config.SITE_DIR, "model_log.json")
@@ -74,10 +75,10 @@ def _nws_days(data, today):
             continue
         t = datetime.fromisoformat(p["start"])
         if p.get("is_daytime"):
-            highs.setdefault(t.date(), p["temp"])
+            highs.setdefault(t.date(), p.get("nws_temp", p["temp"]))
         else:
             lows.setdefault(t.date() + timedelta(days=1) if t.hour >= 12 else t.date(),
-                            p.get("nws_temp", p["temp"]))      # theirs, not our corrected one
+                            p.get("nws_temp", p["temp"]))      # theirs, not ours
     snow = {f["day"]: f["town_snow_in"] for f in (data.get("snow") or {}).get("forecast", [])}
     out = []
     for i in range(3):
@@ -105,13 +106,14 @@ def _deg_f(obj):
     return round(d * 9 / 5 + 32) if str(obj.get("unit", "")).upper() == "CELSIUS" else round(d)
 
 
-def _fetch_google(today):
+@functools.lru_cache(maxsize=None)
+def fetch_google(today):
     key = os.environ.get("GOOGLE_WEATHER_API_KEY")
     if not key:
         return None
     r = requests.get("https://weather.googleapis.com/v1/forecast/days:lookup", params={
         "key": key, "location.latitude": config.LAT, "location.longitude": config.LON,
-        "days": 3, "pageSize": 3, "unitsSystem": "IMPERIAL"}, timeout=30)
+        "days": 4, "pageSize": 4, "unitsSystem": "IMPERIAL"}, timeout=30)
     if r.status_code != 200:
         print(f"Google weather: {r.status_code} {r.text[:200]}")
         return None
@@ -129,10 +131,11 @@ def _fetch_google(today):
                      "high": _deg_f(fd.get("maxTemperature")),
                      "low": _deg_f(fd.get("minTemperature")),
                      "snow_in": None if snow is None else round(snow, 1)})
-    # line the days up with today, tomorrow, the day after
-    by_date = {d["date"]: d for d in days}
-    out = [by_date.get((today + timedelta(days=i)).isoformat()) for i in range(3)]
-    return out if all(out) else (days[:3] if len(days) >= 3 else None)
+    # Google's day runs 7am to 7am, so its low is really the next morning's. Everyone else's
+    # low is filed under the morning it happens, so move Google's over by a day.
+    lows = {(date.fromisoformat(d["date"]) + timedelta(days=1)).isoformat(): d["low"] for d in days}
+    out = [{**d, "low": lows.get(d["date"])} for d in days if d["date"] >= today.isoformat()][:3]
+    return out if len(out) == 3 else None
 
 
 def gather(data, today):
@@ -142,7 +145,7 @@ def gather(data, today):
         if days:
             forecasts[name] = days
     try:
-        g = _fetch_google(today)
+        g = fetch_google(today)
         if g:
             forecasts[GOOGLE] = g
     except Exception as e:
@@ -185,21 +188,25 @@ def score_day(log, day, measured):
 
 
 def _our_days(data, today):
-    """Our corrected lows in the log's shape, so they're scored head to head with the rest."""
+    """Our own numbers in the log's shape, so they're scored head to head with the rest."""
     from datetime import datetime
-    lows = {}
+    highs, lows = {}, {}
     for p in data["forecast"]["periods"]:
         if "nws_temp" in p:
-            lows[datetime.fromisoformat(p["start"]).date() + timedelta(days=1)] = p["temp"]
+            d = datetime.fromisoformat(p["start"]).date()
+            if p["is_daytime"]:
+                highs[d] = p["temp"]
+            else:
+                lows[d + timedelta(days=1)] = p["temp"]
     days = [today + timedelta(days=i) for i in range(3)]
-    return [{"date": d.isoformat(), "high": None, "low": lows.get(d), "snow_in": None}
-            for d in days] if lows else None
+    return [{"date": d.isoformat(), "high": highs.get(d), "low": lows.get(d), "snow_in": None}
+            for d in days] if highs or lows else None
 
 
-def low_duel(log):
-    """Overnight lows, ours against the weather service's, on nights when both were scored."""
-    both = [(s[valley.NAME]["low"], s[NWS]["low"]) for s in log["scores"].values()
-            if "low" in s.get(valley.NAME, {}) and "low" in s.get(NWS, {})]
+def duel(log, key):
+    """Highs or lows, ours against the weather service's, on days when both were scored."""
+    both = [(s[blend.NAME][key], s[NWS][key]) for s in log["scores"].values()
+            if key in s.get(blend.NAME, {}) and key in s.get(NWS, {})]
     if not both:
         return None
     avg = lambda i: round(sum(abs(x[i]) for x in both) / len(both), 1)
@@ -221,7 +228,7 @@ def leaderboard(log):
                 t["snow"].append(abs(s["snow_in"]))
     board = []
     for name, t in totals.items():
-        if t["temp"] and name != valley.NAME:      # ours is lows only: see low_duel
+        if t["temp"] and name != blend.NAME:      # ours is compared in duel()
             board.append({"model": name,
                           "temp_miss": round(sum(t["temp"]) / len(t["temp"]), 1),
                           "snow_miss": round(sum(t["snow"]) / len(t["snow"]), 1) if t["snow"] else None,
@@ -257,13 +264,14 @@ def run(data, today, items):
     first = log["runs"].setdefault(today.isoformat(), {})
     ours = _our_days(data, today)
     if fresh and ours:                    # logged only when made at the same time as the rest
-        first[valley.NAME] = ours
+        first[blend.NAME] = ours
     for name, days in forecasts.items():
         first.setdefault(name, days)
     for i in items:                       # includes days whose measurements arrived late
         if i.get("actual") and i["date"] < today.isoformat():
             score_day(log, date.fromisoformat(i["date"]), i["actual"])
-    log["low_duel"] = low_duel(log)
-    print("Overnight lows, ours vs the weather service:", log["low_duel"] or "no scored nights yet")
+    for key in ("low", "high"):
+        log[f"{key}_duel"] = duel(log, key)
+        print(f"Day-ahead {key}s, ours vs the weather service:", log[f"{key}_duel"] or "none scored yet")
     save_log(log, today)
     return summary(forecasts, log)

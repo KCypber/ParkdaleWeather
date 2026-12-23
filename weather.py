@@ -133,10 +133,10 @@ def gather(today):
     forecast["periods"] = drop_overnight(forecast["periods"], today)
     if config.VALLEY_CORRECTION:
         try:
-            import valley
-            valley.apply(forecast, valley.lows(today))
+            import blend
+            blend.apply(forecast, blend.temps(today))
         except Exception as e:
-            print(f"Valley correction skipped, using the weather service's lows ({e}).")
+            print(f"Blend skipped, using the weather service's temperatures ({e}).")
     try:
         import agrimet
         got = agrimet.latest()
