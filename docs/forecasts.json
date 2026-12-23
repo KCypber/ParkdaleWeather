@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-23",
+    "script": "Good morning. There's a Winter Weather Advisory for the upper valley, from ten tonight until one tomorrow afternoon. Here's your Parkdale forecast for Wednesday, December twenty-third.\n\nThe Weather Service expects one to two inches of snow and about a tenth of an inch of ice, with the worst of it near Parkdale. Roads could turn slick, bridges first, so please follow their warnings.\n\nAt five this morning it was twenty-seven degrees in town, after dipping to twenty-five, with about eleven inches of snow on the ground.\n\nFog hangs on into early afternoon, because a lid of warmer air is holding the cold down here. We'll reach thirty-six under mostly cloudy skies, with a chance of rain and snow from about four o'clock.\n\nTonight it fills in, with a low of twenty-nine. Tomorrow, rain and snow turn to mainly rain by late afternoon, with a high of thirty-nine. The snow level climbs from about a thousand feet today to forty-five hundred tomorrow.\n\nSnow in town is a tough call. Our number is barely a coating, but the range runs from nothing to five inches.\n\nChristmas Day brings rain, mainly early, and forty-one. Saturday, rain and snow return.\n\nI called for thirty-six yesterday, and we hit forty-two. I missed that one. We built this forecast to learn from misses, ours and the big forecasts', and give you a better one.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "Wednesday: 36\u00b0F",
+    "alerts": [
+      "Winter Weather Advisory"
+    ],
+    "predicted": {
+      "high": 36,
+      "low": 29,
+      "snow_in": 0.1
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "Winter Weather Advisory",
+        "icon": "\u26a0\ufe0f",
+        "label": "Advisory",
+        "value": "1\u20132\" snow \u00b7 0.1\" ice"
+      },
+      {
+        "says": "twenty-seven degrees in town",
+        "icon": "\ud83c\udf21\ufe0f",
+        "label": "5 AM temp",
+        "value": "27\u00b0"
+      },
+      {
+        "says": "We'll reach thirty-six",
+        "icon": "\ud83c\udf2b\ufe0f",
+        "label": "Today's high",
+        "value": "36\u00b0"
+      },
+      {
+        "says": "a low of twenty-nine",
+        "icon": "\ud83c\udf19",
+        "label": "Tonight's low",
+        "value": "29\u00b0"
+      },
+      {
+        "says": "with a high of thirty-nine",
+        "icon": "\ud83c\udf27\ufe0f",
+        "label": "Tomorrow",
+        "value": "39\u00b0 / 31\u00b0 \u00b7 Rain"
+      },
+      {
+        "says": "forty-five hundred tomorrow",
+        "icon": "\ud83c\udfd4\ufe0f",
+        "label": "Snow level",
+        "value": "1,000' \u2192 4,500'"
+      },
+      {
+        "says": "rain, mainly early, and forty-one",
+        "icon": "\ud83c\udf84",
+        "label": "Christmas Day",
+        "value": "41\u00b0 \u00b7 Rain"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "script": "Here's your Parkdale forecast for Tuesday, December twenty-second. The station here reads twenty-eight now.\n\nToday: an early flurry, then mostly sunny, high thirty-six. Mount Hood might wear a lenticular cap cloud, so look up. Air quality is good, nine, though mixing is so-so.\n\nTonight: late fog, low twenty-eight.\n\nWednesday: fog, then a chance of light snow, high thirty-six, low twenty-eight, about a fifth of an inch in town. Models disagree, highs from thirty-one to forty. An inversion is likely that day, trapping smoke. Snow level is around five hundred to fifteen hundred feet, below town, so watch Highway 35.\n\nThursday and Christmas bring rain and snow, highs near forty. Light snow returns Saturday.\n\nRed Hill has fifty-four inches of snow, right at normal.\n\nOn this day in 1990, it hit ten below zero.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "This Afternoon: 36\u00b0F",
@@ -55,6 +114,29 @@
         "icon": "\ud83e\udd76",
         "label": "Dec 22 record",
         "value": "-10\u00b0 (1990)"
+      }
+    ],
+    "actual": {
+      "high": 42,
+      "low": 26,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": [
+      {
+        "what": "Tuesday's high",
+        "forecast": 36,
+        "actual": 42,
+        "miss": 6,
+        "verdict": "Close"
+      },
+      {
+        "what": "Tuesday morning's low",
+        "forecast": 27,
+        "actual": 26,
+        "miss": -1,
+        "verdict": "Nailed it"
       }
     ]
   },
