@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-24",
+    "script": "Ice is the concern this morning. A Winter Weather Advisory covers the upper valley until one this afternoon, for freezing rain and up to an inch of snow. Here's your Parkdale forecast for Thursday, December twenty-fourth.\n\nThe ice should be thin, a light glaze at most. But that's enough to make untreated roads, porches and steps very slippery, and bridges usually go first. The highest threat runs from Odell to Parkdale, so please follow the National Weather Service warnings.\n\nAt five this morning, it was thirty-two degrees in town, after a low of thirty-one. That's right on the line between wet and icy. There's about a foot of snow on the ground.\n\nFreezing rain and rain continue today under cloudy skies, with little new snow in town. We'll climb to forty, and that's what turns the ice to plain rain. The snow level rises from about two thousand feet to forty-five hundred.\n\nTonight brings a chance of rain and a low of thirty-two. Toward daybreak, a little snow or freezing rain could mix in, so the driveway may be slick again.\n\nChristmas Day starts with rain and snow, then some sun after late morning. We're calling for forty-four, but that's a tough call, with estimates from thirty-seven to forty-two elsewhere. Most show no new snow in town, though one has about an inch.\n\nSaturday, rain and snow return, with a high of thirty-nine. Sunday looks quieter, with patchy fog.\n\nYesterday's high came in at thirty-six, just as forecast.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "Thursday: 40\u00b0F",
+    "alerts": [
+      "Winter Weather Advisory"
+    ],
+    "predicted": {
+      "high": 40,
+      "low": 32,
+      "snow_in": 0.2
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "A Winter Weather Advisory covers",
+        "icon": "\u26a0\ufe0f",
+        "label": "Advisory",
+        "value": "Until 1 PM"
+      },
+      {
+        "says": "it was thirty-two degrees in town",
+        "icon": "\ud83c\udf21\ufe0f",
+        "label": "5 AM temp",
+        "value": "32\u00b0"
+      },
+      {
+        "says": "a foot of snow",
+        "icon": "\u2744\ufe0f",
+        "label": "Snow on ground",
+        "value": "12\""
+      },
+      {
+        "says": "We'll climb to forty",
+        "icon": "\ud83c\udf27\ufe0f",
+        "label": "Today's high",
+        "value": "40\u00b0"
+      },
+      {
+        "says": "a low of thirty-two",
+        "icon": "\ud83c\udf19",
+        "label": "Tonight's low",
+        "value": "32\u00b0"
+      },
+      {
+        "says": "We're calling for forty-four",
+        "icon": "\ud83c\udf84",
+        "label": "Christmas Day",
+        "value": "44\u00b0 / 30\u00b0"
+      },
+      {
+        "says": "rain and snow return",
+        "icon": "\ud83c\udf28\ufe0f",
+        "label": "Saturday",
+        "value": "39\u00b0 / 32\u00b0"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "script": "Good morning. There's a Winter Weather Advisory for the upper valley, from ten tonight until one tomorrow afternoon. Here's your Parkdale forecast for Wednesday, December twenty-third.\n\nThe Weather Service expects one to two inches of snow and about a tenth of an inch of ice, with the worst of it near Parkdale. Roads could turn slick, bridges first, so please follow their warnings.\n\nAt five this morning it was twenty-seven degrees in town, after dipping to twenty-five, with about eleven inches of snow on the ground.\n\nFog hangs on into early afternoon, because a lid of warmer air is holding the cold down here. We'll reach thirty-six under mostly cloudy skies, with a chance of rain and snow from about four o'clock.\n\nTonight it fills in, with a low of twenty-nine. Tomorrow, rain and snow turn to mainly rain by late afternoon, with a high of thirty-nine. The snow level climbs from about a thousand feet today to forty-five hundred tomorrow.\n\nSnow in town is a tough call. Our number is barely a coating, but the range runs from nothing to five inches.\n\nChristmas Day brings rain, mainly early, and forty-one. Saturday, rain and snow return.\n\nI called for thirty-six yesterday, and we hit forty-two. I missed that one. We built this forecast to learn from misses, ours and the big forecasts', and give you a better one.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "Wednesday: 36\u00b0F",
@@ -55,6 +114,29 @@
         "icon": "\ud83c\udf84",
         "label": "Christmas Day",
         "value": "41\u00b0 \u00b7 Rain"
+      }
+    ],
+    "actual": {
+      "high": 36,
+      "low": 25,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": [
+      {
+        "what": "Wednesday's high",
+        "forecast": 36,
+        "actual": 36,
+        "miss": 0,
+        "verdict": "Nailed it"
+      },
+      {
+        "what": "Wednesday morning's low",
+        "forecast": 28,
+        "actual": 25,
+        "miss": -3,
+        "verdict": "Nailed it"
       }
     ]
   },
