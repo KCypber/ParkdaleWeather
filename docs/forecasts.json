@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-25",
+    "script": "Christmas morning, and town is sitting one degree above freezing. Here's your Parkdale forecast for Friday, December twenty-fifth, the weekend edition.\n\nAt five this morning it was thirty-three degrees, with about ten inches of snow on the ground. Yesterday's high landed two degrees under our forecast. We'll take it.\n\nAny early rain and snow fades by midmorning, then sunshine and forty-three. Tonight, fog, then rain and snow toward daybreak, and a low of thirty-one.\n\nSaturday's the messy one: rain and snow on and off, high forty-two. Town snow is a tough call, anywhere from nothing to nearly three inches. We lean toward hardly any. The snow level wanders between about two thousand and thirty-five hundred feet, so Highway 35 climbs from slop into snow.\n\nSunday's the better day. Morning fog, then mostly cloudy and forty. Teacup Lake has roughly four feet of snow, Meadows a bit more.\n\nMonday, thirty-six, with a chance of rain and snow.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "Christmas Day: 43\u00b0F",
+    "alerts": [],
+    "predicted": {
+      "high": 43,
+      "low": 31,
+      "snow_in": 0.0
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "thirty-three degrees",
+        "icon": "\ud83c\udf21\ufe0f",
+        "label": "Right now",
+        "value": "33\u00b0"
+      },
+      {
+        "says": "ten inches of snow",
+        "icon": "\u2744\ufe0f",
+        "label": "Snow in town",
+        "value": "10\""
+      },
+      {
+        "says": "sunshine and forty-three",
+        "icon": "\ud83c\udf24\ufe0f",
+        "label": "Today's high",
+        "value": "43\u00b0"
+      },
+      {
+        "says": "a low of thirty-one",
+        "icon": "\ud83c\udf19",
+        "label": "Tonight's low",
+        "value": "31\u00b0"
+      },
+      {
+        "says": "high forty-two",
+        "icon": "\ud83c\udf28\ufe0f",
+        "label": "Saturday",
+        "value": "42\u00b0 / 32\u00b0 \u00b7 Rain & snow"
+      },
+      {
+        "says": "The snow level wanders between",
+        "icon": "\ud83c\udfd4\ufe0f",
+        "label": "Snow level",
+        "value": "2,200\u20133,500 ft"
+      },
+      {
+        "says": "roughly four feet of snow",
+        "icon": "\u26f7\ufe0f",
+        "label": "Teacup Lake",
+        "value": "47\" deep"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "script": "Ice is the concern this morning. A Winter Weather Advisory covers the upper valley until one this afternoon, for freezing rain and up to an inch of snow. Here's your Parkdale forecast for Thursday, December twenty-fourth.\n\nThe ice should be thin, a light glaze at most. But that's enough to make untreated roads, porches and steps very slippery, and bridges usually go first. The highest threat runs from Odell to Parkdale, so please follow the National Weather Service warnings.\n\nAt five this morning, it was thirty-two degrees in town, after a low of thirty-one. That's right on the line between wet and icy. There's about a foot of snow on the ground.\n\nFreezing rain and rain continue today under cloudy skies, with little new snow in town. We'll climb to forty, and that's what turns the ice to plain rain. The snow level rises from about two thousand feet to forty-five hundred.\n\nTonight brings a chance of rain and a low of thirty-two. Toward daybreak, a little snow or freezing rain could mix in, so the driveway may be slick again.\n\nChristmas Day starts with rain and snow, then some sun after late morning. We're calling for forty-four, but that's a tough call, with estimates from thirty-seven to forty-two elsewhere. Most show no new snow in town, though one has about an inch.\n\nSaturday, rain and snow return, with a high of thirty-nine. Sunday looks quieter, with patchy fog.\n\nYesterday's high came in at thirty-six, just as forecast.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "Thursday: 40\u00b0F",
@@ -55,6 +112,29 @@
         "icon": "\ud83c\udf28\ufe0f",
         "label": "Saturday",
         "value": "39\u00b0 / 32\u00b0"
+      }
+    ],
+    "actual": {
+      "high": 38,
+      "low": 31,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": [
+      {
+        "what": "Thursday's high",
+        "forecast": 40,
+        "actual": 38,
+        "miss": -2,
+        "verdict": "Nailed it"
+      },
+      {
+        "what": "Thursday morning's low",
+        "forecast": 29,
+        "actual": 31,
+        "miss": 2,
+        "verdict": "Nailed it"
       }
     ]
   },
