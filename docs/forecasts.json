@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-26",
+    "script": "Step outside and you'll hear it before you see it: the snow in town is dripping. At five this morning it was thirty-seven degrees, after a low of thirty-four, with about eight inches still on the ground.\n\nHere's your Parkdale forecast for Saturday, December twenty-sixth. It's a soggy one. Rain and snow mix through the day under mostly cloudy skies, with patchy fog and a high of forty-three. The snow level stays near three thousand feet, so town gets barely a trace, while upper Highway 35 can turn white.\n\nTonight, more of the same, down to thirty.\n\nTomorrow's your break. Morning fog, then mostly cloudy, dry and forty-two, and the models agree. If the clouds allow a view, there's a good chance Mount Hood will be wearing a cap.\n\nMonday slips to thirty-seven, with rain and snow possible, and likelier Tuesday.\n\nYesterday's high beat us by one degree. We'll try to stay humble.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "Saturday: 43\u00b0F",
+    "alerts": [],
+    "predicted": {
+      "high": 43,
+      "low": 30,
+      "snow_in": 0.1
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "it was thirty-seven degrees",
+        "icon": "\ud83c\udf21\ufe0f",
+        "label": "At 5 AM",
+        "value": "37\u00b0"
+      },
+      {
+        "says": "eight inches still on the ground",
+        "icon": "\u2744\ufe0f",
+        "label": "Snow in town",
+        "value": "8\""
+      },
+      {
+        "says": "a high of forty-three",
+        "icon": "\ud83c\udf27\ufe0f",
+        "label": "Today's high",
+        "value": "43\u00b0"
+      },
+      {
+        "says": "near three thousand feet",
+        "icon": "\ud83c\udfd4\ufe0f",
+        "label": "Snow level",
+        "value": "2,600\u20133,500 ft"
+      },
+      {
+        "says": "down to thirty",
+        "icon": "\ud83c\udf19",
+        "label": "Tonight's low",
+        "value": "30\u00b0"
+      },
+      {
+        "says": "dry and forty-two",
+        "icon": "\u2601\ufe0f",
+        "label": "Tomorrow",
+        "value": "42\u00b0 / 28\u00b0 \u00b7 Dry"
+      },
+      {
+        "says": "Monday slips to thirty-seven",
+        "icon": "\ud83c\udf28\ufe0f",
+        "label": "Monday",
+        "value": "37\u00b0 \u00b7 Rain/Snow"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "script": "Christmas morning, and town is sitting one degree above freezing. Here's your Parkdale forecast for Friday, December twenty-fifth, the weekend edition.\n\nAt five this morning it was thirty-three degrees, with about ten inches of snow on the ground. Yesterday's high landed two degrees under our forecast. We'll take it.\n\nAny early rain and snow fades by midmorning, then sunshine and forty-three. Tonight, fog, then rain and snow toward daybreak, and a low of thirty-one.\n\nSaturday's the messy one: rain and snow on and off, high forty-two. Town snow is a tough call, anywhere from nothing to nearly three inches. We lean toward hardly any. The snow level wanders between about two thousand and thirty-five hundred feet, so Highway 35 climbs from slop into snow.\n\nSunday's the better day. Morning fog, then mostly cloudy and forty. Teacup Lake has roughly four feet of snow, Meadows a bit more.\n\nMonday, thirty-six, with a chance of rain and snow.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "Christmas Day: 43\u00b0F",
@@ -53,6 +110,29 @@
         "icon": "\u26f7\ufe0f",
         "label": "Teacup Lake",
         "value": "47\" deep"
+      }
+    ],
+    "actual": {
+      "high": 44,
+      "low": 32,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": [
+      {
+        "what": "Friday's high",
+        "forecast": 43,
+        "actual": 44,
+        "miss": 1,
+        "verdict": "Nailed it"
+      },
+      {
+        "what": "Friday morning's low",
+        "forecast": 32,
+        "actual": 32,
+        "miss": 0,
+        "verdict": "Nailed it"
       }
     ]
   },

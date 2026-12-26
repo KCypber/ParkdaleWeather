@@ -689,6 +689,148 @@
      "snow_in": 0
     }
    ]
+  },
+  "2026-12-26": {
+   "Parkdale Weather (ours)": [
+    {
+     "date": "2026-12-26",
+     "high": 43,
+     "low": null,
+     "snow_in": null
+    },
+    {
+     "date": "2026-12-27",
+     "high": 42,
+     "low": 30,
+     "snow_in": null
+    },
+    {
+     "date": "2026-12-28",
+     "high": null,
+     "low": 28,
+     "snow_in": null
+    }
+   ],
+   "Weather Service (NWS)": [
+    {
+     "date": "2026-12-26",
+     "high": 41,
+     "low": null,
+     "snow_in": 0.1
+    },
+    {
+     "date": "2026-12-27",
+     "high": 41,
+     "low": 32,
+     "snow_in": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "high": 37,
+     "low": 28,
+     "snow_in": null
+    }
+   ],
+   "European (ECMWF)": [
+    {
+     "date": "2026-12-26",
+     "high": 43,
+     "low": 29,
+     "snow_in": 3.3
+    },
+    {
+     "date": "2026-12-27",
+     "high": 41,
+     "low": 28,
+     "snow_in": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "high": 33,
+     "low": 25,
+     "snow_in": 0.7
+    }
+   ],
+   "American (GFS)": [
+    {
+     "date": "2026-12-26",
+     "high": 39,
+     "low": 32,
+     "snow_in": 0.1
+    },
+    {
+     "date": "2026-12-27",
+     "high": 39,
+     "low": 31,
+     "snow_in": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "high": 35,
+     "low": 29,
+     "snow_in": 0.0
+    }
+   ],
+   "Canadian (GEM)": [
+    {
+     "date": "2026-12-26",
+     "high": 37,
+     "low": 26,
+     "snow_in": 0.5
+    },
+    {
+     "date": "2026-12-27",
+     "high": 37,
+     "low": 25,
+     "snow_in": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "high": 34,
+     "low": 23,
+     "snow_in": 0.0
+    }
+   ],
+   "High-res (HRRR)": [
+    {
+     "date": "2026-12-26",
+     "high": 38,
+     "low": 30,
+     "snow_in": 0.4
+    },
+    {
+     "date": "2026-12-27",
+     "high": null,
+     "low": null,
+     "snow_in": null
+    },
+    {
+     "date": "2026-12-28",
+     "high": null,
+     "low": null,
+     "snow_in": null
+    }
+   ],
+   "Google (WeatherNext)": [
+    {
+     "date": "2026-12-26",
+     "high": 38,
+     "low": 31,
+     "snow_in": 1.8
+    },
+    {
+     "date": "2026-12-27",
+     "high": 40,
+     "low": 32,
+     "snow_in": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "high": 36,
+     "low": 30,
+     "snow_in": 1.1
+    }
+   ]
   }
  },
  "scores": {
@@ -768,20 +910,46 @@
     "high": -4,
     "low": -5
    }
+  },
+  "2026-12-25": {
+   "Parkdale Weather (ours)": {
+    "high": 0,
+    "low": 0
+   },
+   "Weather Service (NWS)": {
+    "high": -2,
+    "low": 0
+   },
+   "European (ECMWF)": {
+    "high": -3,
+    "low": -6
+   },
+   "American (GFS)": {
+    "high": -4,
+    "low": -4
+   },
+   "Canadian (GEM)": {
+    "high": -7,
+    "low": -7
+   },
+   "Google (WeatherNext)": {
+    "high": -4,
+    "low": -2
+   }
   }
  },
  "low_duel": {
-  "nights": 2,
-  "ours_miss": 2.5,
-  "nws_miss": 1.0,
+  "nights": 3,
+  "ours_miss": 1.7,
+  "nws_miss": 0.7,
   "ours_closer": 0,
   "nws_closer": 2
  },
  "high_duel": {
-  "nights": 1,
-  "ours_miss": 1.0,
+  "nights": 2,
+  "ours_miss": 0.5,
   "nws_miss": 2.0,
-  "ours_closer": 1,
+  "ours_closer": 2,
   "nws_closer": 0
  }
 }
