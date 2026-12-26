@@ -296,7 +296,7 @@
         "forecast": 28,
         "actual": 25,
         "miss": -3,
-        "verdict": "Nailed it"
+        "verdict": "Close"
       }
     ]
   },
@@ -371,7 +371,7 @@
         "forecast": 36,
         "actual": 42,
         "miss": 6,
-        "verdict": "Close"
+        "verdict": "Missed by 6\u00b0"
       },
       {
         "what": "Tuesday morning's low",

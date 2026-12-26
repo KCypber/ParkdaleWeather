@@ -14,7 +14,8 @@ This is also the raw material for teaching the forecast about the valley later.
 """
 
 import os
-from datetime import timedelta
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -29,7 +30,9 @@ def prediction(data, today):
         return next((p["temp"] for p in data["forecast"]["periods"]
                      if p.get("is_daytime") is daytime and (p.get("start") or "")[:10] == today.isoformat()
                      and (daytime or int(p["start"][11:13]) >= 12)), None)
-    hi = temp(True)
+    # Before 11am only: by midday the high and most of the day's snow are no longer a forecast.
+    early = datetime.now(ZoneInfo("America/Los_Angeles")).hour < 11
+    hi = temp(True) if early else None
     snow_fc = (data.get("snow") or {}).get("forecast") or []
     snow_today = next((f["town_snow_in"] for f in snow_fc if f["day"] == "Today"), None)
     return {"high": hi, "low": temp(False), "snow_in": snow_today if hi is not None else None}
@@ -86,7 +89,7 @@ def actual(day):
 
 # ---------- compare ----------
 
-def _verdict(miss, close=3, ok=6):
+def _verdict(miss, close=2, ok=5):
     if miss is None:
         return None
     if abs(miss) <= close:
@@ -110,8 +113,8 @@ def _rows(item, before, measured, day):
         miss = got - fc
         rows.append({"what": f"{day:%A}'s snow in town", "forecast": fc, "actual": got,
                      "miss": miss, "unit": "in",
-                     "verdict": "Nailed it" if abs(miss) <= 1 else
-                                ("Close" if abs(miss) <= 2 else f"Missed by {abs(miss):.0f}\"")})
+                     "verdict": "Nailed it" if abs(miss) <= 0.5 else
+                                ("Close" if abs(miss) <= 1.5 else f'Missed by {round(abs(miss), 1):g}"')})
     return rows
 
 

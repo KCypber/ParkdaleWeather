@@ -123,6 +123,11 @@ def main():
     webpage.add_forecast(today, script, video_file, data, recs, items, predicted,
                          video_url=video_url, audio_file=audio_file)
     print("Web page updated.")
+    try:
+        import ledger
+        ledger.update(webpage.load_items(), models.load_log()["runs"], today)
+    except Exception as e:
+        print(f"CHECK: the permanent record wasn't updated ({e}).")
 
 
 if __name__ == "__main__":
