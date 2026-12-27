@@ -51,10 +51,11 @@ body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#eef2f5;
  .cues{left:4%;right:4%;top:auto;bottom:70px;width:auto}
  .cue b{font-size:1.15rem}}
 a.alertbar{display:flex;justify-content:space-between;align-items:center;gap:10px;
- flex-wrap:wrap;text-decoration:none;color:inherit}
+ flex-wrap:wrap;text-decoration:none;color:#fff!important}
 a.alertbar .more{font-weight:600;font-size:.85rem;opacity:.9;text-decoration:underline}
-.nowx{display:flex;flex-direction:column;gap:4px;font-size:.85rem;font-weight:600;white-space:nowrap}
-.nowx:empty{display:none} .nowx i{font-style:normal;font-weight:500;opacity:.8;margin-left:5px}
+.nowx{display:flex;flex-direction:column;gap:4px;font-size:.85rem;font-weight:600;line-height:1.35}
+.nowx:empty{display:none} .nowx span{display:flex;flex-wrap:wrap;column-gap:7px}
+.nowx i{white-space:nowrap;font-style:normal;font-weight:500;opacity:.8}
 .pbadge{display:inline-block;width:1.35em;height:1.35em;border-radius:50%;color:#fff;
  font-size:.8em;text-align:center;line-height:1.35em;margin-right:6px;vertical-align:.1em}
 #getapp{position:fixed;left:10px;right:10px;bottom:10px;z-index:50;display:flex;align-items:center;gap:10px;
@@ -759,7 +760,7 @@ fetch("https://api.open-meteo.com/v1/forecast?latitude={config.LAT}&longitude={c
    if(t+15*60000<now)continue; total+=sn; if(first===null&&sn>=0.05)first=t;}}
   if(first===null)return;
   var mins=Math.max(0,Math.round((first-now)/60000/15)*15), inch=total/2.54, txt;
-  if(mins<=15)txt="Snowing now";
+  if(mins<=15)txt="Snow likely now";
   else if(mins<60)txt="Snow starting in ~"+mins+" min";
   else txt="Snow starting in ~"+(Math.round(mins/30)/2)+" hr";
   if(inch>=0.5)txt+=' <i>~'+Math.round(inch)+'" by '+new Date(now+3*3600000).toLocaleTimeString([],{{hour:"numeric"}})+'</i>';
