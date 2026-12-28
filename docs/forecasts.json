@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-28",
+    "script": "The dry weather holds through the daylight hours, then rain comes knocking this evening. Here's your Parkdale forecast for Monday, December twenty-eighth.\n\nAt five this morning it was twenty-nine degrees, with about four inches of snow in town. Yesterday's high was forty-one, one shy of our call.\n\nThis morning stays mostly cloudy, with cold air trapped under a warmer lid. This afternoon, thirty-nine and barely a breeze. Mount Hood might try on a cap cloud, assuming our clouds let anyone see it.\n\nThis evening, a chance of rain, then patchy fog overnight and a low of thirty-one. That's cold enough for slick spots on the driveway.\n\nTomorrow, fog early, then rain and snow. We're saying thirty-nine, but it's a tough call, with estimates down to thirty-two. Town probably gets no accumulation, though an inch isn't impossible. Snow level's near thirty-five hundred feet.\n\nWednesday and Thursday stay damp, upper thirties, with little snow sticking.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "Monday: 39\u00b0F",
+    "alerts": [],
+    "predicted": {
+      "high": 39,
+      "low": 31,
+      "snow_in": 0.0
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "twenty-nine degrees",
+        "icon": "\ud83c\udf21\ufe0f",
+        "label": "5 AM temp",
+        "value": "29\u00b0"
+      },
+      {
+        "says": "four inches of snow in town",
+        "icon": "\u2744\ufe0f",
+        "label": "Snow in town",
+        "value": "4\""
+      },
+      {
+        "says": "thirty-nine and barely a breeze",
+        "icon": "\u26c5",
+        "label": "Today's high",
+        "value": "39\u00b0"
+      },
+      {
+        "says": "a low of thirty-one",
+        "icon": "\ud83c\udf19",
+        "label": "Tonight's low",
+        "value": "31\u00b0"
+      },
+      {
+        "says": "fog early, then rain and snow",
+        "icon": "\ud83c\udf28\ufe0f",
+        "label": "Tomorrow",
+        "value": "39\u00b0 / 31\u00b0 \u00b7 Rain & Snow"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "script": "Today is the dry gap between storms, with yesterday's slop behind us and the next round holding off until tomorrow afternoon.\n\nHere's your Parkdale forecast for Sunday, December twenty-seventh. At five this morning it was thirty-four degrees, after a low of thirty-three, with about six inches of snow in town.\n\nPatchy fog lingers until about ten, then it's mostly cloudy and forty-two. That's yesterday's forty-three, minus the drips. We called that high on the nose, so naturally we're quitting while we're ahead.\n\nAn inversion, warmer air sitting over colder, keeps things still and gray down here. Mount Hood might grow a cap cloud, and the test site up there picked up seven new inches.\n\nTonight, mostly cloudy, dry and twenty-eight, so wet driveways could refreeze.\n\nTomorrow, a chance of rain after three. The high's a tough call: we say thirty-nine, but the range starts at thirty-one. Snow level's above three thousand feet.\n\nTuesday, rain and snow look likely, continuing Wednesday.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "Sunday: 42\u00b0F",
@@ -47,6 +92,29 @@
         "icon": "\ud83c\udf28\ufe0f",
         "label": "Snow level",
         "value": "3,100\u20134,200 ft"
+      }
+    ],
+    "actual": {
+      "high": 41,
+      "low": 32,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": [
+      {
+        "what": "Sunday's high",
+        "forecast": 42,
+        "actual": 41,
+        "miss": -1,
+        "verdict": "Nailed it"
+      },
+      {
+        "what": "Sunday morning's low",
+        "forecast": 30,
+        "actual": 32,
+        "miss": 2,
+        "verdict": "Nailed it"
       }
     ]
   },
