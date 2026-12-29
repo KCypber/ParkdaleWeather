@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-29",
+    "script": "A real break in the wet weather arrives Thursday, just in time to close out the year. We've got two damp days to get through first.\n\nHere's your Parkdale forecast for Tuesday, December twenty-ninth. At five this morning it was thirty degrees, with about four inches of snow in town. Yesterday reached forty-one, two better than I gave it credit for.\n\nToday, patchy fog gives way to rain, and we top out at thirty-nine. Cold air's stuck under a warmer lid, so the gray isn't going anywhere. It has apparently signed a lease.\n\nTonight, rain tapers to fog, with a low of thirty-one. Wet steps and windshields could ice over.\n\nTomorrow, rain and snow, mainly from midmorning on. We say forty-one, but it's a tough call, with estimates down to thirty-six. Most likely nothing sticks in town, though an inch is possible. The snow level dips to about two thousand feet.\n\nThen Thursday: some sun, thirty-nine, and only a slight chance of a shower. New Year's Day, rain and snow may return.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "Tuesday: 39\u00b0F",
+    "alerts": [],
+    "predicted": {
+      "high": 39,
+      "low": 31,
+      "snow_in": 0.0
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "it was thirty degrees",
+        "icon": "\ud83c\udf21\ufe0f",
+        "label": "5 AM now",
+        "value": "30\u00b0"
+      },
+      {
+        "says": "we top out at thirty-nine",
+        "icon": "\ud83c\udf27\ufe0f",
+        "label": "Today's high",
+        "value": "39\u00b0"
+      },
+      {
+        "says": "with a low of thirty-one",
+        "icon": "\ud83c\udf2b\ufe0f",
+        "label": "Tonight's low",
+        "value": "31\u00b0"
+      },
+      {
+        "says": "We say forty-one",
+        "icon": "\ud83c\udf28\ufe0f",
+        "label": "Tomorrow",
+        "value": "41\u00b0 / 27\u00b0 \u00b7 Rain & snow"
+      },
+      {
+        "says": "dips to about two thousand feet",
+        "icon": "\u2744\ufe0f",
+        "label": "Snow level",
+        "value": "1,900 ft"
+      },
+      {
+        "says": "some sun, thirty-nine",
+        "icon": "\u26c5",
+        "label": "Thursday",
+        "value": "39\u00b0 / 28\u00b0 \u00b7 Some sun"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "script": "The dry weather holds through the daylight hours, then rain comes knocking this evening. Here's your Parkdale forecast for Monday, December twenty-eighth.\n\nAt five this morning it was twenty-nine degrees, with about four inches of snow in town. Yesterday's high was forty-one, one shy of our call.\n\nThis morning stays mostly cloudy, with cold air trapped under a warmer lid. This afternoon, thirty-nine and barely a breeze. Mount Hood might try on a cap cloud, assuming our clouds let anyone see it.\n\nThis evening, a chance of rain, then patchy fog overnight and a low of thirty-one. That's cold enough for slick spots on the driveway.\n\nTomorrow, fog early, then rain and snow. We're saying thirty-nine, but it's a tough call, with estimates down to thirty-two. Town probably gets no accumulation, though an inch isn't impossible. Snow level's near thirty-five hundred feet.\n\nWednesday and Thursday stay damp, upper thirties, with little snow sticking.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "Monday: 39\u00b0F",
@@ -41,6 +92,29 @@
         "icon": "\ud83c\udf28\ufe0f",
         "label": "Tomorrow",
         "value": "39\u00b0 / 31\u00b0 \u00b7 Rain & Snow"
+      }
+    ],
+    "actual": {
+      "high": 41,
+      "low": 28,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": [
+      {
+        "what": "Monday's high",
+        "forecast": 39,
+        "actual": 41,
+        "miss": 2,
+        "verdict": "Nailed it"
+      },
+      {
+        "what": "Monday morning's low",
+        "forecast": 28,
+        "actual": 28,
+        "miss": 0,
+        "verdict": "Nailed it"
       }
     ]
   },
