@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-30",
+    "script": "Yesterday ran out of steam at thirty-four. I'd promised thirty-nine, so that forecast was wearing rose-colored glasses.\n\nHere's your Parkdale forecast for Wednesday, December thirtieth. At five this morning it was thirty-one degrees, with about three inches of snow in town.\n\nThe main event is short: rain and snow, most likely between nine and eleven, then just a passing shower and some sun. We reach forty-one. The snow level starts near fifteen hundred feet, so you may see flakes, but nothing should pile up in town.\n\nTonight, a leftover shower, then patchy fog and twenty-eight. Whatever's wet can freeze, so watch the front steps.\n\nTomorrow, fog until about ten, then partly sunny, with a slight chance of a sprinkle or flake. We say forty, but it's a tough call. If cold air stays trapped in the valley, mid thirties.\n\nNew Year's Day, thirty-six with a little light snow possible. Saturday's brighter, then snow arrives that night, maybe an inch or two.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "Wednesday: 41\u00b0F",
+    "alerts": [],
+    "predicted": {
+      "high": 41,
+      "low": 28,
+      "snow_in": 0.0
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "thirty-one degrees",
+        "icon": "\ud83c\udf21\ufe0f",
+        "label": "5 AM temp",
+        "value": "31\u00b0"
+      },
+      {
+        "says": "We reach forty-one",
+        "icon": "\ud83c\udf26\ufe0f",
+        "label": "Today's high",
+        "value": "41\u00b0"
+      },
+      {
+        "says": "fifteen hundred feet",
+        "icon": "\ud83c\udf28\ufe0f",
+        "label": "Snow level",
+        "value": "1,500 ft"
+      },
+      {
+        "says": "patchy fog and twenty-eight",
+        "icon": "\ud83c\udf19",
+        "label": "Tonight's low",
+        "value": "28\u00b0"
+      },
+      {
+        "says": "We say forty",
+        "icon": "\ud83c\udf2b\ufe0f",
+        "label": "Tomorrow",
+        "value": "40\u00b0 / 25\u00b0"
+      },
+      {
+        "says": "maybe an inch or two",
+        "icon": "\u2744\ufe0f",
+        "label": "Saturday night",
+        "value": "1\u20132\" snow"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "script": "A real break in the wet weather arrives Thursday, just in time to close out the year. We've got two damp days to get through first.\n\nHere's your Parkdale forecast for Tuesday, December twenty-ninth. At five this morning it was thirty degrees, with about four inches of snow in town. Yesterday reached forty-one, two better than I gave it credit for.\n\nToday, patchy fog gives way to rain, and we top out at thirty-nine. Cold air's stuck under a warmer lid, so the gray isn't going anywhere. It has apparently signed a lease.\n\nTonight, rain tapers to fog, with a low of thirty-one. Wet steps and windshields could ice over.\n\nTomorrow, rain and snow, mainly from midmorning on. We say forty-one, but it's a tough call, with estimates down to thirty-six. Most likely nothing sticks in town, though an inch is possible. The snow level dips to about two thousand feet.\n\nThen Thursday: some sun, thirty-nine, and only a slight chance of a shower. New Year's Day, rain and snow may return.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "Tuesday: 39\u00b0F",
@@ -47,6 +98,29 @@
         "icon": "\u26c5",
         "label": "Thursday",
         "value": "39\u00b0 / 28\u00b0 \u00b7 Some sun"
+      }
+    ],
+    "actual": {
+      "high": 34,
+      "low": 29,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": [
+      {
+        "what": "Tuesday's high",
+        "forecast": 39,
+        "actual": 34,
+        "miss": -5,
+        "verdict": "Close"
+      },
+      {
+        "what": "Tuesday morning's low",
+        "forecast": 31,
+        "actual": 29,
+        "miss": -2,
+        "verdict": "Nailed it"
       }
     ]
   },
