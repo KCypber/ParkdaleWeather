@@ -8,19 +8,40 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
 
 env:
   TZ: America/Los_Angeles      # so "today" means today here, not in London
 
 jobs:
+  # GitHub lets only one job wait in line, and a newer one bumps it out. So this never gets in
+  # line while a forecast is running or waiting (a forecast was dropped that way on Dec 31, 2026).
+  line:
+    runs-on: ubuntu-latest
+    outputs:
+      clear: ${{ steps.look.outputs.clear }}
+    steps:
+      - id: look
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=0
+          for s in queued in_progress waiting pending; do
+            c=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/daily-forecast.yml/runs?status=$s&per_page=1" --jq .total_count || echo 0)
+            n=$((n + c))
+          done
+          echo "Forecasts running or waiting: $n"
+          [ "$n" = 0 ] && echo "clear=yes" >> "$GITHUB_OUTPUT" || echo "clear=no" >> "$GITHUB_OUTPUT"
+
   satellite:
+    needs: line
+    if: needs.line.outputs.clear == 'yes'
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     environment:
       name: github-pages
