@@ -1,5 +1,62 @@
 [
   {
+    "date": "2027-01-01",
+    "script": "If you're picking one day to get outside this weekend, pick Saturday. Here's your Parkdale forecast for Friday, January first, the weekend edition.\n\nAt five this morning it was thirty degrees, after touching twenty-eight, with about an inch of old snow in town. Yesterday hit forty-one, two better than I called.\n\nToday, fog and some sun, near thirty-eight. Cold air's pooled in the valley, so the fog's in no hurry. It has the day off too. Tonight, more fog and twenty-five, so plan on scraping the windshield.\n\nSaturday, fog until about ten, then sunshine and forty-two. Up at the Sno-Parks, there's roughly four feet at Meadows and under three at Cooper Spur.\n\nSnow arrives Saturday night, down to about a thousand feet. One to three inches possible in town, but it's a tough call; some estimates have almost nothing. Sunday, another inch, mixing with rain after lunch, thirty-seven. For the drive up, Saturday's drier.\n\nMonday, more snow and rain, thirty-eight.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "New Year's Day: 38\u00b0F",
+    "alerts": [],
+    "predicted": {
+      "high": 38,
+      "low": 25,
+      "snow_in": 0.0
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "it was thirty degrees",
+        "icon": "\ud83c\udf21\ufe0f",
+        "label": "5 AM temp",
+        "value": "30\u00b0"
+      },
+      {
+        "says": "near thirty-eight",
+        "icon": "\ud83c\udf2b\ufe0f",
+        "label": "Today's high",
+        "value": "38\u00b0"
+      },
+      {
+        "says": "more fog and twenty-five",
+        "icon": "\ud83c\udf19",
+        "label": "Tonight's low",
+        "value": "25\u00b0"
+      },
+      {
+        "says": "sunshine and forty-two",
+        "icon": "\u2600\ufe0f",
+        "label": "Saturday",
+        "value": "42\u00b0"
+      },
+      {
+        "says": "down to about a thousand feet",
+        "icon": "\u2744\ufe0f",
+        "label": "Snow level",
+        "value": "900 ft"
+      },
+      {
+        "says": "One to three inches possible",
+        "icon": "\ud83c\udf28\ufe0f",
+        "label": "Town snow",
+        "value": "1\u20133\" snow"
+      },
+      {
+        "says": "after lunch, thirty-seven",
+        "icon": "\ud83c\udf27\ufe0f",
+        "label": "Sunday",
+        "value": "37\u00b0 \u00b7 Snow/Rain"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "script": "Step outside and you'll find patchy fog, about two inches of old snow, and air sitting right at freezing. It was thirty-two degrees at five this morning, after dipping to thirty-one.\n\nHere's your Parkdale forecast for Thursday, December thirty-first. The year's going out quietly. Some sun works through today, and we reach thirty-nine, close to yesterday's forty. I'd said forty-one, and I'll take that.\n\nTonight, fog spreads out again under mostly cloudy skies. If you're up at midnight, the fireworks may be mostly audio. We drop to twenty-five, so expect frosty windshields and slick steps.\n\nNew Year's Day stays dry but gray, with cold air trapped under a warmer lid. We're saying thirty-seven, but it's a tough call. If that lid holds tight, we could stall near thirty.\n\nSaturday starts foggy, then brightens to thirty-nine, with a chance of rain. Saturday night, snow moves in, one to three inches possible, mixing with rain by Sunday.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "Thursday: 39\u00b0F",
@@ -41,6 +98,29 @@
         "icon": "\u2744\ufe0f",
         "label": "Sat night snow",
         "value": "1\u20133\" snow"
+      }
+    ],
+    "actual": {
+      "high": 41,
+      "low": 31,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": [
+      {
+        "what": "Thursday's high",
+        "forecast": 39,
+        "actual": 41,
+        "miss": 2,
+        "verdict": "Nailed it"
+      },
+      {
+        "what": "Thursday morning's low",
+        "forecast": 28,
+        "actual": 31,
+        "miss": 3,
+        "verdict": "Close"
       }
     ]
   },
