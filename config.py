@@ -6,7 +6,7 @@ FORECAST_NAME = "Daily Forecast"      # what the spoken forecast is called
 # Shown on the terms of use page.
 OPERATOR_NAME = "a Columbia Gorge resident"
 CONTACT_EMAIL = "hello@parkdaleweather.com"
-ROAD_CAMERAS = False            # ODOT's two cameras (roads.py)
+ROAD_CAMERAS = True             # ODOT's two cameras (roads.py)
 TERMS_UPDATED = "December 21, 2026"
 TOWN = "Parkdale"
 REGION = "Hood River County, Oregon"
