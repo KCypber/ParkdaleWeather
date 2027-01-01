@@ -3774,51 +3774,5 @@
 }
 }
 },
-"weights": {
-"hi1": {
-"gem_seamless": 15,
-"icon_seamless": 15,
-"ukmo_seamless": 15,
-"google": 13,
-"ecmwf_ifs": 13,
-"ecmwf_aifs025_single": 7,
-"ncep_hrrr_conus": 6,
-"ncep_nbm_conus": 5,
-"ecmwf_ifs025": 5,
-"gfs_global": 5
-},
-"hi2": {
-"gem_seamless": 16,
-"icon_seamless": 16,
-"google": 15,
-"ukmo_seamless": 14,
-"ecmwf_ifs": 13,
-"ecmwf_aifs025_single": 9,
-"ncep_nbm_conus": 7,
-"ecmwf_ifs025": 6,
-"gfs_global": 5
-},
-"lo1": {
-"ecmwf_aifs025_single": 16,
-"icon_seamless": 14,
-"ecmwf_ifs": 12,
-"gem_seamless": 12,
-"ukmo_seamless": 11,
-"ecmwf_ifs025": 9,
-"ncep_nbm_conus": 8,
-"gfs_global": 8,
-"google": 6,
-"ncep_hrrr_conus": 4
-},
-"lo2": {
-"ecmwf_aifs025_single": 17,
-"icon_seamless": 15,
-"ncep_nbm_conus": 15,
-"ukmo_seamless": 14,
-"ecmwf_ifs": 12,
-"ecmwf_ifs025": 11,
-"gfs_global": 10,
-"gem_seamless": 6
-}
-}
+"weights": {}
 }
