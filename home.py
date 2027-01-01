@@ -13,6 +13,7 @@ from html import escape as esc
 
 import config
 import mountain
+import roads
 import terms
 
 CSS = terms.NOTICE_CSS + """
@@ -41,7 +42,7 @@ body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#eef2f5;
 .vbox video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .cues{position:absolute;left:4%;top:8%;width:36%;display:flex;flex-direction:column;gap:10px;pointer-events:none}
 .cue{display:flex;align-items:center;gap:12px;background:#0d1b2acc;color:#fff;border-radius:14px;
-     padding:10px 14px;backdrop-filter:blur(4px);opacity:0;transform:translateX(-14px);
+     padding:10px 14px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);opacity:0;transform:translateX(-14px);
      transition:opacity .5s,transform .5s;max-height:0;padding-block:0;overflow:hidden}
 .cue.on{opacity:1;transform:none;max-height:90px;padding-block:10px}
 .cue span{font-size:30px} .cue small{display:block;font-size:.75rem;text-transform:uppercase;
@@ -74,7 +75,7 @@ a.alertbar .more{font-weight:600;font-size:.85rem;opacity:.9;text-decoration:und
 /* Audio cards share one fixed spot and fade from one to the next, so nothing on the page moves. */
 .acues{position:static;width:auto;margin-top:10px;display:grid}
 .acues .cue{grid-area:1/1;min-height:44px;max-height:none;padding-block:10px;transform:none;transition:opacity .4s}
-.aread{margin-top:10px} .aread summary{cursor:pointer;opacity:.85;font-weight:600}
+.aread{margin-top:10px} .aread summary{cursor:pointer;color:#fff;font-weight:600}
 .aread p{line-height:1.55;opacity:.95}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
 html[data-theme="dark"] body{background:#0f1720;color:#e5ecf2}
@@ -142,7 +143,7 @@ video{width:100%;border-radius:14px;margin-top:14px;background:#000;display:bloc
 .parks{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
 .park{background:#eef2f5;border-radius:12px;padding:8px 10px}
 .park b{display:block} .park small{display:block;color:#5d6d7e} .park span{font-weight:600}
-.five{display:grid}
+.five{display:grid} @media (max-width:350px){.five .fday{grid-template-columns:46px 32px minmax(0,1fr) auto;gap:6px} .five .ficon{font-size:24px} .five .ftemp{font-size:1.15rem}}
 .fday{display:grid;grid-template-columns:62px 44px 1fr auto;align-items:center;gap:8px;
       padding:9px 2px;border-bottom:1px solid #eef2f5}
 .fday:last-child{border-bottom:0}
@@ -188,19 +189,20 @@ th,td{padding:6px;border-bottom:1px solid #e5e8e8;text-align:left} th{background
    grid-template-columns:repeat(4,1fr);align-items:stretch;
    grid-template-areas:
      "hero hero hero five"
+     "road road road five"
      "mtn  mtn  sat  score"
      "mtn  mtn  sat  models"
      "rec  rec  why  why"
      "air  air  air  air"
      "burn burn note note"
      "more more more more"}
- .w-hero{grid-area:hero} .w-air{grid-area:air} .w-mtn{grid-area:mtn} .w-sat{grid-area:sat}
+ .w-hero{grid-area:hero} .w-road{grid-area:road} .w-air{grid-area:air} .w-mtn{grid-area:mtn} .w-sat{grid-area:sat}
  .w-score{grid-area:score} .w-rec{grid-area:rec} .w-why{grid-area:why} .w-note{grid-area:note}
  .w-more{grid-area:more} .w-models{grid-area:models} .w-five{grid-area:five}
  .w-burn{grid-area:burn}
  .collage .w-five .fday{padding:12px 4px}
  .collage.nosat{grid-template-areas:
-     "hero hero hero five" "mtn mtn mtn score" "mtn mtn mtn models" "rec rec why why"
+     "hero hero hero five" "road road road five" "mtn mtn mtn score" "mtn mtn mtn models" "rec rec why why"
      "air air air air" "burn burn note note" "more more more more"}
  .collage.nosat .w-sat{display:none}
  .collage video{aspect-ratio:16/9;object-fit:cover}
@@ -515,6 +517,13 @@ def _burn(data):
             'Always check current restrictions with your fire district.</p></div>')
 
 
+def _wet(text):
+    """The rain or snow part of the night's words: "Mostly Cloudy then Rain Likely" -> "rain"."""
+    t = (text or "").lower()
+    rain, snow = any(w in t for w in ("rain", "shower", "drizzle")), any(w in t for w in ("snow", "flurr"))
+    return "rain or snow" if rain and snow else "snow" if snow else "rain" if rain else ""
+
+
 def _five(data):
     days = data.get("five_day") or []
     if not days:
@@ -532,9 +541,11 @@ def _five(data):
         # "Mostly Sunny then Slight Chance Snow" at 16% deserves the sun, not a snowflake
         look = d["short"].split(" then ")[0] if (d["chance"] or 0) < 30 else d["short"]
         chance = f'<span class="fpop">💧 {d["chance"]}%</span>' if d["chance"] else ""
+        night = (f'<br><span class="fpop">🌙 {d["night_chance"]}%</span>{"at night" if not _wet(d.get("night_short")) else ""}{_wet(d.get("night_short"))}'
+                 if d.get("night_chance") else "")
         rows += (f'<div class="fday"><b class="fname">{esc(d["label"])}</b>'
                  f'<span class="ficon">{_icon(look)}</span>'
-                 f'<span class="fdesc">{esc(d["short"])}<br>{chance}{snow}</span>'
+                 f'<span class="fdesc">{esc(d["short"])}<br>{chance}{snow}{night}</span>'
                  f'<span class="ftemp">{hi}<small>{lo}</small></span></div>')
     return f'<div class="card"><h2>Next 5 days</h2><div class="five">{rows}</div>{own}</div>'
 
@@ -644,7 +655,7 @@ Records: NOAA, {esc(config.RECORDS_STATION_NAME)}. The presenter is AI-generated
 def render(data, day, items, video_file, all_time_html="", snotel_table=""):
     script = items[0]["script"] if items else ""
     # Order here is the phone order (stacked); the collage on wide screens is set in CSS.
-    windows = [("hero", _hero(data, day, video_file, script, items)), ("five", _five(data)),
+    windows = [("hero", _hero(data, day, video_file, script, items)), ("five", _five(data)), ("road", roads.card()),
                ("mtn", _mountain(data)), ("sat", _satellite()),
                ("score", _score(data.get("yesterday_check"))), ("models", _models(data.get("models"))),
                ("rec", _records_bar(data)), ("air", _air(data)),
@@ -666,7 +677,7 @@ def render(data, day, items, video_file, all_time_html="", snotel_table=""):
 <link rel="manifest" href="manifest.webmanifest">
 <script>try{{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script><meta name="theme-color" content="#2c4a6b">
 <link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="Parkdale">
-<title>Parkdale, Oregon Weather Forecast · Mount Hood and Upper Hood River Valley</title><style>{CSS}</style></head>
+<title>Parkdale, Oregon Weather Forecast · Mount Hood and Upper Hood River Valley</title><style>{CSS}{roads.CSS}</style></head>
 <body><div class="wrap collage">{body}</div><div id="getapp" hidden><img src="icon-192.png" alt=""><div><b>Get the Parkdale Weather app</b>
 <small id="getapp-how">Add it to your home screen.</small></div>
 <button id="getapp-go">Add</button><button id="getapp-x" aria-label="Close">✕</button></div>
