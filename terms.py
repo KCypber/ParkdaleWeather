@@ -148,9 +148,11 @@ reliance on, the site or its content, including decisions made based on any fore
 outlook. You use the site at your own risk.</p>
 
 <h2>8. Privacy</h2>
-<p>The site has no accounts, and we don't collect personal data. We count visits
-with GoatCounter, which doesn't use cookies. Like most websites, the
-hosting provider may keep standard server logs, such as IP addresses.</p>
+<p>The site has no accounts and no ads, and it never asks for your camera, microphone or
+location. We count visits with GoatCounter, which doesn't use cookies. Some pictures and live
+readings load straight from outside services, such as NOAA, the National Weather Service, Open-Meteo
+and ODOT TripCheck. Like most websites, they and our hosting provider may keep standard server logs, such as
+IP addresses.</p>
 
 <h2>9. Changes</h2>
 <p>We may change the site or these terms at any time. Continuing to use the site means you
