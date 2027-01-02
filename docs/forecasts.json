@@ -1,5 +1,56 @@
 [
   {
+    "date": "2027-01-02",
+    "script": "The dry part of this weekend has a deadline, and it's about eight o'clock tonight.\n\nHere's your Parkdale forecast for Saturday, January second. At five this morning it was twenty-seven degrees, the coldest so far, with roughly bare ground in town. Yesterday quit at thirty-five. I'd said thirty-eight, so I was a little generous.\n\nThis morning, widespread frost, so give the windshield a few minutes. This afternoon, mostly sunny and forty-one, though a patch of fog may ignore the memo.\n\nThis evening, clouds take over, and snow starts around eight. Overnight we only slip to thirty-one. The snow level drops to about a thousand feet, well below town.\n\nHow much by Sunday? Tough call. One to two inches is possible, but some estimates barely whiten the grass. Sunday, lingering snow turns to a rain-snow mix, near forty.\n\nMonday, another inch or two possible, thirty-six. Tuesday warms to forty-four, and rain wins out by night.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
+    "headline": "Saturday: 41\u00b0F",
+    "alerts": [],
+    "predicted": {
+      "high": 41,
+      "low": 31,
+      "snow_in": 0.3
+    },
+    "video_url": null,
+    "audio": "forecast.mp3",
+    "cues": [
+      {
+        "says": "twenty-seven degrees",
+        "icon": "\ud83e\udd76",
+        "label": "5 AM temp",
+        "value": "27\u00b0"
+      },
+      {
+        "says": "mostly sunny and forty-one",
+        "icon": "\ud83c\udf24\ufe0f",
+        "label": "Today's high",
+        "value": "41\u00b0"
+      },
+      {
+        "says": "we only slip to thirty-one",
+        "icon": "\ud83c\udf19",
+        "label": "Tonight's low",
+        "value": "31\u00b0"
+      },
+      {
+        "says": "about a thousand feet",
+        "icon": "\ud83c\udfd4\ufe0f",
+        "label": "Snow level",
+        "value": "1,000 ft"
+      },
+      {
+        "says": "One to two inches is possible",
+        "icon": "\u2744\ufe0f",
+        "label": "Snow by Sunday",
+        "value": "1\u20132\""
+      },
+      {
+        "says": "a rain-snow mix, near forty",
+        "icon": "\ud83c\udf28\ufe0f",
+        "label": "Sunday",
+        "value": "40\u00b0 / 27\u00b0 \u00b7 Rain-snow mix"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "script": "If you're picking one day to get outside this weekend, pick Saturday. Here's your Parkdale forecast for Friday, January first, the weekend edition.\n\nAt five this morning it was thirty degrees, after touching twenty-eight, with about an inch of old snow in town. Yesterday hit forty-one, two better than I called.\n\nToday, fog and some sun, near thirty-eight. Cold air's pooled in the valley, so the fog's in no hurry. It has the day off too. Tonight, more fog and twenty-five, so plan on scraping the windshield.\n\nSaturday, fog until about ten, then sunshine and forty-two. Up at the Sno-Parks, there's roughly four feet at Meadows and under three at Cooper Spur.\n\nSnow arrives Saturday night, down to about a thousand feet. One to three inches possible in town, but it's a tough call; some estimates have almost nothing. Sunday, another inch, mixing with rain after lunch, thirty-seven. For the drive up, Saturday's drier.\n\nMonday, more snow and rain, thirty-eight.\n\nThat's the weather from the upper valley. Have a good one, neighbors.",
     "headline": "New Year's Day: 36\u00b0F",
@@ -53,6 +104,29 @@
         "icon": "\ud83c\udf27\ufe0f",
         "label": "Sunday",
         "value": "37\u00b0 \u00b7 Snow/Rain"
+      }
+    ],
+    "actual": {
+      "high": 35,
+      "low": 28,
+      "precip_in": null,
+      "snow_in": null,
+      "source": "the Parkdale AgriMet station"
+    },
+    "score": [
+      {
+        "what": "Friday's high",
+        "forecast": 38,
+        "actual": 35,
+        "miss": -3,
+        "verdict": "Close"
+      },
+      {
+        "what": "Friday morning's low",
+        "forecast": 25,
+        "actual": 28,
+        "miss": 3,
+        "verdict": "Close"
       }
     ]
   },
